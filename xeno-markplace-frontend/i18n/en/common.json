@@ -1,0 +1,11 @@
+{
+  "walletAddressChanged": "Please connect using the wallet address registered on MY PAGE.",
+  "walletAddressNeedRegister": "WalletAddress need register.",
+  "category": "CATEGORY LIST",
+  "close": "OK",
+  "success": "SUCCESS",
+  "error": "ERROR",
+  "paymentCardInfoRequired": "Please fill in all the information",
+  "page_404_title": "Page not found.",
+  "page_404_link": "Back to TOP page"
+}

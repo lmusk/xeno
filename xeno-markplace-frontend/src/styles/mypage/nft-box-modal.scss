@@ -1,0 +1,1003 @@
+.nft-box-modal {
+  .dialog.m {
+    width: 450px;
+    max-width: 600px;
+  }
+
+  .dialog.viewwidth img {
+    width: 100svw;
+    height: 100svh;
+    min-width: 100svw;
+    min-height: 100svh;
+    object-fit: contain;
+    object-position: center;
+    -o-object-fit: contain;
+    -o-object-position: center;
+  }
+
+  .modal-center {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  .dialog-title {
+    margin: 5px auto 5px auto;
+  }
+
+  .addP-cnt {
+    width: 100%;
+    justify-content: flex-start;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    /* flex-direction: column; */
+  }
+
+  .addP-cnt-center {
+    width: 100%;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .addP-flex-center {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 20px; */
+  }
+
+  .addP-flex-center>.addp-buy-text:first-child {
+    width: 50%;
+    text-align: end;
+  }
+
+  .addP-flex-center>.addp-buy-text:first-child.width60 {
+    width: 60%;
+  }
+
+  .addP-flex-center>.addp-buy-text:last-child {
+    width: 50%;
+  }
+
+  .addP-flex-left {
+    width: 70%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    /* gap: 20px; */
+    padding-left: 20px;
+  }
+
+  .addP-flex-left .selecter {
+    width: 70%;
+  }
+
+  @media screen and (max-width: 600px) {
+    .addP-flex-left {
+      width: 100%;
+    }
+  }
+
+  .addP-flex-left .gxe-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+  }
+
+  .addP-flex-left .icon-awesome-sort {
+    width: 24px;
+    height: 24px;
+  }
+
+  .addp-buy-text {
+    font-size: 16px !important;
+  }
+
+  .addpoint-alert {
+    font-size: 16px !important;
+  }
+
+  .addP-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .addP-acodion .input-selecter {
+    width: 100%;
+    min-width: 100px;
+  }
+
+  .selecter_header {
+    justify-content: space-between;
+    padding: 0 10px;
+  }
+
+  .addp-card-box {
+    width: 50%;
+  }
+
+  .addp-card-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .addP-first {
+    font-size: 13px;
+    width: 31%;
+  }
+
+  .addP-secon {
+    width: 5%;
+    text-align: center;
+  }
+
+  .plate-info.buy {
+    width: 60%;
+  }
+
+  .plate-info {
+    gap: 25px;
+  }
+
+  .plate-info-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 40%;
+  }
+
+  .plate-info-left p {
+    font-size: 11px;
+  }
+
+  .plate-info-left img {
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .dialog p.alert.nft_box_notic {
+    font-size: 16px;
+    margin-top: 10px;
+  }
+
+  p.alert.nft_box_notic.not-enough-point {
+    font-size: 20px !important;
+  }
+
+  .opening_board_modal {
+    width: 100%;
+  }
+
+  .opening_board {
+    position: relative;
+    width: 450px;
+    height: 423px;
+    background: #1e1e1e;
+    border: 2px solid #00d3ff;
+    border-radius: 12px;
+    -webkit-border-radius: 12px;
+    -moz-border-radius: 12px;
+    -ms-border-radius: 12px;
+    -o-border-radius: 12px;
+  }
+
+  .opening_board .opening_board_close_btn {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+  }
+
+  @media screen and (max-width: 600px) {
+    .plate-info.buy {
+      width: 100%;
+    }
+    .plate-info-left {
+      width: 100%;
+    }
+    .plate-info-left img {
+      min-width: 100px;
+    }
+    .dialog.m.opening_board {
+      height: 520px;
+      width: 90%;
+      border-radius: 10px;
+      -webkit-border-radius: 10px;
+      -moz-border-radius: 10px;
+      -ms-border-radius: 10px;
+      -o-border-radius: 10px;
+    }
+  }
+
+  .addP-acodion {
+    width: 50%;
+  }
+
+  .addP-width {
+    width: 100%;
+  }
+
+  .selecter {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .alert {
+    text-align: center;
+  }
+
+  .dialog-row.center {
+    width: 70%;
+  }
+
+  .dialog-footer .btn {
+    height: 35px;
+    width: 40%;
+    padding: 0 30px;
+    font-size: 14px;
+  }
+
+  .nftbox-open-mov {
+    height: 100svh;
+    width: 100svw;
+    min-height: 100%;
+    min-width: 100%;
+    position: relative;
+  }
+
+  .nftbox-open-mov img {
+    object-fit: cover;
+    object-position: center;
+    -o-object-fit: cover;
+    -o-object-position: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    min-width: 100%;
+    min-height: 100%;
+  }
+
+  .dialog-section {
+    gap: 10px;
+  }
+
+  .adp-cener {
+    text-align: center;
+  }
+
+  .adp-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .adp-m-0 {
+    margin: 0% !important;
+  }
+
+  .adp-width {
+    width: 85%;
+  }
+
+  .apc-top {
+    top: -25px !important;
+  }
+
+  .adp-plate {
+    border: 0px solid #141417;
+    border-radius: 8px;
+    display: flex;
+    flex-flow: column;
+    width: 260px;
+    height: auto;
+    max-width: 277px;
+    align-items: center;
+    position: relative;
+    aspect-ratio: 1/1.44;
+    justify-content: space-between;
+    padding: 4px 0px 0;
+    gap: 8px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .dialog-title {
+      font-size: 18px;
+    }
+    .addP-cnt {
+      gap: 6px;
+      flex-direction: column;
+    }
+    .modal {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .addp-buy-text {
+      font-size: 16px !important;
+      white-space: nowrap;
+    }
+    .addP-width-min {
+      width: 90%;
+    }
+    .alert {
+      text-align: center;
+      font-size: 12px !important;
+    }
+    .addP-acodion {
+      width: 60%;
+      margin-left: 0px;
+    }
+    .dialog-row.center {
+      width: 100%;
+      gap: 20px;
+    }
+    .dialog.m {
+      width: 100%;
+      max-width: 365px;
+    }
+    .dialog-footer {
+      margin-bottom: 20px;
+    }
+  }
+
+
+  /* nft-box結果モーダル */
+
+
+  /* .status-open.nftbox-start{
+      background-color: #fff;
+  } */
+
+  .nftbox-modal {
+    height: 100%;
+    width: 100%;
+    display: block;
+    position: relative;
+    z-index: 800;
+    overflow: hidden;
+  }
+
+  @media screen and (max-width: 920px) {
+    .nftbox-modal {
+      /* height: 200vh;
+      min-height: 200vh; */
+    }
+  }
+
+
+  /* .nftbox-modal.active {
+      opacity: 1;
+  } */
+
+  .nftbox-modal-contents {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .nftbox-modal .nftbox-modal-inner {
+    width: 80%;
+    margin: 40px auto 40px auto;
+    display: flex;
+    gap: 56px;
+  }
+
+  @media screen and (max-width: 1300px) {
+    .nftbox-modal .nftbox-modal-inner {
+      width: 90%;
+      margin: 64px auto 40px auto;
+      gap: 56px;
+    }
+  }
+
+  @media screen and (max-width: 700px) {
+    .nftbox-modal .nftbox-modal-inner {
+      gap: 32px;
+    }
+  }
+
+  @media screen and (max-width: 500px) {
+    .nftbox-modal .nftbox-modal-inner {
+      margin: 40px auto 32px auto;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+  }
+
+  .nftbox-modal .img-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40%;
+    position: relative;
+  }
+
+  .nftbox-modal .img-wrapper .eff_a,
+  .nftbox-modal .img-wrapper .eff_b,
+  .nftbox-modal .img-wrapper .eff_c {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 1500px;
+    height: 1500px;
+    min-width: 1500px;
+    min-height: 1500px;
+    object-fit: contain;
+  }
+
+  @media screen and (max-width: 500px) {
+    .nftbox-modal .img-wrapper .eff_a,
+    .nftbox-modal .img-wrapper .eff_b,
+    .nftbox-modal .img-wrapper .eff_c {
+      width: 1200px;
+      height: 1200px;
+      min-width: 1200px;
+      min-height: 1200px;
+    }
+  }
+
+  .nftbox-modal .img-wrapper .eff_a {
+    animation: 10s linear infinite rotation2;
+  }
+
+  .nftbox-modal .img-wrapper .eff_b {
+    animation: 12s linear infinite rotation1;
+  }
+
+  .nftbox-modal .img-wrapper .eff_c {
+    animation: 14s linear infinite rotation1;
+  }
+
+  @keyframes rotation1 {
+    0% {
+      transform: translate(-50%, -50%) rotate(0);
+    }
+    100% {
+      transform: translate(-50%, -50%) rotate(360deg);
+    }
+  }
+
+  @keyframes rotation2 {
+    0% {
+      transform: translate(-50%, -50%) rotate(0);
+    }
+    100% {
+      transform: translate(-50%, -50%) rotate(-360deg);
+    }
+  }
+
+  @media screen and (max-width: 500px) {
+    .nftbox-modal .img-wrapper {
+      width: 70%;
+    }
+  }
+
+  .nftbox-modal .bg-img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    min-width: 110vw;
+    min-height: 110vh;
+    object-fit: cover;
+    object-position: center;
+    -o-object-fit: cover;
+    -o-object-position: center;
+    /* position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    min-width: 100%;
+    min-height: 100%; */
+  }
+
+
+  /* .nftbox-modal .bg-img-sp {
+      display: none;
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      object-position: center;
+      -o-object-fit: cover;
+      -o-object-position: center;
+      position: absolute;
+      z-index: 1;
+      top: 50%;
+      left: 50%;
+      transform: translateX(-50%) translateY(-50%);
+      min-width: 100%;
+      min-height: 100%;
+  } */
+
+
+  /* @media screen and (max-width: 500px) {
+      .nftbox-modal .bg-img {
+          display: none;
+      }
+      .nftbox-modal .bg-img-sp {
+          display: block;
+          width: 100%;
+      }
+  } */
+
+  .nftbox-modal .img-wrapper .nft-img {
+    /* width: 75%; */
+    width: 330px;
+    height: 449px;
+    min-width: 330px;
+    min-height: 449px;
+    /* height: 100%; */
+    object-fit: contain;
+    object-position: center;
+    -o-object-fit: contain;
+    -o-object-position: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  @media screen and (max-width: 768px) {
+    .nftbox-modal .img-wrapper .nft-img {
+      min-width: 280px;
+      min-height: 380px;
+      width: 280px;
+      height: 380px;
+    }
+  }
+
+  @media screen and (max-width: 500px) {
+    .nftbox-modal .img-wrapper .nft-img {
+      min-width: 180px;
+      min-height: 245px;
+      width: 180px;
+      height: 245px;
+    }
+  }
+
+  .nftbox-modal .img-wrapper .nft-img img {
+    width: 100%;
+    height: 100%;
+  }
+
+
+  /* アイコン */
+
+  .nftbox-modal .img-wrapper .nft-img .icon_r {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    width: 90px;
+    height: fit-content;
+    min-width: 90px;
+    object-fit: contain;
+    z-index: 5;
+  }
+
+  .nftbox-modal .img-wrapper .nft-img .icon_l {
+    position: absolute;
+    bottom: 6%;
+    left: 0;
+    width: 90px;
+    height: fit-content;
+    min-width: 90px;
+    object-fit: contain;
+    z-index: 5;
+  }
+
+  @media screen and (max-width: 500px) {
+    .nftbox-modal .img-wrapper .nft-img .icon_l,
+    .nftbox-modal .img-wrapper .nft-img .icon_r {
+      width: 60px;
+      min-width: 60px;
+    }
+  }
+
+  .nftbox-modal .nftbox-modal-content {
+    width: calc(60% - 32px);
+    background-color: rgba(123, 110, 52, 0.679);
+    border-radius: 4px;
+    border: 2px solid #000;
+    padding: 16px;
+    position: relative;
+    z-index: 990;
+  }
+
+  @media screen and (max-width: 500px) {
+    .nftbox-modal .nftbox-modal-content {
+      width: 100%;
+    }
+  }
+
+  .nftbox-modal .nftbox-modal-content .inner {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(46, 45, 40, 0.679);
+    border-radius: 4px;
+    padding: 24px;
+  }
+
+  @media screen and (max-width: 500px) {
+    .nftbox-modal .nftbox-modal-content .inner {
+      padding: 8px;
+    }
+  }
+
+  .nftbox-modal .nftbox-modal-content .info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  @media screen and (max-width: 768px) {
+    .nftbox-modal .nftbox-modal-content .info {
+      gap: 8px;
+    }
+  }
+
+  .nftbox-modal .nftbox-modal-content .info .img-wrapper {
+    height: 64px;
+    width: 64px;
+    min-width: 64px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+  }
+
+  @media screen and (max-width: 768px) {
+    .nftbox-modal .nftbox-modal-content .info .img-wrapper {
+      height: 32px;
+      width: 32px;
+      min-width: 32px;
+    }
+  }
+
+  .nftbox-modal .nftbox-modal-content .info img {
+    height: 100%;
+    width: 100%;
+    min-width: 100%;
+  }
+
+  .nftbox-modal .nftbox-modal-content .info .img-wrapper.special_skill {
+    height: 86px;
+    width: 64px;
+    min-width: 64px;
+  }
+
+  @media screen and (max-width: 768px) {
+    .nftbox-modal .nftbox-modal-content .info .img-wrapper.special_skill {
+      height: 44px;
+      width: 32px;
+      min-width: 32px;
+    }
+  }
+
+  .nftbox-modal .nftbox-modal-content .info .img-wrapper.breaker-icon {
+    background-image: url(/img/nft-box/icon_breaker.png);
+    /* height: 40px;
+    width: 40px;
+    min-width: 40px; */
+  }
+
+  .nftbox-modal .nftbox-modal-content .info .img-wrapper.grappler-icon {
+    background-image: url(/img/nft-box/icon_grappler.png);
+  }
+
+  .nftbox-modal .nftbox-modal-content .info .img-wrapper.ninja-icon {
+    background-image: url(/img/nft-box/icon_ninja.png);
+  }
+
+  .nftbox-modal .nftbox-modal-content .info .img-wrapper.psychic-icon {
+    background-image: url(/img/nft-box/icon_psychic.png);
+  }
+
+  .nftbox-modal .nftbox-modal-content .info .img-wrapper.guardian-icon {
+    background-image: url(/img/nft-box/icon_guardian.png);
+  }
+
+  .nftbox-modal .nftbox-modal-content .info .img-wrapper.samurai-icon {
+    background-image: url(/img/nft-box/icon_samurai.png);
+  }
+
+  .nftbox-modal .nftbox-modal-content .info p {
+    font-size: 24px;
+    font-weight: 700;
+    text-shadow: 0px 2px 2px #000;
+  }
+
+  .nftbox-modal .btn {
+    max-width: 170px;
+  }
+
+  .nftbox-modal .dialog-footer {
+    position: relative;
+    z-index: 990;
+  }
+
+  .nftbox-modal .nftbox-modal-content .inner.modal_texts_icon_wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 16px;
+    max-width: 1000px;
+  }
+
+  @media screen and (max-width: 500px) {
+    .nftbox-modal .nftbox-modal-content .inner.modal_texts_icon_wrap {
+      gap: 8px;
+    }
+  }
+
+  .nftbox-modal .nftbox-modal-inner.mxw_1000 {
+    max-width: 1200px;
+  }
+
+  .nftbox-modal .nftbox-modal-content .inner.modal_texts_icon_wrap .info img {
+    height: auto;
+    width: 64px;
+    min-width: 32px;
+    max-height: 100%;
+  }
+
+  @media screen and (max-width: 500px) {
+    .nftbox-modal .nftbox-modal-content .inner.modal_texts_icon_wrap .info img {
+      height: auto;
+      width: 32px;
+      min-width: 32px;
+      max-height: 100%;
+    }
+  }
+
+  .nftbox-modal .nftbox-modal-content .info p {
+    font-size: 24px;
+  }
+
+  @media screen and (max-width: 920px) {
+    .nftbox-modal .nftbox-modal-content .info p {
+      font-size: 20px;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .nftbox-modal .nftbox-modal-content .info p {
+      font-size: 18px;
+    }
+  }
+
+  @media screen and (max-width: 500px) {
+    .nftbox-modal .nftbox-modal-content .info p {
+      font-size: 16px;
+    }
+  }
+
+  @media screen and (max-width: 920px) {
+    .nftbox-modal .nftbox-modal-inner.mxw_1000 {
+      gap: 24px;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .nftbox-modal .nftbox-modal-inner.mxw_1000 {
+      gap: 16px;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding-top: 0px;
+    }
+    .nftbox-modal .nftbox-modal-inner.mxw_1000 .nftbox-modal-content {
+      width: 100%;
+      max-width: 500px;
+    }
+    .nftbox-modal .nftbox-modal-content .info .img-wrapper {
+      background-size: 40px;
+    }
+    .nftbox-modal .nftbox-modal-content .inner.modal_texts_icon_wrap .info .img {
+      width: 44px;
+    }
+  }
+
+  @media screen and (max-width: 500px) {
+    .nftbox-modal .nftbox-modal-inner.mxw_1000 {
+      padding-top: 0px;
+    }
+  }
+
+
+  /* nftbox open charm */
+
+  .nftbox_open_charm_cnt h3 {
+    font-size: 26px;
+    font-weight: bold;
+    text-shadow: 0px 2px 2px #000;
+  }
+
+  .nftbox_open_charm_cnt .grade_row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 8px;
+  }
+
+  .grade_row_item {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 6px;
+    box-shadow: 0 0 4px #537199;
+  }
+
+  .grade_row_item .grade_row_item_ttl {
+    background: #1A212C;
+    color: #8B9FC4;
+    width: 100%;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: 0px 2px 2px #000;
+    border-bottom: solid 1px #000;
+    line-height: 1.5;
+    padding: 1px;
+    border-radius: 6px 6px 0 0;
+    -webkit-border-radius: 6px 6px 0 0;
+    -moz-border-radius: 6px 6px 0 0;
+    -ms-border-radius: 6px 6px 0 0;
+    -o-border-radius: 6px 6px 0 0;
+  }
+
+  .grade_row_item .grade_row_item_cnt {
+    background: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 4px 0;
+    text-shadow: 0px 2px 2px #000;
+    border-radius: 0 0 6px 6px;
+    -webkit-border-radius: 0 0 6px 6px;
+    -moz-border-radius: 0 0 6px 6px;
+    -ms-border-radius: 0 0 6px 6px;
+    -o-border-radius: 0 0 6px 6px;
+  }
+
+  .effect_row {
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 6px;
+    margin-top: 8px;
+    box-shadow: 0 0 4px #537199;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+  }
+
+  .effect_row_ttl {
+    font-size: 22px;
+    font-weight: 700;
+    color: #8B9FC4;
+    text-shadow: 0px 2px 2px #000;
+  }
+
+  .effect_row_cnt {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .effect_row_cnt_item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+  }
+
+  .effect_row_cnt_item .lock {
+    position: absolute;
+    left: 30px;
+    width: 14px;
+    bottom: 0;
+    display: none;
+  }
+
+  .effect_row_cnt_item.locked .lock {
+    display: block;
+  }
+
+  .effect_row_cnt_item img {
+    width: 100%;
+    max-width: 44px;
+  }
+
+  .effect_row_cnt_item span {
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .effect_row_cnt_item.locked span {
+    color: #6b6b6b;
+  }
+
+  .modal_info_table tr:first-of-type td {
+    padding-bottom: 20px;
+  }
+
+  @media screen and (max-width: 768px) {
+    .nftbox_open_charm_cnt .grade_row {
+      gap: 10px;
+    }
+    .nftbox_open_charm_cnt h3 {
+      font-size: 16px;
+    }
+    .grade_row_item .grade_row_item_ttl {
+      font-size: 12px;
+    }
+    .effect_row_cnt_item span,
+    .grade_row_item .grade_row_item_cnt {
+      font-size: 12px;
+    }
+    .effect_row_ttl {
+      font-size: 14px;
+    }
+    .effect_row_cnt_item img {
+      max-width: 20px;
+    }
+    .effect_row_cnt_item .lock {
+      left: 12px;
+      width: 8px;
+    }
+    .container-center-horizontal.modal.status-open.charm_open_modal {
+      display: block;
+      top: 0;
+      background: url(/img/nft-box/bg_nftbox.png) center no-repeat;
+      background-size: cover;
+    }
+    .container-center-horizontal.modal.status-open.charm_open_modal .nftbox-modal {
+      overflow-y: scroll;
+    }
+    .container-center-horizontal.modal.status-open.charm_open_modal .nftbox-modal .bg-img {
+      display: none;
+    }
+    .container-center-horizontal.modal.status-open.charm_open_modal .nftbox-modal .nftbox-modal-inner.mxw_1000 {
+      padding-top: 50px;
+    }
+    .addp-card-box {
+      width: 64%;
+    }
+    .effect_row_cnt_item,
+    .effect_row_cnt {
+      gap: 6px;
+    }
+  }
+}

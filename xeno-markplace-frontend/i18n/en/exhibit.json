@@ -1,0 +1,17 @@
+{
+    "amountNumber": "Please enter 10 Market Money or more.",
+    "amountMin": "The minimum listing price is 10 Market Money.",
+    "success": "Marketplace listing has been completed.",
+    "fail": "Exhibit failed",
+    "title": "Enter exhibit information",
+    "amount": "Sales Price",
+    "text1": "Sales Fee：",
+    "text2": "Sales Profit：",
+    "text3": "You can cancel the listing or change the selling price before another user buys it.",
+    "cancel": "Cancel",
+    "ok": "Listing",
+    "note": "The minimum sales price is 10 Market Money.",
+    "information1": "Earned amount ",
+    "information2": "will be transferred to your wallet",
+    "alert": "※Sales profit will be sent directly to your wallet."
+}

@@ -1,0 +1,13 @@
+{
+    "buttonBuy":"BUY",
+    "buttonSell":"SELL",
+    "buttonWithdraw": "EXPORT",
+    "buttonCancel": "Listing Cancel",
+    "buttonChangePrice": "Change The Listing Amount",
+    "title": "Status",
+    "RARE": "RARITY",
+    "FACE": "FACE",
+    "EYE": "EYE",
+    "HEAD": "HEAD",
+    "no_exhibited": "No Exhibited"
+}

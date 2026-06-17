@@ -1,0 +1,19 @@
+{
+    "title": "NFT-BOX購入",
+    "buynftbox_title":  "価格",
+    "buynftbox_midtext": ":",
+    "buynftbox_button": "購入",
+    "buynftbox_text_distribution": "配布予定",
+    "buynftbox_text_tomorrow": "翌営業日",
+    "buynftbox_text_term": "開封期限",
+    "buynftbox_text_days": "7日間",
+    "buynftbox_text_classification": "BOX種別",
+    "buynftbox_text_xeno": "XENO",
+    "buynftbox_text_charm": "CHARM",
+    "buynftbox_text_weapon": "WEAPON",
+    "buynftbox_canselbutton": "キャンセル",
+    "buynftbox_success_notice": "NFT-BOXを獲得しました。翌営業日以降順次配布いたします。",
+    "buynftbox_success_not_be_exhibited": "BOX開封後2週間は出品できません。",
+    "buynftbox_gcoins_for_opening": "NFT-BOXの開封には別途Gコインが必要となります。",
+    "buynftbox_banner_title": "購入はこちら"
+}

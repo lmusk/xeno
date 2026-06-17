@@ -1,0 +1,326 @@
+/* fontfamily */
+@font-face {
+    font-family: "Yu-Gothic-UI";
+    font-style: normal;
+    font-weight: 400;
+    src: url("../fonts/Yu-Gothic-UI-Regular.woff") format("woff"),
+        url("../fonts/Yu-Gothic-UI-Regular.eot") format("eot");
+    font-display: swap;
+}
+@font-face {
+    font-family: "Yu-Gothic-UI";
+    font-style: normal;
+    font-weight: 700;
+    src: url("../fonts/Yu-Gothic-UI-Bold.woff") format("woff"),
+        url("../fonts/Yu-Gothic-UI-Bold.eot") format("eot");
+    font-display: swap;
+}
+
+:root { 
+  --azure: #3262ad;
+  --blush-pink: #f26ff7;
+  --bunker: #141417;
+  --bunker-2: #0d1015;
+  --charade: #292e36;
+  --cod-gray: #09090a;
+  --eerie-black: #1e1e1e;
+  --eerie-black-2: #19191c;
+  --eerie-black-3: #1e1e1ebf;
+  --indigo: #507cc1;
+  --mako: #464c55;
+  --mint-green: #9fff74;
+  --nepal: #92a4bf;
+  --nevada: #646a7b;
+  --onyx: #36383bbf;
+  --oslo-gray: #888e96;
+  --salmon: #ff8974;
+  --spindle: #b2d0ff;
+  --spray: #45B7FF;
+  --white: #ffffff;
+  --wild-blue-yonder: #7a8cb798;
+
+  /* ボタンの共通スタイル */
+  --button-bg-color: #005FD6;
+  --button-border-color: #ffffff;
+  --button-text-shadow-color:#00052082;
+
+  --side-bar-bg-color: #19191ccc;
+ 
+  --font-size-l: 11px;
+  --font-size-m: 10px;
+  --font-size-xl: 12px;
+  --font-size-xxl: 14px;
+  --font-size-xxxl: 16px;
+  --font-size-xxxxl: 18px;
+  --font-size-xxxxxl: 22px;
+  --font-size-xxxxxxl: 24px;
+ 
+  --font-family-corporate_logo_ver2: "corporate-logo-ver2", sans-serif;
+  --font-family-corporatelogo_ver2-bold: "Yu-Gothic-UI", sans-serif;
+  --font-family-helveticaneue-bold: "HelveticaNeue-Bold", Helvetica;
+  --font-family-helveticaneue-medium: "HelveticaNeue-Medium", Helvetica;
+  --font-family-noto_sans_jp: "Noto Sans JP", Helvetica;
+  --font-family-notosans_jp-medium: "NotoSans JP-Medium", Helvetica;
+  --font-family-rogsan_serif_std-b: "RoGSan Serif Std-B", Helvetica;
+}
+.rogsanserifstd-b-normal-white-10px {
+  color: var(--white);
+  font-family: var(--font-family-rogsan_serif_std-b);
+  font-size: var(--font-size-m);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.rogsanserifstd-b-normal-oslo-gray-10px {
+  color: var(--oslo-gray);
+  font-family: var(--font-family-rogsan_serif_std-b);
+  font-size: var(--font-size-m);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.rogsanserifstd-b-normal-white-12px {
+  color: var(--white);
+  font-family: var(--font-family-rogsan_serif_std-b);
+  font-size: var(--font-size-xl);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.corporatelogover2-bold-white-16px {
+  color: var(--white);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-xxxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.helveticaneue-bold-white-10px {
+  color: var(--white);
+  font-family: var(--font-family-helveticaneue-bold);
+  font-size: var(--font-size-m);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-white-11px {
+  color: var(--white);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-l);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.helveticaneue-bold-white-12px {
+  color: var(--white);
+  font-family: var(--font-family-helveticaneue-bold);
+  font-size: var(--font-size-xl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.notosansjp-bold-white-14px {
+  color: var(--white);
+  font-family: var(--font-family-noto_sans_jp);
+  font-size: var(--font-size-xxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-oslo-gray-16px {
+  color: var(--oslo-gray);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-xxxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-mint-green-16px {
+  color: var(--mint-green);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-xxxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.rogsanserifstd-b-normal-white-22px {
+  color: var(--white);
+  font-family: var(--font-family-rogsan_serif_std-b);
+  font-size: var(--font-size-xxxxxl);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.corporatelogover2-bold-white-12px {
+  color: var(--white);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-xl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.notosansjp-medium-white-18px {
+  color: var(--white);
+  font-family: var(--font-family-notosans_jp-medium);
+  font-size: var(--font-size-xxxxl);
+  font-style: normal;
+  font-weight: 500;
+}
+
+.corporatelogover2-bold-white-22px {
+  color: var(--white);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-xxxxxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-spray-16px {
+  color: var(--spray);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-xxxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-oslo-gray-24px {
+  color: var(--oslo-gray);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.rogsanserifstd-b-normal-white-26px {
+  color: var(--white);
+  font-family: var(--font-family-rogsan_serif_std-b);
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.rogsanserifstd-b-normal-white-20px {
+  color: var(--white);
+  font-family: var(--font-family-rogsan_serif_std-b);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.corporatelogover2-bold-spindle-26px {
+  color: var(--spindle);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-spray-11px {
+  color: var(--spray);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-l);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-white-14px {
+  color: var(--white);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-xxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-white-12px-2 {
+  color: var(--white);
+  font-family: var(--font-family-corporate_logo_ver2);
+  font-size: var(--font-size-xl);
+}
+
+.corporatelogover2-bold-white-9px {
+  color: var(--white);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: 9px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-salmon-16px {
+  color: var(--salmon);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-xxxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-white-18px {
+  color: var(--white);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-xxxxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.notosansjp-normal-white-22px {
+  color: var(--white);
+  font-family: var(--font-family-noto_sans_jp);
+  font-size: var(--font-size-xxxxxl);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.notosansjp-normal-white-16px {
+  color: var(--white);
+  font-family: var(--font-family-noto_sans_jp);
+  font-size: var(--font-size-xxxl);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.rogsanserifstd-b-normal-oslo-gray-20px {
+  color: var(--oslo-gray);
+  font-family: var(--font-family-rogsan_serif_std-b);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.corporatelogover2-bold-oslo-gray-11px {
+  color: var(--oslo-gray);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-l);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-salmon-11px {
+  color: var(--salmon);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-l);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-mint-green-11px {
+  color: var(--mint-green);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-l);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-nepal-22px {
+  color: var(--nepal);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: var(--font-size-xxxxxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.corporatelogover2-bold-white-20px {
+  color: var(--white);
+  font-family: var(--font-family-corporatelogo_ver2-bold);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+}

@@ -1,0 +1,189 @@
+.nft-buyboxmodal {
+    .nft-buybox-cnt {
+        background-color: var(--eerie-black-2);
+        box-shadow: 0 0 10px #0000004d;
+        border: 1px solid #00D3FF;
+        border-radius: 2px;
+        width: 400px;
+    }
+
+    .nft-buybox-cnt .dialog-title {
+        margin: 28px auto 0px auto;
+    }
+
+    .nft-buybox-cnt .dialog-row {
+        width: 300px;
+    }
+
+    .nft-buybox-cnt .dialog-row .btn {
+        width: 50%;
+        height: 40px;
+    }
+
+    .nft-buybox-items {
+        display: flex;
+        flex-flow: column;
+        gap: 12px;
+        align-items: center;
+        justify-content: center;
+        height: fit-content;
+        color: var(--white);
+        padding: 16px;
+        border: 1px solid #707070;
+        background-color: var(--eerie-black-2);
+        position: relative;
+        z-index: 1;
+        // TODO NFT-BOXセールのヒカルが完売後オミット
+        // &::after{
+        //     content: "";
+        //     position: absolute;
+        //     z-index: -1;
+        //     top: 50%;
+        //     right: 50%;
+        //     transform: translate(50%,-50%);
+        //     height: 100%;
+        //     width: 100%;
+        //     background-image: url("/img/nft-box/bg_hikaru.png");
+        //     background-size: contain;
+        //     background-repeat: no-repeat;
+        //     background-position: center;
+        //     opacity: 0.5;
+        // }
+    }
+
+    .nft-buybox-items.m0 {
+        margin: 0;
+    }
+
+    .nft-buybox-items.bordernone {
+        border: none;
+    }
+
+    .nft-buybox-c {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+    }
+
+    .nft-buybox {
+        width: 150px;
+        height: 200px;
+    }
+
+    .nft-buybox-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .nft-buybox-text {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+        line-height: 1.2;
+
+        @media screen and (max-width: 768px) {
+            width: 70%;
+        }
+        .nft-buyboy-right {
+            display: flex;
+            align-items: center;
+        }
+        &:first-child{
+            margin-bottom: 8px;
+            p{
+                font-size: 16px;
+                @media screen and (max-width: 768px) {
+                    font-size: 14px;
+                }
+            }
+        }
+        p{
+            text-align: left;
+            font-size: 14px;
+            @media screen and (max-width: 768px) {
+                font-size: 12px;
+            }
+            &:first-child{
+                width: 80px;
+                &.en{
+                    width: 115px;
+                }
+                &.ticket{
+                    width: 100px;
+                    min-width: 100px;
+                }
+            }
+            &:last-child{
+                width: 90px;
+                margin-left: 16px;
+                &.en{
+                    width: 90px;
+                }
+                &.ticket{
+                    width: 120px;
+                    min-width: 120px;
+                    white-space: nowrap;
+                    line-height: 1.4;
+                }
+            }
+        }
+        .btn-icon{
+            margin-left: -3px;
+        }
+    }
+
+    .info{
+        line-height: 1.2;
+        text-align: center;
+        font-size: 14px;
+        @media screen and (max-width: 768px) {
+            font-size: 12px;
+        }
+        &.f12{
+            font-size: 12px;
+            @media screen and (max-width: 768px) {
+                font-size: 10px;
+            }
+        }
+    }
+
+    .login-item_row_inner .large-btn {
+        width: 100%;
+        height: 35px;
+        font-size: 10px;
+        background: #1c9a7c;
+    }
+
+    @media screen and (max-width: 699px) {
+        #signin .dialog {
+            width: 400px;
+            padding: 30px 50px 70px;
+        }
+
+        .login {
+            /* margin-top: 40px; */
+        }
+    }
+
+    @media screen and (max-width: 499px) {
+        .nft-buybox-cnt {
+            width: 350px;
+            gap: 20px;
+        }
+    }
+
+    .nft_box_error_msg_list p {
+        color: red;
+        font-size: 14px;
+        line-height: 18px;
+        margin-bottom: 8px;
+        &:last-of-type {
+            margin-bottom: 0;
+        }
+    }
+}

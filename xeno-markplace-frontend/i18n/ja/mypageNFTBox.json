@@ -1,0 +1,12 @@
+{
+  "title": "NFT-BOX開封",
+  "submit_btn": "開封",
+  "close_btn": "キャンセル",
+  "alert": "この操作は取消すことができません。\n返金は受け付けておりません。",
+  "alert_balance": "コインが不足しています。",
+  "gxe_title": "消費Gコイン　",
+  "uxe_title": "消費Uコイン　",
+  "rarely": "レアリティ",
+  "class": "クラス",
+  "skill": "効果"
+}

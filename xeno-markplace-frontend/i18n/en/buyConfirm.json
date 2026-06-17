@@ -1,0 +1,12 @@
+{
+  "title": "Purchasing Character/Item",
+  "buy_text": "Purchase Amount",
+  "epoch_point": "Market Money",
+  "alert": "Please note that this action cannot be canceled, \nand refunds/returns are not accepted.",
+  "questions": "Please note that this action cannot be canceled, \nand refunds/returns are not accepted.",
+  "nft_lock_alert": "Once an item has been purchased,\nit cannot be exhibited or withdrawn for 14 days.",
+  "nft_reroll_alert": "Passive Skills and Reroll Counts may not be up to date for the first 15 minutes after the exhibit.",
+  "btn_buy": "Buy",
+  "btn_close": "Cancel",
+  "success": "success"
+}

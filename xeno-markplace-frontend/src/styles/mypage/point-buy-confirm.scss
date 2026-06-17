@@ -1,0 +1,59 @@
+.point-buy-confirm{
+  .PBUY-dialog{
+    gap: 55px;
+    width: 530px;
+  }
+  .PBUYpoint-text-cnt{
+    gap: 18px;
+  }
+  .PBUYpointtext{
+    font-size: 20px !important;
+  }
+  .PBUYpointsubtext{
+    font-size: 16px !important;
+  }
+  .PBUY-col{
+    align-items: center;
+    justify-content: center;
+    width: 60%;
+    margin-top: 20px;
+  }
+  .PBUY-row{
+    width: 100%;
+  }
+  .PBUY-row-text-first{
+    width: 35%;
+    white-space: nowrap;
+  }
+  .PBUY-row-text{
+    width: 30%;
+    white-space: nowrap;
+  }
+  .PBUY-red-text{
+    margin-top: 15px;
+  }
+  .PBUY-red{
+    color: #FF0000 !important;
+    white-space: nowrap !important;
+  }
+  .PBUY-dialog-footer{
+    margin: 30px 0px 40px;
+  }
+  .PBUY-footer{
+    gap: 20px;
+  }
+  .PBUY-btn-negative{
+    white-space: nowrap;
+  }
+  .PBUY-btn-blue{
+    white-space: nowrap;
+    background: linear-gradient(#507CC1, #244367);
+    border: 1px solid #46628D;
+    border-radius: 3px;
+  }
+  @media screen and (max-width: 500px){
+    .PBUY-dialog{
+      width: 90vw;
+    }
+  }
+}

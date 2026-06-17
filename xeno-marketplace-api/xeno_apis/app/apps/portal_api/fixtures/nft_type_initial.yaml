@@ -1,0 +1,30 @@
+- model: portal_api.nfttype
+  pk: 1
+  fields:
+    code: XENO
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nfttype
+  pk: 2
+  fields:
+    code: WEAPON
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nfttype
+  pk: 3
+  fields:
+    code: CHARM
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nfttype
+  pk: 4
+  fields:
+    code: NFT-ART
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nfttype
+  pk: 5
+  fields:
+    code: NFT-BOX
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00

@@ -1,0 +1,23 @@
+{
+  "class": "الفئة",
+  "filter": "التصنيف",
+  "rarity": "الندرة",
+  "level": "المستوى",
+  "charge": "شحن",
+  "specialSkill": "مهارة خاصة",
+  "passiveSkill": "مهارة كامنة",
+  "name": "الاسم",
+  "parts": "القطع",
+  "series": "السلسلة",
+  "bracelet": "سوار",
+  "necklace": "قلادة",
+  "earrings": "خاتم",
+  "skillCard": "مهارة كامنة",
+  "specialCollaboration": "تعاون خاص",
+  "hikaru": "هيكارو",
+  "mayweather": "مايويذر",
+  "anniePacquiao": "ماني باكياو",
+  "clear": "مسح",
+  "search": "بحث",
+  "breakingDownCollaboration" : "تفصيل"
+}

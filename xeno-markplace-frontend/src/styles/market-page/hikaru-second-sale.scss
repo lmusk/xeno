@@ -1,0 +1,3000 @@
+@charset "UTF-8";
+
+.marketplace-top-wrapper {
+    .final-sale {
+        background: linear-gradient(170deg, #271800 0%, #452b00 100%);
+
+        * {
+            -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+            line-height: 1.5em;
+        }
+
+        .content-inner {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+
+        .container_full {
+            max-width: 1632px;
+            margin: 0 auto;
+            padding-left: 16px;
+            padding-right: 16px;
+
+            @media screen and (max-width: 1220px) {
+                max-width: 760px;
+            }
+        }
+
+        section {
+            padding: 20px;
+            display: block;
+            margin: 0;
+            padding: 0;
+            border: 0;
+            outline: 0;
+            background: transparent;
+        }
+
+        h2 {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        h3 {
+            display: block;
+            font-size: 1.17em;
+            margin-block-start: 1em;
+            margin-block-end: 1em;
+            margin-inline-start: 0px;
+            margin-inline-end: 0px;
+            font-weight: bold;
+        }
+
+        p {
+            font-size: 14px;
+        }
+
+        img {
+            pointer-events: none;
+            vertical-align: bottom;
+        }
+
+        .fv {
+            position: relative;
+
+            img {
+                width: 100%;
+            }
+        }
+
+        .pc {
+            display: block;
+
+            @media screen and (max-width: 768px) {
+                display: none;
+            }
+        }
+
+        .sp {
+            display: none;
+
+            @media screen and (max-width: 768px) {
+                display: block;
+            }
+        }
+
+        .mx_auto {
+            margin-left: auto;
+            margin-right: auto;
+            width: fit-content;
+        }
+
+        .mb10 {
+            margin-bottom: 10px !important;
+        }
+
+        .mt10 {
+            margin-top: 10px !important;
+        }
+
+        .mb__20 {
+            margin-bottom: -20px !important;
+        }
+
+        .pt20 {
+            padding: 20px !important;
+        }
+
+        .grid_row_span_2 {
+            grid-row: span 2;
+        }
+
+        .grid_row_span_3 {
+            grid-row: span 3;
+        }
+
+        .buy_btn {
+            cursor: pointer;
+            font-family: "Noto Sans";
+            font-weight: normal;
+            font-size: 25px;
+            line-height: 70px;
+            text-align: center;
+            color: #ffce00;
+            border-radius: 30px;
+            font-family: "メイリオ", "Meiryo", sans-serif;
+            background: linear-gradient(0deg, #000000 0%, #3b3b3b 100%);
+            border: 3px solid #ffce00;
+            font-weight: 700;
+            width: 255px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            margin: 16px auto 8px auto;
+            transition: all 0.4s;
+            text-decoration: none;
+            @media screen and (max-width: 1340px) {
+                font-size: 20px;
+            }
+            @media screen and (max-width: 768px) {
+                font-size: 25px;
+                margin: 10px auto 6px auto;
+            }
+            &:hover {
+                color: #fadd6a;
+                img {
+                    transform: translateX(2px);
+                }
+            }
+            &.ticket {
+                background: linear-gradient(0deg, #000 0%, #3b3b3b 100%);
+                border: 3px solid #ffce00;
+                &:hover {
+                    background: linear-gradient(0deg, #000 0%, #3b3b3b 100%);
+                    color: #ffce00;
+                    opacity: 0.8;
+                }
+            }
+
+            img {
+                transition: all 0.4s;
+                position: absolute;
+                right: 20px;
+                @media screen and (max-width: 1340px) {
+                    height: 20px;
+                    right: 16px;
+                }
+            }
+            &.disable{
+                filter:brightness(0.8);
+                cursor:not-allowed;
+                color: #828282;
+                border: 3px solid #828282;
+                &:hover {
+                    color: #828282;
+                    img {
+                        transform: translateX(0);
+                    }
+                }
+                img {
+                    opacity: 0.6;
+                }
+            }
+        }
+
+        .sale_notice {
+            font-size: 12px;
+            text-align: center;
+            @media screen and (max-width: 768px) {
+                font-size: 11px;
+            }
+        }
+
+        .info {
+            padding: 60px 20px;
+
+            .content-inner {
+                width: 60%;
+                max-width: 900px;
+                @media screen and (max-width: 768px) {
+                    width: 100%;
+                }
+
+                .decoration_txt {
+                    font-family: "Noto Sans JP";
+                    font-weight: bold;
+                    font-size: 24px;
+                    letter-spacing: 0.04em;
+                    line-height: 1.4;
+                    text-align: center;
+                    color: #fff;
+                    text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+                    span {
+                        color: #ffce00;
+                        text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+                    }
+                }
+
+                .lottery__lead-text {
+                    font-family: "Noto Sans JP";
+                    font-weight: 500;
+                    font-size: 12px;
+                    line-height: 22.5px;
+                    color: #fff;
+                    text-align: left;
+                    width: fit-content;
+                    margin: 0 auto;
+                }
+            }
+        }
+
+        .info-time {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: url(/img/final-sale/feature/frame.png) 50% no-repeat;
+            background-size: contain;
+            text-align: center;
+            padding: 38px 100px;
+            margin: 0 auto !important;
+            font-family: "Noto Sans JP";
+            font-weight: bold;
+            font-size: 28px;
+            line-height: 63px;
+            text-align: center;
+            color: #fff;
+            border: 1px solid rgba(0, 0, 0, 0);
+            text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+            @media screen and (max-width: 1260px) {
+                padding: 17px 0px;
+                font-size: 24px;
+            }
+            @media screen and (max-width: 768px) {
+                font-size: 16px;
+                background: url(/img/final-sale/feature/frame_sp.png) center no-repeat;
+                background-size: 100% 100%;
+                white-space: nowrap;
+                padding: 17px 0px;
+                margin: 0 auto 24px auto !important;
+
+                span {
+                    display: block;
+                    text-align: center;
+
+                    &.sp {
+                        display: block;
+                    }
+
+                    &.pc {
+                        display: none;
+                    }
+
+                    &.sp_top {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                }
+            }
+            &.en {
+                font-size: 20px;
+                white-space: nowrap;
+                flex-direction: column;
+                @media screen and (max-width: 1200px) {
+                    font-size: 16px;
+                }
+                @media screen and (max-width: 768px) {
+                    font-size: 14px;
+                    padding: 40px 0px;
+                    background: url(/img/final-sale/feature/frame_sp.png) center no-repeat;
+                    background-size: contain;
+                    width: 100%;
+                }
+                span:nth-child(2) {
+                    transform: rotate(90deg);
+                    line-height: 1;
+                }
+            }
+        }
+
+        .leaves_deco {
+            border-radius: 20px;
+            background: transparent;
+            border: 4px solid #ffce00;
+            position: relative;
+            padding: 42px 56px;
+            width: fit-content;
+            margin-top: 84px !important;
+            @media screen and (max-width: 1260px) {
+                padding: 20px 14px;
+                img {
+                    top: -44px;
+                    width: 130px;
+                }
+                .large-title {
+                    font-size: 32px;
+                }
+            }
+            @media screen and (max-width: 768px) {
+                margin-top: 60px !important;
+                font-size: 28px;
+                line-height: 1.5;
+                padding: 16px 24px;
+                .large-title {
+                    font-size: 24px;
+                }
+            }
+
+            img {
+                position: absolute;
+                top: -60px;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+
+        .large-title {
+            font-family: "Noto Sans JP";
+            font-weight: bold;
+            font-size: 28px;
+            letter-spacing: 0.2em;
+            line-height: 50px;
+            text-align: center;
+            color: #ffce00;
+            text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .content-inner > :last-child {
+            margin-bottom: 0;
+        }
+
+        .content-inner > * {
+            margin: 30px auto;
+        }
+
+        .lottery__lead-text {
+            margin-top: 10px !important;
+            text-align: center;
+        }
+
+        .lottery-rate {
+            overflow: hidden;
+            padding-bottom: 30px;
+            position: relative;
+            z-index: 1;
+
+            .plate-title {
+                -webkit-filter: drop-shadow(0 0 3px rgba(0, 213, 255, 0.509));
+                filter: drop-shadow(0 0 3px rgba(0, 213, 255, 0.509));
+            }
+
+            .plate-title__text {
+                color: #fff;
+                letter-spacing: 2px;
+                -webkit-filter: drop-shadow(0 0 6px #000);
+                filter: drop-shadow(0 0 6px black);
+            }
+        }
+
+        .plate-title {
+            position: relative;
+            text-align: center;
+
+            svg {
+                max-width: 100%;
+            }
+        }
+
+        .plate-title__text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            -webkit-transform: translate(-50%, -50%);
+            -ms-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+            color: #453823;
+            font-weight: 700;
+            font-size: 20px;
+            letter-spacing: 7px;
+            padding-bottom: 5px;
+            text-align: center;
+        }
+
+        .note-list {
+            li {
+                font-size: 12px;
+                padding-left: 1em;
+                text-indent: -1em;
+
+                &::before {
+                    content: "※";
+                }
+
+                &:first-child {
+                    margin-top: 30px;
+                }
+
+                &.note {
+                    color: #ff4848;
+                }
+            }
+        }
+
+        .in_buy {
+            margin: 86px auto 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+
+            .img_wrap {
+                max-width: 250px;
+                width: 100%;
+            }
+
+            .deco_txt {
+                font-family: "Noto Sans JP";
+                font-weight: bold;
+                font-size: 37px;
+                line-height: 52px;
+                text-align: left;
+                color: #fff;
+                border: 1px solid rgba(0, 0, 0, 0);
+                text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+                position: relative;
+
+                span {
+                    color: #ffce00;
+                }
+
+                &::before {
+                    position: absolute;
+                    content: "";
+                    top: -30px;
+                    right: 0;
+                    width: 240px;
+                    height: 2px;
+                    transform: rotate(190deg);
+                    background: #fff;
+                }
+
+                &::after {
+                    position: absolute;
+                    right: 0;
+                    content: "";
+                    bottom: -40px;
+                    width: 240px;
+                    height: 2px;
+                    transform: rotate(350deg);
+                    background: #fff;
+                }
+            }
+        }
+
+        .img_wrap {
+            width: 100%;
+        }
+
+        .color_yellow {
+            color: #ffce00;
+        }
+
+        .common_des {
+            font-family: "Noto Sans JP";
+            font-weight: 500;
+            font-size: 25px;
+            letter-spacing: 0.04em;
+            line-height: 37.5px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .txt_center {
+            text-align: center;
+        }
+
+        .mt50 {
+            margin-top: 50px !important;
+        }
+
+        .mt100 {
+            margin-top: 100px !important;
+        }
+
+        .round_btn {
+            padding: 22px 80px;
+            width: fit-content;
+            border: none;
+            outline: none;
+            border-radius: 100px;
+            background: linear-gradient(0deg, #915a00 0%, #dbd651 100%);
+            font-family: "Noto Sans";
+            font-weight: normal;
+            font-size: 28px;
+            text-align: center;
+            color: #fff;
+            position: relative;
+            cursor: pointer;
+
+            span {
+                font-weight: bold;
+            }
+
+            img {
+                position: absolute;
+                right: 32px;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+        }
+
+        .two_icon_ttl {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 30px;
+            position: relative;
+            width: 100%;
+            max-width: 680px;
+
+            img {
+                width: 42px;
+                height: 56px;
+            }
+
+            span {
+                font-family: "Noto Sans JP";
+                font-weight: bold;
+                font-size: 34px;
+                letter-spacing: 0.1em;
+                line-height: 50px;
+                text-align: center;
+                color: #fff;
+                text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+            }
+
+            &::after {
+                content: "";
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                background: #fff;
+                height: 9px;
+                border-radius: 4.5px;
+            }
+        }
+
+        .mt170 {
+            margin-top: 170px !important;
+        }
+
+        .mt200 {
+            margin-top: 200px;
+        }
+
+        .pb200 {
+            padding-bottom: 200px;
+        }
+
+        .svs3 {
+            font-family: "Noto Sans JP";
+            font-weight: bold;
+            font-size: 30px;
+            letter-spacing: 0.04em;
+            line-height: 45px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .sn_btns {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 36px;
+
+            .img_wrap {
+                max-width: 350px;
+                width: 100%;
+                cursor: pointer;
+            }
+        }
+
+        .has_two_line {
+            font-family: "Noto Sans JP";
+            font-weight: bold;
+            font-size: 30px;
+            letter-spacing: 0.04em;
+            line-height: 45px;
+            text-align: center;
+            color: #fff;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+
+            &::before {
+                content: "";
+                display: block;
+                height: 50px;
+                width: 2px;
+                background-color: #fff;
+                transform: rotate(-15deg);
+                @media screen and (max-width: 768px) {
+                    transform: rotate(-10deg);
+                }
+            }
+
+            &::after {
+                content: "";
+                display: block;
+                height: 50px;
+                width: 2px;
+                background-color: #fff;
+                transform: rotate(15deg);
+                @media screen and (max-width: 768px) {
+                    transform: rotate(10deg);
+                }
+            }
+
+            &.lg {
+                gap: 24px;
+                @media screen and (max-width: 768px) {
+                    gap: 8px;
+                }
+                &::after,
+                &::before {
+                    height: 72px;
+                    @media screen and (max-width: 768px) {
+                        height: 56px;
+                    }
+                }
+            }
+
+            p {
+                font-size: 22px;
+                text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+                @media screen and (max-width: 768px) {
+                    font-size: 15px;
+                    white-space: nowrap;
+                }
+                span {
+                    color: #ffce00;
+                }
+            }
+        }
+
+        @media screen and (min-width: 640px) {
+            .pc-dnone {
+                display: none !important;
+            }
+
+            .lottery__table {
+                padding: 10px 30px 20px;
+            }
+
+            .lottery__table__inner > .--icon:after {
+                content: "";
+                width: 22px;
+                height: 22px;
+                margin-left: 5px;
+            }
+        }
+
+        .item__split,
+        .item__split--plus {
+            text-align: center;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .mark_left,
+            .mark_right {
+                position: relative;
+                width: 40px;
+                height: 1px;
+                background: #ffce00;
+            }
+
+            .mark_left {
+                margin-right: 40px;
+            }
+
+            .mark_right {
+                margin-left: 40px;
+            }
+
+            .mark_left::before {
+                position: absolute;
+                content: "●";
+                font-size: 16px;
+                color: #ffce00;
+                line-height: 10px;
+                top: -5px;
+                left: -2px;
+            }
+
+            .mark_right::after {
+                position: absolute;
+                content: "●";
+                font-size: 16px;
+                color: #ffce00;
+                line-height: 10px;
+                top: -5px;
+                right: -2px;
+            }
+        }
+
+        .plus_slit_wrap {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+
+            &:before {
+                content: "";
+                width: 40px;
+                height: 40px;
+                background-image: url(/img/final-sale/feature/img_pc_2_plus1.png);
+                background-repeat: no-repeat;
+                background-size: contain;
+                background-position: 50%;
+            }
+
+            .item__split--plus {
+                margin-top: -8px;
+            }
+        }
+
+        .is-letter {
+            letter-spacing: 3px;
+        }
+
+        .split-title {
+            display: flex;
+            -webkit-box-align: center;
+            -ms-flex-align: center;
+            align-items: center;
+            justify-content: center;
+            font-family: "Noto Sans JP";
+            font-weight: 900;
+            font-size: 34px;
+            line-height: 63px;
+            text-align: center;
+            color: #ffce00;
+        }
+
+        dd,
+        dl,
+        dt,
+        li,
+        p,
+        ul {
+            font-size: 14px;
+        }
+
+        .lottery-rate__table2 {
+            display: grid;
+            grid-template-columns: 425px 1fr;
+            gap: 0;
+        }
+
+        .lottery-rate__table__column {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+
+            dt {
+                font-family: "Noto Sans JP";
+                font-weight: bold;
+                font-size: 24px;
+                line-height: 47px;
+                text-align: center;
+                color: #fff;
+            }
+        }
+
+        .lottery-rate__table__column > :last-child {
+            border-bottom: 1px solid #ffdd9d;
+        }
+
+        .lottery-rate__table__column > dd {
+            background-color: #a77c2b;
+            font-family: "Noto Sans JP";
+            font-weight: bold;
+            font-size: 28px;
+            line-height: 47px;
+            text-align: center;
+            color: #fff;
+
+            .small {
+                display: block;
+                @media screen and (max-width: 768px) {
+                    line-height: 0.4em;
+                }
+            }
+
+            .refer {
+                font-family: "Noto Sans JP";
+                font-weight: bold;
+                font-size: 16px;
+                line-height: 1.3;
+                text-align: center;
+                color: #ffce00;
+                display: block;
+            }
+        }
+
+        .lottery-rate__table__column > dd.--disabled {
+            background-color: #50483b;
+            color: #7b7b7b;
+        }
+        .lottery-rate__table__column > dd.--gray {
+            background-color: #50483b;
+            color: #fff;
+        }
+
+        .lottery-rate__table__column > dd.none-flex {
+            flex-wrap: wrap;
+        }
+
+        .lottery-rate__table__column.--head > dt:first-child {
+            margin-top: auto;
+        }
+
+        .lottery-rate__table__column.--head > dt {
+            background-color: #50483b;
+            transform: translateX(-2px);
+        }
+
+        .lottery-rate__table__column > * {
+            border: 2px solid #ffdd9d;
+            border-bottom: initial;
+            text-align: center;
+            font-weight: 700;
+            display: flex;
+            -webkit-box-pack: center;
+            -ms-flex-pack: center;
+            justify-content: center;
+            -webkit-box-align: center;
+            -ms-flex-align: center;
+            align-items: center;
+        }
+
+        .lottery-rate__table__column > * {
+            width: 100%;
+            height: 92px;
+        }
+
+        .lottery-rate__table2__inner {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(110px, 1fr));
+
+            dl {
+                dd {
+                    border-left: none;
+                }
+            }
+
+            @media screen and (max-width: 768px) {
+                grid-template-columns: repeat(2, minmax(80px, 1fr));
+            }
+        }
+
+        .lottery-rate__table__column:not(.--head) > dt:first-child {
+            height: auto;
+            -webkit-box-orient: vertical;
+            -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+            flex-direction: column;
+            border: initial;
+        }
+
+        .lottery-rate__table2--title {
+            &.--none {
+                opacity: 0;
+                height: auto;
+            }
+
+            .icon {
+                width: 60px;
+                display: none;
+            }
+
+            p {
+                font-family: "Noto Sans JP";
+                font-weight: bold;
+                font-size: 18px;
+                line-height: 1.4;
+                text-align: center;
+                color: #fff;
+            }
+        }
+
+        .bg--red-img,
+        .parallax {
+            background-attachment: fixed;
+            background-position: 50%;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .lottery__table {
+            background: #50483b;
+            backdrop-filter: blur(10px);
+            border: 1px solid #ffdd9d;
+            border-radius: 10px;
+            margin-bottom: 0 !important;
+        }
+
+        .lottery__table__inner {
+            display: -ms-grid;
+            display: grid;
+            -ms-grid-columns: 1fr 1fr;
+            grid-template-columns: 1fr 2fr;
+
+            dt {
+                color: #ffdd9d;
+                text-align: center;
+                justify-content: center;
+            }
+
+            & > * {
+                display: flex;
+                align-items: center;
+                font-weight: 700;
+                border-bottom: 1px solid #a77c2b;
+                padding: 3px 20px;
+            }
+            .row-start,
+            dt {
+                border-right: 1px solid #a77c2b;
+            }
+            .brnone {
+                border-right: none;
+            }
+
+            & > .--icon {
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-align: center;
+                -ms-flex-align: center;
+                align-items: center;
+                -webkit-box-pack: center;
+                -ms-flex-pack: center;
+                justify-content: center;
+            }
+
+            & > .--icon:before {
+                content: "";
+                width: 22px;
+                height: 22px;
+                background-image: url(/img/final-sale/feature/stamp.png);
+                background-repeat: no-repeat;
+                background-position: 50%;
+                background-size: contain;
+                margin-right: 5px;
+            }
+
+            .row-end {
+                border-right: initial;
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-align: center;
+                -ms-flex-align: center;
+                align-items: center;
+                -webkit-box-pack: center;
+                -ms-flex-pack: center;
+                justify-content: center;
+            }
+
+            .row-start {
+                text-align: center;
+                justify-content: center;
+            }
+        }
+
+        .xeno-title {
+            -webkit-filter: initial;
+            filter: none;
+            border-bottom: 1px solid #8390ab;
+            font-size: 22px;
+            position: relative;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-pack: center;
+            -ms-flex-pack: center;
+            justify-content: center;
+            -webkit-box-align: center;
+            -ms-flex-align: center;
+            align-items: center;
+            text-align: center;
+            font-size: 20px;
+            -webkit-filter: drop-shadow(0 0 2px rgba(41, 166, 255, 0.813));
+            filter: drop-shadow(0 0 2px rgba(41, 166, 255, 0.813));
+            letter-spacing: 8px;
+            border-bottom: 1px solid;
+            width: -webkit-fit-content;
+            width: -moz-fit-content;
+            width: fit-content;
+            min-width: 180px;
+            padding-bottom: 5px;
+
+            &.--long {
+                width: calc(100% - 100px);
+                margin-top: 0;
+            }
+
+            &::before {
+                left: -50px;
+                -webkit-transform: translateY(-50%);
+                -ms-transform: translateY(-50%);
+                transform: translateY(-50%);
+            }
+
+            &::after {
+                transform: scaleX(-1) translateY(-50%);
+                right: -50px;
+            }
+
+            &::after,
+            &::before {
+                content: "";
+                position: absolute;
+                top: 50%;
+                width: 40px;
+                height: 40px;
+                display: block;
+                background-image: url(/img/final-sale/feature/XENO.svg);
+                background-repeat: no-repeat;
+                background-size: contain;
+                background-position: 50%;
+            }
+        }
+
+        .lottery__table__inner > .row-end.--icon {
+            -webkit-box-orient: vertical;
+            -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+            flex-direction: column;
+
+            &::before {
+                margin-bottom: 5px;
+                margin-right: 0;
+            }
+        }
+
+        .faq_sec {
+            padding-top: 40px;
+            @media screen and (max-width: 768px) {
+                padding-top: 0;
+            }
+
+            .mypage-contact {
+                .faq__list {
+                    padding: 0;
+                    border: none;
+                    color: #624100;
+                    margin-bottom: 0;
+                }
+
+                .faq__title {
+                    color: #624100;
+                    position: relative;
+                    display: -ms-flexbox;
+                    display: flex;
+                    align-items: center;
+                    padding: 10px 50px 10px 10px;
+                    cursor: pointer;
+                    font-weight: 700;
+                    text-align: left;
+                    line-height: 1.4;
+                    margin: 0;
+                }
+
+                .faq__list__item {
+                    background: #fff;
+                }
+
+                .faq__accordion__body {
+                    background: #d8d3cb;
+                }
+
+                .faq__accordion__answer {
+                    * {
+                        color: #624100;
+                    }
+
+                    .link a {
+                        color: #3774fc !important;
+                        cursor: pointer;
+                    }
+                }
+
+                .faq__accordion__body__inner::before {
+                    color: #624100;
+                    border-color: #624100;
+                    padding: 5px 11px 5px 5px;
+                    font-size: 1rem;
+                }
+                @media screen and (max-width: 768px) {
+                    .faq_sec .mypage-contact .faq__title {
+                        font-size: 14px;
+                    }
+
+                    .faq_sec .mypage-contact .faq__accordion__answer * {
+                        font-size: 12px;
+                    }
+
+                    .faq_sec .mypage-contact .faq__accordion__body__inner::before {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+        .rank_sec {
+            .faq__list {
+                padding: 0;
+                border: none;
+                margin-bottom: 0;
+                background: none;
+            }
+
+            .faq__title {
+                color: #fff;
+                position: relative;
+                display: -ms-flexbox;
+                display: flex;
+                align-items: center;
+                padding: 10px 50px 10px 10px;
+                cursor: pointer;
+                font-weight: 700;
+                text-align: left;
+                line-height: 1.4;
+                margin: 0;
+                @media screen and (max-width: 768px) {
+                    font-size: 14px;
+                }
+            }
+
+            .faq__list__item {
+                margin-bottom: 16px;
+                background: linear-gradient(20deg, #695503 0%, #ffce00 100%);
+                .faq__title {
+                    &::before {
+                        display: none;
+                    }
+                }
+                .faq__accordion__body {
+                    .faq__accordion__body__inner {
+                        padding: 0;
+                        &::before,
+                        &::after {
+                            display: none;
+                        }
+                    }
+                }
+            }
+
+            .faq__accordion__body {
+                background: #50483b;
+                overflow: hidden;
+                height: 0;
+            }
+
+            .faq__accordion__answer {
+                width: 100%;
+                height: 100%;
+                * {
+                    color: #fff;
+                }
+
+                .link a {
+                    color: #3774fc !important;
+                    cursor: pointer;
+                }
+                ul {
+                    display: block;
+                    list-style: none;
+                    padding: 16px 32px;
+                    width: 50%;
+                    height: fit-content;
+                    margin: 0 auto;
+                    @media screen and (max-width: 768px) {
+                        padding: 8px;
+                        width: 100%;
+                    }
+                    &:first-child {
+                        border-bottom: 1px solid #fff;
+                        @media screen and (max-width: 768px) {
+                            // border: none;
+                        }
+                    }
+                    &:last-child {
+                        opacity: 0.7;
+                    }
+                    & > *:last-child {
+                        margin-bottom: 0;
+                    }
+                    li {
+                        display: flex;
+                        align-items: center;
+                        gap: 24px;
+                        font-weight: 700;
+                        display: flex;
+                        align-items: center;
+                        p {
+                            white-space: nowrap;
+                            @media screen and (max-width: 768px) {
+                                font-size: 14px;
+                            }
+                            &:first-child {
+                                width: 50px;
+                                min-width: 50px;
+                                @media screen and (max-width: 768px) {
+                                    width: 24px;
+                                    min-width: 24px;
+                                }
+                            }
+                            &:nth-child(2) {
+                                width: 110px;
+                                min-width: 110px;
+                                @media screen and (max-width: 768px) {
+                                    width: 100px;
+                                    min-width: 100px;
+                                }
+                            }
+                            &:last-child {
+                                width: 110px;
+                                min-width: 110px;
+                                @media screen and (max-width: 768px) {
+                                    width: 100px;
+                                    min-width: 100px;
+                                }
+                            }
+                        }
+                        .rank {
+                            width: 40px;
+                            border: none;
+                            box-shadow: none;
+                            height: fit-content;
+                            padding: 0;
+                        }
+                    }
+                }
+            }
+
+            .faq__accordion__body__inner::before {
+                color: #fff;
+                border-color: #624100;
+                padding: 5px 11px 5px 5px;
+                font-size: 1rem;
+            }
+            @media screen and (max-width: 768px) {
+                .faq_sec .mypage-contact .faq__title {
+                    font-size: 14px;
+                }
+
+                .faq_sec .mypage-contact .faq__accordion__answer * {
+                    font-size: 12px;
+                }
+
+                .faq_sec .mypage-contact .faq__accordion__body__inner::before {
+                    font-size: 14px;
+                }
+            }
+        }
+
+        .pt50 {
+            padding-top: 50px;
+        }
+
+        .pb50 {
+            padding-bottom: 50px;
+        }
+
+        .notes {
+            .btns {
+                text-align: center;
+            }
+        }
+
+        .btns-title {
+            color: #fff;
+            filter: drop-shadow(0 0 2px rgba(41, 166, 255, 0.813));
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btns-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .btns-flex__item {
+            max-width: 240px;
+            width: 100%;
+            height: 70px;
+
+            img {
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        .dot-box {
+            border-radius: 15px;
+            position: relative;
+            border: 1px solid;
+
+            .side_deco_left {
+                position: absolute;
+                top: 50%;
+                transform: translateY(-50%);
+                left: -4px;
+            }
+
+            .side_deco_right {
+                position: absolute;
+                top: 50%;
+                transform: translateY(-50%);
+                right: -4px;
+            }
+        }
+
+        .dot-box__header {
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 15px 15px 0 0;
+            padding: 10px 20px;
+            border-bottom: 1px solid;
+        }
+
+        .dot-box__title {
+            font-family: "Noto Sans JP";
+            font-weight: bold;
+            font-size: 34px;
+            letter-spacing: 0.1em;
+            text-align: center;
+            color: #624100;
+        }
+
+        .txt-left {
+            text-align: left !important;
+        }
+
+        .dot-box__body {
+            border-radius: 0 0 10px 10px;
+            padding: 20px;
+
+            & > :last-child {
+                margin-bottom: 0;
+            }
+        }
+
+        .note-list {
+            li {
+                font-family: "Noto Sans JP";
+                font-weight: 500;
+                font-size: 22px;
+                line-height: 40px;
+                text-align: left;
+                color: #fff;
+            }
+
+            &.refer_f15 {
+                li {
+                    font-size: 15px !important;
+                    line-height: 1.5;
+
+                    @media screen and (max-width: 1260px) {
+                        font-size: 14px;
+                    }
+
+                    @media screen and (max-width: 768px) {
+                        font-size: 12px;
+                    }
+                }
+            }
+
+            li[data-content]:before {
+                content: attr(data-content);
+            }
+        }
+
+        .mt0 {
+            margin-top: 0 !important;
+        }
+
+        .lottery .plate-title__text {
+            color: #fff;
+        }
+
+        .chara_list_area {
+            display: grid;
+            width: fit-content;
+            // TODO パックが増える際に調節する
+            grid-template-columns: repeat(2, minmax(380px, 1fr));
+            grid-column-gap: 24px;
+            grid-row-gap: 24px;
+            margin: 0 auto;
+
+            // TODO パックが増える際に調節する
+            @media screen and (max-width: 1220px) {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            @media screen and (max-width: 639px) {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                gap: 16px;
+            }
+        }
+
+        .chara_contents {
+            width: 100%;
+            // padding: 40px 30px;
+            // border-radius: 20px;
+            // background: linear-gradient(20deg, #695503 0%, #ffce00 100%);
+            // border: 2px solid #fff;
+            background-repeat: no-repeat;
+            background-position: top;
+            background-size: contain;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            flex-direction: column;
+            max-width: 380px;
+            height: 700px;
+            padding: 30px 16px;
+
+            // @media screen and (max-width: 1640px) {
+            //     padding: 30px 16px;
+            // }
+            @media screen and (max-width: 768px) {
+                height: 600px;
+            }
+            &.round1 {
+                background-image: url("/img/final-sale/feature/pack_bg_1.png");
+                padding-top: 77%;
+                @media screen and (max-width: 640px) {
+                    padding-top: 43%;
+                }
+                @media screen and (max-width: 525px) {
+                    padding-top: 56%;
+                }
+                @media screen and (max-width: 446px) {
+                    padding-top: 64%;
+                }
+                @media screen and (max-width: 400px) {
+                    padding-top: 70%;
+                }
+            }
+            &.round10 {
+                background-image: url("/img/final-sale/feature/pack_bg_2.png");
+                padding-top: 77%;
+                @media screen and (max-width: 768px) {
+                    padding-top: 70%;
+                }
+                @media screen and (max-width: 640px) {
+                    padding-top: 43%;
+                }
+                @media screen and (max-width: 525px) {
+                    padding-top: 50%;
+                }
+                @media screen and (max-width: 446px) {
+                    padding-top: 60%;
+                }
+                @media screen and (max-width: 380px) {
+                    padding-top: 66%;
+                }
+            }
+
+            .side_deco_right {
+                position: absolute;
+                right: -7px;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+
+            .side_deco_left {
+                position: absolute;
+                left: -7px;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+
+            &.spec {
+                padding-top: 10px;
+
+                @media screen and (max-width: 1640px) {
+                    padding: 30px 16px;
+                    padding-top: 10px;
+                }
+
+                .txt {
+                    font-size: 12px;
+                    line-height: 18px;
+
+                    @media screen and (max-width: 1640px) {
+                        font-size: 10px;
+                        line-height: 1.5;
+                    }
+                }
+
+                .price_alert {
+                    justify-content: start;
+                    width: 284px;
+
+                    @media screen and (max-width: 1640px) {
+                        width: 230px;
+                    }
+
+                    @media screen and (max-width: 1340px) {
+                        width: 200px;
+                    }
+
+                    span {
+                        font-size: 15px;
+
+                        @media screen and (max-width: 1640px) {
+                            font-size: 12px;
+                            line-height: 1.5;
+                        }
+
+                        @media screen and (max-width: 1340px) {
+                            font-size: 10px;
+                        }
+                    }
+                }
+
+                .price_cnt_wrap {
+                    justify-content: start;
+                    width: 284px;
+
+                    @media screen and (max-width: 1640px) {
+                        width: 230px;
+                    }
+
+                    @media screen and (max-width: 1340px) {
+                        width: 200px;
+                    }
+                }
+            }
+
+            .cnt_body {
+                width: 100%;
+                &.margin {
+                    margin-bottom: 114px;
+                    @media screen and (max-width: 1220px) {
+                        margin-bottom: 110px;
+                    }
+                    @media screen and (max-width: 768px) {
+                        margin-bottom: 32px;
+                    }
+                }
+
+                .character {
+                    margin: 0 auto;
+                    max-width: 100%;
+                    width: fit-content;
+                }
+            }
+
+            .xeno_dec {
+                position: absolute;
+                top: 40px;
+                left: 0;
+                right: 0;
+                z-index: 0;
+            }
+
+            .character {
+                z-index: 2;
+                position: relative;
+
+                @media screen and (max-width: 1640px) {
+                    height: 200px;
+
+                    img {
+                        height: 100%;
+                    }
+                }
+            }
+
+            .ttl {
+                font-family: "Noto Sans JP";
+                font-weight: 900;
+                font-size: 20px;
+                letter-spacing: 0.1em;
+                text-align: center;
+                color: #e0c100;
+                border-radius: 6px;
+                background: #fff;
+                width: 100%;
+                padding: 8px 2px;
+                text-align: center;
+
+                @media screen and (max-width: 1640px) {
+                    font-size: 18px;
+                }
+
+                @media screen and (max-width: 1340px) {
+                    font-size: 14px;
+                }
+                @media screen and (max-width: 768px) {
+                    font-size: 13px;
+                    padding: 4px 2px;
+                }
+            }
+
+            .txt {
+                font-family: "Noto Sans JP";
+                font-weight: 500;
+                font-size: 14px;
+                line-height: 21px;
+                text-align: left;
+                color: #fff;
+
+                @media screen and (max-width: 1640px) {
+                    font-size: 12px;
+                    line-height: 1.5;
+                }
+
+                @media screen and (max-width: 1340px) {
+                    font-size: 10px;
+                }
+            }
+
+            .cnt_footer {
+                margin-top: 10px;
+            }
+
+            .price_cnt_wrap {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 100%;
+                gap: 10px;
+                margin: 0 auto;
+
+                .price {
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+                    font-family: "Noto Sans JP";
+                    font-weight: bold;
+                    font-size: 33px;
+                    line-height: 19.5px;
+                    text-align: left;
+                    color: #fff;
+                    white-space: nowrap;
+
+                    @media screen and (max-width: 1640px) {
+                        font-size: 22px;
+                    }
+
+                    img {
+                        height: 28px;
+                    }
+                }
+
+                .price_mark {
+                    object-fit: contain;
+                    width: 50px;
+                }
+            }
+
+            .price_alert {
+                width: fit-content;
+                gap: 10px;
+                margin: 0 auto;
+                margin-top: 4px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                p {
+                    font-family: "Noto Sans JP";
+                    font-weight: bold;
+                    font-size: 18px;
+                    line-height: 19.5px;
+                    text-align: left;
+                    color: #fff;
+                    white-space: nowrap;
+
+                    @media screen and (max-width: 1640px) {
+                        font-size: 16px;
+                        line-height: 1.5;
+                    }
+
+                    @media screen and (max-width: 1340px) {
+                        font-size: 13px;
+                    }
+
+                    span {
+                        font-size: 20px;
+                        color: #ffce00;
+                        margin: 0 4px;
+                        white-space: nowrap;
+                    }
+                }
+            }
+        }
+
+        .airdrop {
+            border-radius: 20px;
+            background: linear-gradient(to left, #555 0%, #00010a 100%);
+            border: 2px solid #ffce00;
+            padding: 28px;
+            position: relative;
+
+            &.yellow {
+                background: linear-gradient(to right, #695503 0%, #ffce00 100%);
+                border: 2px solid #fff;
+            }
+            .imgWrapper {
+                position: relative;
+                height: 50%;
+                min-width: 50%;
+                @media screen and (max-width: 768px) {
+                    min-width: 0;
+                    height: 160px;
+                }
+                .chara_hikaru {
+                    position: absolute;
+                    height: 500px;
+                    width: 500px;
+                    object-fit: cover;
+                    top: 50%;
+                    right: 50%;
+                    transform: translate(50%, -55%);
+                    max-width: 100%;
+                    @media screen and (max-width: 768px) {
+                        position: static;
+                        transform: translate(36px, -120px);
+                        height: 350px;
+                        width: 350px;
+                    }
+                }
+                .chara_hikaru2 {
+                    height: 400px;
+                    width: 400px;
+                    max-width: 100%;
+                    @media screen and (max-width: 768px) {
+                        transform: translate(0, -100px);
+                        height: 300px;
+                        width: 300px;
+                    }
+                }
+            }
+
+            &.num02 {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 30px;
+                padding: 24px 40px;
+
+                div {
+                    max-width: 537px;
+                }
+
+                p {
+                    text-align: start;
+                    font-size: 20px;
+                    line-height: 1.5;
+
+                    &:last-child {
+                        margin-top: 24px;
+                    }
+                }
+                .airdrop_table {
+                    max-width: none;
+                    margin-top: 16px;
+                    width: 90%;
+                    @media screen and (max-width: 768px) {
+                        width: 100%;
+                    }
+                }
+                .notice {
+                    margin-top: 8px;
+                    font-size: 12px;
+                }
+            }
+            img {
+                width: 50%;
+            }
+
+            img.deco {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate3d(-50%, -50%, 0);
+            }
+
+            p {
+                font-family: "Noto Sans JP";
+                font-weight: 500;
+                font-size: 25px;
+                line-height: 37.5px;
+                text-align: center;
+                color: #fff;
+
+                &.refer {
+                    margin-top: 30px;
+                }
+            }
+        }
+
+        .f15 {
+            font-size: 15px !important;
+        }
+
+        .ticket_sumple_img {
+            margin: 0 auto;
+            width: 500px;
+            display: block;
+            @media screen and (max-width: 768px) {
+                width: 100%;
+            }
+        }
+        .tiocketNotice {
+            text-align: center;
+            line-height: 1.4;
+            font-size: 14px;
+            span {
+                cursor: pointer;
+                color: #7ebeff;
+                text-decoration: underline;
+                font-weight: 700;
+                transition: all 0.4s;
+                &:hover {
+                    color: rgb(162, 201, 255);
+                }
+            }
+        }
+        .gxe {
+            .decoration_txt {
+                color: #fff;
+                font-weight: 700;
+                text-align: center;
+                width: 80%;
+                margin: 0 auto 24px auto;
+                font-size: 18px;
+                @media screen and (max-width: 768px) {
+                    width: 90%;
+                    font-size: 14px;
+                }
+                span {
+                    color: #ffce00;
+                }
+            }
+            .txt {
+                margin: 0 auto;
+                width: 50%;
+                font-size: 14px;
+                @media screen and (max-width: 768px) {
+                    width: 90%;
+                    font-size: 13px;
+                }
+            }
+        }
+
+        .gxe_cnt_wrap {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            width: fit-content;
+            margin: 0 auto;
+
+            .img_wrap {
+                max-width: 380px;
+            }
+
+            .gxe_txts {
+                padding: 38px 44px;
+                text-align: center;
+                border-radius: 15px;
+                background: #2c251e;
+                font-family: "Noto Sans JP";
+                font-weight: 900;
+                font-size: 37px;
+                letter-spacing: 0.03em;
+                text-align: center;
+                color: #ffa700;
+                opacity: 1;
+                width: fit-content;
+                height: fit-content;
+            }
+        }
+
+        .gxe_des {
+            font-family: "Noto Sans JP";
+            font-weight: 500;
+            font-size: 15px;
+            line-height: 1.5;
+            text-align: center;
+            color: #fff;
+        }
+
+        .ticket_ttl_time {
+            position: relative;
+            font-weight: 900;
+            padding: 7px;
+            z-index: 1;
+            max-width: 660px;
+            margin-bottom: 0;
+
+            time {
+                font-size: 16px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                &:first-child::after {
+                    content: "";
+                    width: 20px;
+                    border-bottom: 1px solid #fff;
+                    margin: 0 5px;
+                }
+            }
+
+            dt {
+                position: relative;
+                padding: 5px;
+                color: #000;
+                clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 50%, calc(100% - 7px) 100%, 7px 100%, 0 50%);
+                background-color: #000;
+                width: fit-content;
+                min-width: 200px;
+                margin: -18px auto 0;
+                text-align: center;
+
+                &::before {
+                    content: "";
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    width: calc(100% - 3px);
+                    height: calc(100% - 3px);
+                    z-index: -1;
+                    background-color: #ffdc7d;
+                    clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 50%, calc(100% - 7px) 100%, 7px 100%, 0 50%);
+                }
+            }
+
+            dd {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #fff;
+                font-size: 14px;
+            }
+
+            &::before,
+            &::after {
+                content: "";
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                width: calc(100% - 3px);
+                height: calc(100% - 3px);
+                background-color: #15316e;
+                clip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 10px 100%, 0 50%);
+                z-index: -1;
+            }
+
+            &::after {
+                width: 100%;
+                height: 100%;
+                background-color: #000;
+                z-index: -2;
+            }
+        }
+
+        .ticket_deco_ttl {
+            position: relative;
+            font-size: 45px;
+            text-align: center;
+            font-weight: 700;
+            letter-spacing: 1px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            width: fit-content;
+            filter: drop-shadow(0 0 3px rgba(0, 213, 255, 0.509));
+            margin: 20px auto;
+
+            span {
+                font-size: 20px;
+
+                @media screen and (max-width: 768px) {
+                    font-size: 18px;
+                }
+            }
+
+            &::before {
+                position: absolute;
+                content: "";
+                top: 50%;
+                -webkit-transform: translateY(-50%);
+                -ms-transform: translateY(-50%);
+                transform: translateY(-50%);
+                display: block;
+                width: 90px;
+                height: 100%;
+                background-image: url(/img/final-sale/feature/title_deco.png);
+                background-repeat: no-repeat;
+                background-size: contain;
+                background-position: 50%;
+                left: -110px;
+
+                @media screen and (max-width: 768px) {
+                    width: 60px;
+                    left: -70px;
+                }
+            }
+
+            &::after {
+                position: absolute;
+                content: "";
+                top: 50%;
+                transform: translateY(-50%);
+                display: block;
+                width: 90px;
+                height: 100%;
+                background-image: url(/img/final-sale/feature/title_deco.png);
+                background-repeat: no-repeat;
+                background-size: contain;
+                background-position: 50%;
+                right: -110px;
+                transform: rotate(180deg) translateY(50%);
+
+                @media screen and (max-width: 768px) {
+                    width: 60px;
+                    right: -70px;
+                }
+            }
+        }
+
+        .exchange__btn {
+            cursor: pointer;
+            background: linear-gradient(90deg, #0c2d56 0, #2a71d4);
+            border-radius: 7px;
+            border: 1px solid #6195cc !important;
+            font-weight: 700;
+            min-width: 160px;
+            // filter: brightness(.5);
+            // pointer-events: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            color: #fff;
+            margin-top: 0;
+
+            @media screen and (max-width: 768px) {
+                flex-direction: column;
+            }
+        }
+        .exchange__btn__count {
+            background-color: #53480c;
+            border-radius: 3px;
+            margin-left: 10px;
+            padding: 0 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+
+            @media screen and (max-width: 768px) {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+
+            img {
+                height: 30px;
+                margin: 0 20px 0 10px;
+                transform: scale(1.8);
+                max-width: 100%;
+                pointer-events: none;
+                vertical-align: bottom;
+            }
+        }
+
+        @media screen and (max-width: 1260px) {
+            .gxe_cnt_wrap {
+                .img_wrap {
+                    max-width: 350px;
+                }
+
+                .gxe_txts {
+                    padding: 32px 38px;
+                    font-size: 32px;
+                    line-height: 1.5;
+                }
+            }
+
+            .info {
+                .content-inner {
+                    .decoration_txt {
+                        font-size: 22px;
+                    }
+
+                    .lottery__lead-text {
+                        font-size: 14px;
+                    }
+                }
+            }
+
+            .note-list li {
+                font-size: 20px;
+                line-height: 1.5;
+            }
+
+            .in_buy {
+                .deco_txt {
+                    font-size: 32px;
+                    line-height: 1.5;
+                }
+            }
+
+            .common_des {
+                font-size: 22px;
+                line-height: 1.5;
+            }
+
+            .lottery-rate__table2--title {
+                p {
+                    font-size: 18px;
+                    line-height: 1.5;
+                    padding-bottom: 4px;
+                }
+            }
+
+            .lottery-rate__table2--title.--none {
+                height: 58px;
+            }
+
+            .lottery-rate__table__column dt {
+                font-size: 20px;
+                line-height: 1.5;
+                white-space: nowrap;
+            }
+
+            .lottery-rate__table2 {
+                grid-template-columns: 310px 1fr;
+            }
+
+            .lottery-rate__table__column > dd {
+                font-size: 25px;
+
+                .refer {
+                    font-size: 16px;
+                }
+            }
+
+            .split-title {
+                font-size: 28px;
+            }
+
+            .two_icon_ttl {
+                span {
+                    font-size: 32px;
+                }
+            }
+
+            .airdrop {
+                p {
+                    font-size: 20px;
+                    line-height: 1.5;
+                }
+
+                &.num02 {
+                    p {
+                        font-size: 20px;
+                    }
+
+                    img {
+                        max-width: 50%;
+                    }
+                }
+            }
+
+            .note-list {
+                li {
+                    font-size: 16px;
+                }
+            }
+
+            .dot-box__title,
+            .svs3,
+            .has_two_line {
+                font-size: 28px;
+                line-height: 1.5;
+            }
+
+            .sn_btns .img_wrap {
+                max-width: 300px;
+            }
+        }
+
+        @media screen and (max-width: 960px) {
+            .el_grid__2col {
+                grid-template-columns: repeat(1, 1fr);
+            }
+
+            .lottery-rate__table2--title p {
+                font-size: 16px;
+            }
+
+            .lottery-rate__table2--title.--none {
+                height: 52px;
+            }
+
+            .lottery-rate__table__column dt {
+                font-size: 20px;
+            }
+
+            .lottery-rate__table__column > dd {
+                font-size: 18px;
+
+                .refer {
+                    font-size: 16px;
+                }
+            }
+
+            .gxe_cnt_wrap {
+                .img_wrap {
+                    max-width: 320px;
+                }
+
+                .gxe_txts {
+                    padding: 28px 32px;
+                    font-size: 28px;
+                }
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .two_icon_ttl {
+                max-width: 330px;
+            }
+
+            .gxe_cnt_wrap {
+                flex-direction: column;
+                justify-content: center;
+                margin-bottom: 12px !important;
+
+                .img_wrap {
+                    max-width: 248px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    position: relative;
+                    z-index: 2;
+                }
+
+                .gxe_txts {
+                    padding: 22px;
+                    font-size: 19px;
+                    margin-top: -40px;
+                    z-index: 0;
+                    position: relative;
+                }
+            }
+
+            .gxe_txts {
+                font-size: 12px;
+                letter-spacing: 0.03em;
+            }
+
+            .large-title {
+                font-size: 16px;
+                letter-spacing: 2px;
+            }
+
+            .info {
+                padding: 24px 20px;
+            }
+
+            section {
+                padding: 16px;
+            }
+
+            .lottery-rate {
+                padding: 10px;
+            }
+
+            .content-inner > * {
+                margin-bottom: 30px;
+            }
+
+            .plate-title__text {
+                font-size: 13px;
+                width: 100%;
+            }
+
+            .bl_pack {
+                width: 100%;
+                max-width: none;
+                height: 338px;
+
+                &.pack1 {
+                    height: 308px;
+                }
+
+                &.pack2 {
+                    height: 300px;
+                }
+            }
+
+            div {
+                font-size: 14px;
+            }
+
+            .sp-dnone {
+                display: none !important;
+            }
+
+            .bl_pack_body p {
+                text-align: start;
+            }
+
+            .note-list li {
+                text-align: left;
+                font-size: 12px;
+                line-height: 1.5;
+            }
+
+            .split-title {
+                font-size: 18px;
+                line-height: 1.5;
+                letter-spacing: 0;
+            }
+
+            .item__split .mark_right,
+            .item__split--plus .mark_right {
+                margin-left: 12px;
+            }
+
+            .item__split .mark_left,
+            .item__split--plus .mark_left {
+                margin-right: 12px;
+            }
+
+            .lottery-rate__table2 {
+                grid-template-columns: 175px 1fr;
+                gap: 0;
+            }
+
+            .lottery-rate__table2--title.--none {
+                height: 40px;
+            }
+
+            .lottery-rate__table__column.--head > dt {
+                font-size: 11px;
+                white-space: nowrap;
+            }
+
+            .lottery-rate__table__column > dd {
+                font-size: 13px;
+
+                .refer {
+                    font-size: 10px;
+                    line-height: 1;
+                    margin-top: 4px;
+                }
+            }
+
+            .lottery-rate__table__column > * {
+                height: 35px;
+            }
+
+            .plate-title__text {
+                font-size: 13px;
+                width: 100%;
+            }
+
+            .lottery__table__inner > * {
+                padding: 5px 10px;
+                font-size: 12px;
+                text-align: left;
+            }
+
+            .xeno-title {
+                font-size: 18px;
+                padding-bottom: 4px;
+
+                &::after,
+                &::before {
+                    width: 25px;
+                    height: 25px;
+                }
+
+                &.--long {
+                    max-width: 180px;
+                }
+            }
+
+            .dot-box__title {
+                font-size: 21px;
+            }
+
+            .dot-box {
+                &::before {
+                    left: -37px;
+                }
+            }
+
+            .btns-title {
+                font-size: 16px;
+            }
+            .info {
+                .content-inner {
+                    .decoration_txt {
+                        font-size: 19px;
+                        line-height: 1.4;
+                        margin-bottom: 16px;
+                    }
+
+                    .lottery__lead-text {
+                        font-size: 12px;
+                        line-height: 1.5;
+                    }
+                }
+            }
+
+            .container_full,
+            .content-inner {
+                padding: 0;
+            }
+
+            .pt20 {
+                padding: 16px !important;
+            }
+
+            .chara_list_area {
+                gap: 40px;
+                margin: 0;
+                width: 100%;
+
+                .chara_contents {
+                    max-width: 330px;
+                    width: 100%;
+
+                    &.spec {
+                        .price_cnt_wrap,
+                        .price_alert {
+                            width: 266px;
+                        }
+
+                        .price_alert:last-of-type {
+                            span {
+                                font-size: 12px;
+                            }
+                        }
+                    }
+
+                    .ttl {
+                        font-size: 20px;
+                        letter-spacing: 0.1em;
+                    }
+
+                    .txt {
+                        font-size: 12px;
+                        line-height: 1.5;
+                    }
+
+                    .price_cnt_wrap {
+                        width: 250px;
+
+                        .price {
+                            font-size: 32px;
+                        }
+
+                        .price_mark {
+                            height: 40px;
+                            width: 60px;
+                        }
+                    }
+
+                    .price_alert {
+                        width: 250px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        span {
+                            font-size: 18px;
+                        }
+                    }
+                }
+            }
+
+            .in_buy {
+                flex-direction: column;
+
+                .deco_txt {
+                    font-size: 22px;
+                    text-align: center;
+
+                    &::before {
+                        content: "";
+                        display: block;
+                        height: 100px;
+                        width: 2px;
+                        background-color: #fff;
+                        transform: rotate(-15deg) translateY(-50%);
+                        top: 50%;
+                        left: -20px;
+                    }
+
+                    &::after {
+                        content: "";
+                        display: block;
+                        height: 100px;
+                        width: 2px;
+                        background-color: #fff;
+                        transform: rotate(15deg) translateY(-50%);
+                        top: 50%;
+                        right: -20px;
+                    }
+                }
+
+                .img_warp {
+                    width: 210px;
+                }
+            }
+
+            .common_des {
+                font-size: 16px;
+                text-align: left;
+            }
+
+            .round_btn {
+                height: 60px;
+                font-size: 16px;
+                line-height: 1.5;
+                padding: 4px;
+                width: 100%;
+                max-width: 300px;
+                font-weight: 900;
+
+                img {
+                    right: 20px;
+                    width: 10px;
+                }
+            }
+
+            .two_icon_ttl.mt170 {
+                margin-top: 100px !important;
+            }
+
+            .two_icon_ttl {
+                padding-bottom: 14px;
+
+                &.mt200 {
+                    margin-top: 100px;
+                }
+
+                span {
+                    font-size: 18px;
+                    line-height: 1.4;
+                    white-space: nowrap;
+                }
+
+                img {
+                    width: 26px;
+                    height: 35px;
+                }
+
+                &::after {
+                    height: 4px;
+                }
+            }
+
+            .lottery-rate__table2--title {
+                p {
+                    font-size: 12px;
+                    line-height: 1.5;
+                }
+            }
+
+            .plus_slit_wrap:before {
+                height: 20px;
+                width: 20px;
+            }
+
+            .item__split,
+            .item__split--plus {
+                .mark_left,
+                .mark_right {
+                    width: 35px;
+                }
+            }
+
+            .airdrop {
+                padding: 24px;
+
+                p {
+                    text-align: left;
+                    font-size: 14px;
+
+                    &.refer {
+                        margin-top: 20px;
+                        font-size: 12px;
+                    }
+                }
+
+                &.num02 {
+                    flex-direction: column;
+                    padding: 24px;
+
+                    p {
+                        font-size: 14px;
+                        text-align: start;
+                    }
+
+                    img {
+                        max-width: 100%;
+                    }
+                }
+            }
+
+            .svs3 {
+                font-size: 20px;
+            }
+
+            .has_two_line {
+                &.mt50 {
+                    margin-top: 30px;
+                }
+
+                font-size: 20px;
+                gap: 16px;
+
+                &::after,
+                &::before {
+                    height: 30px;
+                }
+            }
+
+            .btns-flex {
+                gap: 16px;
+            }
+
+            .sn_btns {
+                flex-direction: column;
+                gap: 30px;
+
+                &.mt50 {
+                    margin-top: 30px;
+                }
+
+                &.pb200 {
+                    padding-bottom: 80px;
+                }
+                @media screen and (max-width: 768px) {
+                    img {
+                        width: 100%;
+                    }
+                }
+            }
+        }
+
+        .f12 {
+            font-size: 12px !important;
+        }
+    }
+    // 追加
+    .omake {
+        width: 100%;
+    }
+    .notice_txt {
+        font-size: 12px;
+        width: 800px;
+        margin: 0 auto;
+        @media screen and (max-width: 768px) {
+            width: 100%;
+            text-align: left;
+        }
+    }
+    .ticket_limit {
+        width: fit-content;
+        white-space: nowrap;
+        font-weight: 700;
+        font-size: 18px;
+        color: #ffce00;
+        span {
+            font-size: 28px;
+            display: inline-block;
+            margin: 0 2px;
+            color: #ffce00;
+        }
+        &::before {
+            position: absolute;
+        }
+    }
+    .bl_sale_rank {
+        width: 900px;
+        margin: 0 auto;
+        @media screen and (max-width: 768px) {
+            width: 100%;
+        }
+        .head {
+            font-size: 24px;
+            padding: 8px 0;
+            background-color: #fff;
+            text-align: center;
+            color: #624100;
+            font-weight: 700;
+        }
+        .body {
+            background-color: #d7d3cb;
+            padding: 40px;
+            @media screen and (max-width: 768px) {
+                padding: 12px;
+            }
+        }
+    }
+    .lottery-rate__table3 {
+        display: grid;
+        grid-template-columns: 115px 1fr;
+        gap: 0;
+        width: fit-content;
+        @media screen and (max-width: 768px) {
+            grid-template-columns: 85px 1fr;
+        }
+
+        .lottery-rate__table__column {
+            &.--head {
+            }
+        }
+        .lottery-rate__table__column > dt {
+            width: 120px;
+            height: 120px;
+            @media screen and (max-width: 768px) {
+                width: 88px;
+                font-size: 16px !important;
+            }
+        }
+        .lottery-rate__table__column > dd {
+            background: #50483b;
+            height: 120px;
+            padding: 0 32px;
+            @media screen and (max-width: 768px) {
+                padding: 0 8px;
+            }
+            &.column {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                @media screen and (max-width: 768px) {
+                    align-items: flex-start;
+                }
+                &.en {
+                    p {
+                        @media screen and (max-width: 768px) {
+                            font-size: 12px !important;
+                            line-height: 1.3 !important;
+                        }
+                    }
+                }
+            }
+        }
+        .lottery-rate__table__column p {
+            text-align: left;
+            font-size: 14px;
+            @media screen and (max-width: 768px) {
+                font-size: 12px;
+                line-height: 1.8;
+            }
+        }
+        button {
+            border-radius: 6px;
+            background-color: #ffce00;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 8px;
+            height: 40px;
+            width: 100%;
+            position: relative;
+            color: #261900;
+            font-size: 16px;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            @media screen and (max-width: 768px) {
+                width: 100%;
+            }
+            span {
+                position: absolute;
+                top: 50%;
+                right: 16px;
+                height: 12px;
+                width: 12px;
+                min-width: 12px;
+                border-right: 3px solid #261900;
+                border-bottom: 3px solid #261900;
+                transform: rotate(-45deg) translateY(-57%);
+            }
+            a {
+                text-decoration: none;
+            }
+        }
+
+        .lottery-rate__table3__inner {
+            display: grid;
+            grid-template-columns: repeat(1, minmax(110px, 1fr));
+
+            dl {
+                dd {
+                    border-left: none;
+                }
+            }
+
+            @media screen and (max-width: 768px) {
+                grid-template-columns: repeat(1, minmax(80px, 1fr));
+            }
+        }
+        .lottery-rate__table3--title {
+            &.--none {
+                opacity: 0;
+                height: auto;
+            }
+
+            .icon {
+                width: 60px;
+                display: none;
+            }
+
+            p {
+                font-family: "Noto Sans JP";
+                font-weight: bold;
+                font-size: 18px;
+                line-height: 1.4;
+                text-align: center;
+                color: #fff;
+            }
+        }
+        @media screen and (max-width: 1260px) {
+            .lottery-rate__table3--title {
+                p {
+                    font-size: 18px;
+                    line-height: 1.5;
+                    padding-bottom: 4px;
+                }
+            }
+
+            .lottery-rate__table3--title.--none {
+                height: 58px;
+            }
+
+            .lottery-rate__table__column dt {
+                font-size: 20px;
+                line-height: 1.5;
+                white-space: nowrap;
+            }
+        }
+        @media screen and (max-width: 960px) {
+            .lottery-rate__table3 {
+                grid-template-columns: 310px 1fr;
+            }
+
+            .lottery-rate__table__column > dd {
+                font-size: 25px;
+
+                .refer {
+                    font-size: 16px;
+                }
+            }
+            .lottery-rate__table3--title p {
+                font-size: 16px;
+            }
+
+            .lottery-rate__table3--title.--none {
+                height: 52px;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .lottery-rate__table3--title {
+                p {
+                    font-size: 12px;
+                    line-height: 1.5;
+                }
+            }
+        }
+    }
+    .game_pack_img {
+        width: 80%;
+        max-width: 600px;
+        margin: 40px auto;
+        display: block;
+        object-fit: contain;
+        @media screen and (max-width: 768px) {
+            width: 90%;
+        }
+    }
+    .link_btn {
+        border-radius: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding-left: 24px;
+        white-space: nowrap;
+        margin-top: 8px;
+        height: 60px;
+        width: 300px;
+        position: relative;
+        font-size: 16px;
+        font-weight: 700;
+        border: none;
+        background: linear-gradient(0deg, #915a00 0%, #dbd651 100%);
+        margin: 32px auto 0 auto;
+        cursor: pointer;
+        span {
+            position: absolute;
+            top: 50%;
+            right: 16px;
+            height: 12px;
+            width: 12px;
+            min-width: 12px;
+            border-right: 3px solid #fff;
+            border-bottom: 3px solid #fff;
+            transform: rotate(-45deg) translateY(-57%);
+        }
+        a {
+            text-decoration: none;
+        }
+    }
+    .txt.mt10.lh-custom {
+        line-height: 1.8;
+    }
+    .txt_notice {
+        text-align: center;
+        margin: 32px auto 0 auto;
+        max-width: 500px;
+    }
+    // 残高ボタン
+    .limitCoin {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        img {
+            height: 24px;
+        }
+        span {
+            display: block;
+            font-size: 16px;
+            color: #ffce00;
+            font-weight: 700;
+            &.font_sm {
+                font-size: 14px;
+                white-space: nowrap;
+            }
+        }
+    }
+}

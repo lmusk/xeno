@@ -1,0 +1,17 @@
+{
+  "title": "COIN",
+  "gxePoint": "GCoin",
+  "uxePoint": "UCoin",
+  "withdrawable": "Withdrawal",
+  "balance": "Balance",
+  "deposit": "Deposit",
+  "withdraw": "Withdraw",
+  "buy": "Buy",
+  "info_pop": "The coins that can be used within the game. \nCoins can be purchased using a credit card or GXE/UXE. The purchased coins cannot be withdrawn. U Coins earned as in-game rewards can be withdrawn as UXE.",
+  "creditCard": "card",
+  "crypto": "crypto",
+  "ios": "iOS(Paid)",
+  "android": "Android(Paid)",
+  "earn": "Withdrawal",
+  "earnFree": "Free"
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14.009" height="14" viewBox="0 0 14.009 14">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <path id="edit_FILL1_wght400_GRAD0_opsz48" class="cls-1" d="M132.882,207.05l-2.446-2.446.8-.8a1.07,1.07,0,0,1,.812-.315,1.135,1.135,0,0,1,.812.334l.822.822a1.154,1.154,0,0,1,0,1.605Zm-.8.8-9.633,9.633H120v-2.446l9.633-9.633Z" transform="translate(-120 -203.486)"/>
+</svg>

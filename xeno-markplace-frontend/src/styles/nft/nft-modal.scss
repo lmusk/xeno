@@ -1,0 +1,216 @@
+.nft-modal {
+  .mb-10 {
+    margin-bottom: 10px !important;
+  }
+
+  .nft_modal .nft_modal_content_wrap {
+    width: fit-content;
+    height: fit-content;
+    padding: 30px 50px;
+    display: block;
+    max-width: 700px;
+  }
+  @media screen and (max-width: 700px) {
+    .nft_modal .nft_modal_content_wrap {
+      width: 100%;
+      max-width: 90vw;
+    }
+  }
+
+  .nft_modal .nft-deposit-confirm {
+    width: 450px;
+  }
+
+  .nft_modal .nft_modal_title {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    display: block;
+    color: #fff;
+    font-size: 24px;
+  }
+
+  @media screen and (max-width: 700px) {
+    .nft_modal .nft_modal_title {
+      font-size: 22px;
+    }
+  }
+
+  .nft_modal .nft_modal_title::after {
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+    right: 0;
+    content: "";
+    height: 1px;
+    background: #fff;
+  }
+
+  .item-img {
+    max-width: 300px;
+  }
+
+  .nft_modal .nft_modal_content {
+    /* display: grid;
+    grid-template-columns: repeat(2, minmax(0px, 1fr));
+    grid-column-gap: 16px; */
+  }
+
+  .nft_modal .nft_modal_content .text {
+    margin-top: 30px;
+  }
+
+  .nft_modal .image_side .image_wrap {
+    margin-bottom: 16px;
+    text-align: center;
+    width: 50%;
+  }
+
+  .nft_modal .image_side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .nft_modal .image_side.left_image_side {
+    justify-content: flex-start;
+    height: 100%;
+    width: 43%;
+  }
+  @media screen and (max-width: 960px) {
+    .nft_modal .image_side.left_image_side {
+      width: 100%;
+    }
+  }
+
+  .nft_modal .image_side.left_image_side p {
+    margin-bottom: 20px;
+  }
+
+  .nft_modal .image_side p {
+    font-weight: normal;
+    text-align: center;
+  }
+
+  .nft_modal .nft_modal_content .text_side h3 {
+    text-align: left;
+  }
+
+  .dialog p.notice {
+    text-align: center;
+  }
+
+  .notice_text {
+    margin-top: 24px;
+    margin-bottom: 24px;
+    text-align: center;
+  }
+
+  .notice_text p.red {
+    color: red;
+  }
+
+  .dialog .notice_text p {
+    line-height: 24px;
+  }
+
+  .nft_modal .dialog-footer .nft_modal_flex_gap_25 {
+    gap: 25px;
+  }
+
+  .remind_text {
+    margin-bottom: 16px;
+  }
+
+  .nft_modal .nft_modal_content .dialog-input {
+    width: 156px;
+    height: 40px;
+    border-radius: 4px;
+    background: #09090a;
+    border: 1px solid #464c55;
+    font-weight: bold;
+    text-align: left;
+    padding: 0 0 0 40px;
+  }
+
+  .nft_modal .nft_modal_content .dialog-input-icon {
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    top: 8px;
+    left: 8px;
+  }
+
+  .nft_modal_content .dialog-col.full {
+    gap: 0;
+  }
+
+  .container-center-horizontal.nft_modal {
+    overflow: auto;
+  }
+
+  @media screen and (max-width: 850px) {
+    .nft_modal .nft_modal_content_wrap {
+      padding: 34px;
+    }
+    .nft_modal .nft_modal_content {
+      display: grid;
+      grid-template-columns: 55% minmax(0px, 1fr);
+      grid-column-gap: 0px;
+    }
+  }
+
+  @media screen and (max-width: 960px) {
+    .nft_modal .nft_modal_content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+    .nft_modal .nft_modal_content .text {
+      margin-top: 16px;
+    }
+    .nft_modal .nft_modal_title {
+      /* margin-bottom: 46px; */
+    }
+    .nft_modal .dialog-footer .nft_modal_flex_gap_25 {
+      gap: 16px;
+    }
+    .dialog .notice_text p {
+      line-height: 19px;
+    }
+    .nft_modal .dialog-footer .nft_modal_flex_gap_25 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      width: 100%;
+    }
+    .notice_text {
+      margin-top: 16px;
+      margin-bottom: 16px;
+    }
+    .f_16 {
+      margin-top: 16px;
+      margin-bottom: 16px;
+    }
+  }
+
+  @media screen and (max-width: 700px) {
+    .container-center-horizontal.nft_modal {
+      display: flex;
+    }
+    .nft_modal .nft-deposit-confirm {
+      width: 100%;
+    }
+  }
+
+  @media screen and (max-width: 420px) {
+    .nft_modal .nft_modal_content_wrap {
+      padding: 34px 16px;
+      margin: 40px auto 80px auto;
+    }
+  }
+}

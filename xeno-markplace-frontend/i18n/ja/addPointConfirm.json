@@ -1,0 +1,16 @@
+{
+  "title": "マーケットマネーが足りません",
+  "buy_text": "決済",
+  "epoch_point": "不足",
+  "question": "不足している市場のお金を購入しますか?",
+  "confirm": "足りないマーケットマネーを購入しますか？",
+  "paymentMethod": "決算手段",
+  "alert": "この操作は取消すことができません。\n返金/返品は受け付けておりません。",
+  "btnPaymentMethod": "を購入",
+  "btn_buy": "NFT購入",
+  "btn_cancel": "キャンセル",
+  "payment_method_credit_card": "Credit Card",
+  "payment_method_bsc_busd": "BSC (BUSD)",
+  "payment_method_bsc_usdt": "BSC (USDT)",
+  "payment_method_eth_usdt": "ETH (USDT)"
+}

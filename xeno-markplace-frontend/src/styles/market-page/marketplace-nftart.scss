@@ -1,0 +1,666 @@
+.marketplace-nftart {
+  #marketplace-nftart {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 60px;
+    // padding-top: 50px;
+  }
+
+  .marketplace-nftart-content-item {
+    width: 40%;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .marketplace-nftart-content-item.fls {
+    justify-content: flex-start;
+  }
+  .marketplace-nftart-content-item__img-box {
+    width: 100%;
+    height: 65%;
+    padding-bottom: 24px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+  }
+  .marketplace-nftart-content-item__img-box--img {
+    width: 280px;
+    height: 80%;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  .marketplace-nftart-content-item__img-box--img.top0 {
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, 0);
+  }
+  .marketplace-nftart-content-item__buy-box {
+    width: 100%;
+    height: 30%;
+    padding: 10px;
+    background-color: rgb(44, 44, 44);
+    color: white;
+    border: 1px solid #fff;
+  }
+  .marketplace-nftart-content-item__buy-box--border {
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    border: solid 1px white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 22px;
+  }
+  .marketplace-nftart-content-item__buy-box--border--text-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    height: 65%;
+  }
+  .marketplace-nftart-content-item__buy-box--border--text-box--id {
+    text-align: center;
+    font-size: 16px;
+    letter-spacing: 1.8px;
+  }
+  .marketplace-nftart-content-item__buy-box--border--text-box--line {
+    width: 70%;
+    height: 1px;
+    background-color: white;
+  }
+  .marketplace-nftart-content-item__buy-box--border--text-box--busd {
+    text-align: center;
+    font-size: 33px;
+    white-space: nowrap;
+  }
+  .marketplace-nftart-content-item__buy-box--border--button {
+    width: 50%;
+    height: 35%;
+    padding: 2px;
+    background-color: rgb(232, 235, 52);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .exhabit_time{
+    white-space: nowrap;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    img {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+    }
+  }
+  .marketplace-nftart-content-item__buy-box--border--button--buy {
+    width: 100%;
+    height: 100%;
+    font-size: 24px;
+    background-color: rgb(255, 145, 0);
+    color: white;
+    border-color: rgb(255, 145, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .marketplace-nftart-content {
+    min-width: 400px;
+    max-width: 440px;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    height: 85vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    overflow-y: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    gap: 30px;
+    padding: 4px;
+  }
+  @media screen and (max-width: 950px) {
+    .marketplace-nftart-content {
+      justify-content: flex-start;
+      height: 40vh;
+    }
+  }
+  .marketplace-nftart-content.fls {
+    justify-content: flex-start;
+    padding-top: 0;
+  }
+  .marketplace-nftart-content__title {
+    width: 96%;
+  }
+  .marketplace-nftart-content__title--text {
+    font-size: 28px;
+  }
+  .marketplace-nftart-content__status {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+    background-color: rgb(44, 44, 44);
+    border-radius: 15px;
+  }
+  .marketplace-nftart-content__status .flex-inner-row {
+    display: flex;
+    width: 100%;
+    gap: 8px;
+  }
+  .marketplace-nftart-content__status--img-box {
+    width: 30%;
+  }
+  .marketplace-nftart-content__status--img-box--img {
+    width: 100%;
+  }
+  .marketplace-nftart-content__status--text-box {
+    min-width: 360px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+  }
+  @media screen and (max-width: 500px) {
+    .marketplace-nftart-content__status--text-box {
+      min-width: 0;
+    }
+  }
+  .marketplace-nftart-content__status--text-box--title {
+    width: 100%;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 1.9px;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-nftart-content__status--text-box--title {
+      font-size: 22px;
+    }
+  }
+  .marketplace-nftart-content__status--text-box--cnt {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+  .marketplace-nftart-content__status--text-box--cnt--first-box {
+    width: 50%;
+    height: auto;
+    padding: 5px 10px 5px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: solid 1px rgb(15, 15, 15);
+  }
+  .marketplace-nftart-content__status--text-box--cnt--first-box--first {
+    color: gray;
+  }
+  .marketplace-nftart-content__status--text-box--cnt--first-box--first-icon {
+    width: 22px;
+    height: 22px;
+  }
+  .marketplace-nftart-content__status--text-box--cnt--first-box--first-icon--img {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    border-radius: 5px;
+  }
+  .marketplace-nftart-content__status--text-box--cnt--second-box {
+    width: 50%;
+    height: auto;
+    padding: 5px 10px 5px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: solid 1px rgb(15, 15, 15);
+  }
+  .marketplace-nftart-content__status--text-box--cnt--second-box--second {
+    color: gray;
+  }
+  .marketplace-nftart-content__status--text-box--max-cnt {
+    width: 100%;
+    max-width: 170px;
+    padding: 5px 10px 5px 6px;
+    border: solid 1px rgb(15, 15, 15);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    @media screen and (max-width: 768px) {
+      font-size: 12px;
+    }
+  }
+  .marketplace-nftart-content__status--text-box--max-cnt--first {
+    font-size: 16px;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-nftart-content__status--text-box--max-cnt--first {
+      font-size: 14px;
+    }
+  }
+  .marketplace-nftart-content__skills {
+    padding: 20px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(44, 44, 44);
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 3px rgba(34, 33, 33, 0.884);
+    gap: 20px;
+  }
+  .marketplace-nftart-content__skills--box {
+    width: 20%;
+  }
+  .marketplace-nftart-content__skills--box--img {
+    width: 100%;
+  }
+  .marketplace-nftart-content__skill-explane {
+    padding: 48px 28px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+    background-color: rgb(44, 44, 44);
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 3px rgba(34, 33, 33, 0.884);
+    gap: 25px;
+  }
+  .marketplace-nftart-content__skill-explane--title-cnt {
+    width: 100%;
+  }
+  .marketplace-nftart-content__skill-explane--title-cnt--title {
+    color: rgb(180, 179, 179);
+    font-size: 24px;
+  }
+  .marketplace-nftart-content__skill-explane--line {
+    width: 100%;
+    height: 1px;
+    background-color: black;
+  }
+  .marketplace-nftart-content__skill-explane--text-content {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .marketplace-nftart-content__skill-explane--text-content--title {
+    font-size: 22px;
+  }
+  .marketplace-nftart-content__skill-explane--text-content--text {
+    font-size: 17px;
+    line-height: 24px;
+    margin-top: 20px;
+  }
+
+  .marketplace-nftart-content::-webkit-scrollbar {
+    display: none;
+  }
+
+  .NFT-buy-box {
+    height: 50%;
+  }
+
+  .NFT-direction-cnt {
+    background-color: rgba(22, 44, 90, 0);
+    flex-direction: column;
+    gap: 15px;
+    height: 50%;
+    transform: skew(0deg);
+    width: 50%;
+  }
+
+  .NFT-direction-btn {
+    background: linear-gradient(0deg, rgb(9, 43, 96) 0%, rgb(0, 95, 214) 100%);
+    text-shadow: 0px 1px 10px var(--button-text-shadow-color);
+    border: 1px solid var(--button-border-color);
+    border-radius: 2px;
+    width: 300px;
+    height: 40px;
+    cursor: pointer;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 18px;
+  }
+
+  .NFT-direction-btn-en {
+    background: linear-gradient(0deg, rgb(9, 43, 96) 0%, rgb(0, 95, 214) 100%);
+    text-shadow: 0px 1px 10px var(--button-text-shadow-color);
+    border: 1px solid var(--button-border-color);
+    border-radius: 2px;
+    width: 300px;
+    height: 40px;
+    cursor: pointer;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 18px;
+  }
+
+  .ttl {
+    font-size: 28px;
+    font-weight: 700;
+  }
+
+  @media screen and (max-width: 1200px) {
+    .marketplace-nftart-content__skills--box {
+      width: 30%;
+    }
+    .marketplace-nftart-content__skills--box--img {
+      width: 100%;
+    }
+    .marketplace-nftart-content__skills--passive-box {
+      width: 30%;
+    }
+    .marketplace-nftart-content__skills--text-box {
+      width: 70%;
+    }
+  }
+  @media screen and (max-width: 950px) {
+    #marketplace-nftart {
+      height: auto;
+      flex-direction: column;
+      align-items: center;
+      overflow-y: scroll;
+      gap: 20px;
+      padding-top: 16px;
+    }
+    .marketplace-nftart-content-item {
+      width: 90%;
+      max-width: 400px;
+      height: auto;
+    }
+    .marketplace-nftart-content-item__img-box {
+      width: 60%;
+      height: 90%;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+    }
+    .marketplace-nftart-content-item__img-box--img {
+      width: 100%;
+      height: 80%;
+      -o-object-fit: contain;
+      object-fit: contain;
+    }
+    .marketplace-nftart-content-item__buy-box {
+      position: fixed;
+      width: 90%;
+      height: 19%;
+      bottom: 0%;
+      z-index: 11;
+    }
+    .marketplace-nftart-content-item__buy-box--border {
+      flex-direction: initial;
+      gap: 15px;
+      justify-content: center;
+      padding: 2%;
+    }
+    .marketplace-nftart-content-item__buy-box--border--text-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      width: 50%;
+      gap: 10px;
+    }
+    .marketplace-nftart-content-item__buy-box--border--text-box--id {
+      width: 100%;
+      text-align: left;
+      font-size: 16px;
+      letter-spacing: 1.8px;
+      padding-left: 10px;
+    }
+    .marketplace-nftart-content-item__buy-box--border--text-box--line {
+      width: 70%;
+      height: 1px;
+      background-color: white;
+      display: none;
+    }
+    .marketplace-nftart-content-item__buy-box--border--text-box--busd {
+      width: 100%;
+      text-align: right;
+      font-size: 23px;
+      padding-left: 10px;
+      white-space: nowrap;
+    }
+    .marketplace-nftart-content-item__buy-box--border--button {
+      width: 30%;
+      height: 60px;
+      padding: 2px;
+      margin: 0 10px;
+      background-color: rgb(232, 235, 52);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .marketplace-nftart-content-item__buy-box--border--button--buy {
+      width: 100%;
+      height: 100%;
+      font-size: 16px;
+      background-color: rgb(255, 145, 0);
+      color: white;
+      border-color: rgb(255, 145, 0);
+    }
+    .marketplace-nftart-content {
+      width: 90%;
+      margin-bottom: 140px;
+      max-width: 400px;
+    }
+    .marketplace-nftart-content__status {
+      flex-direction: row;
+      justify-content: space-around;
+    }
+    .marketplace-nftart-content__status--img-box {
+      width: 50%;
+    }
+    .marketplace-nftart-content__skills {
+      justify-content: space-around;
+    }
+    .marketplace-nftart-content__skills--box {
+      width: 30%;
+    }
+    .marketplace-nftart-content__skills--box--img {
+      height: 100%;
+      -o-object-fit: contain;
+      object-fit: contain;
+      aspect-ratio: 1;
+    }
+    .NFT-buy-box {
+      height: 50%;
+      padding-left: 10px;
+    }
+    .NFT-direction-cnt {
+      background-color: rgba(22, 44, 90, 0);
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 15px;
+      height: 100%;
+      transform: skew(0deg);
+      width: 50%;
+    }
+    .NFT-direction-btn {
+      width: 100%;
+    }
+    .NFT-direction-btn-en {
+      width: 100%;
+    }
+    .ttl {
+      font-size: 24px;
+      white-space: nowrap;
+    }
+  }
+  @media screen and (max-width: 600px) {
+    #marketplace-nftart {
+      height: auto;
+      flex-direction: column;
+      align-items: center;
+      overflow-y: scroll;
+      gap: 10px;
+      padding-top: 16px;
+    }
+    .marketplace-nftart-content-item {
+      width: 90%;
+      height: auto;
+    }
+    .marketplace-nftart-content-item__img-box {
+      width: 80%;
+      height: 70%;
+      gap: 16px;
+      padding: 0;
+    }
+    .marketplace-nftart-content-item__img-box--img {
+      width: 100%;
+      height: 100%;
+      -o-object-fit: contain;
+      object-fit: contain;
+    }
+    .marketplace-nftart-content-item__buy-box {
+      position: fixed;
+      width: 91%;
+      height: 18%;
+      bottom: 0%;
+    }
+    .marketplace-nftart-content-item__buy-box--border {
+      flex-direction: initial;
+      gap: 22px;
+      justify-content: center;
+    }
+    .marketplace-nftart-content-item__buy-box--border--text-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      width: 50%;
+      gap: 10px;
+      padding-left: 0;
+    }
+    .marketplace-nftart-content-item__buy-box--border--text-box--id {
+      width: 100%;
+      text-align: left;
+      font-size: 14px;
+      letter-spacing: 1.8px;
+    }
+    .marketplace-nftart-content-item__buy-box--border--text-box--line {
+      width: 70%;
+      height: 1px;
+      background-color: white;
+      display: none;
+    }
+    .marketplace-nftart-content-item__buy-box--border--text-box--busd {
+      padding-left: 0;
+      width: 100%;
+      word-break: keep-all;
+      text-align: left;
+      font-size: 24px;
+      line-height: 18px;
+      gap: 4px;
+    }
+    .marketplace-nftart-content-item__buy-box--border--button {
+      width: 50%;
+      height: 40px;
+      padding: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .marketplace-nftart-content-item__buy-box--border--button--buy {
+      width: 100%;
+      height: 100%;
+      font-size: 16px;
+      background-color: rgb(255, 145, 0);
+      color: white;
+      border-color: rgb(255, 145, 0);
+    }
+    .marketplace-nftart-content {
+      min-width: 0;
+      width: 100%;
+      height: auto;
+      padding: 0%;
+    }
+    .marketplace-nftart-content__status {
+      padding: 20px 10px;
+    }
+    .marketplace-nftart-content__status--img-box {
+      width: 40%;
+    }
+    .marketplace-nftart-content__status--text-box {
+      width: 100%;
+    }
+    .marketplace-nftart-content__status--text-box--name-box {
+      gap: 10px;
+    }
+    .marketplace-nftart-content__status--text-box--name-box--title-cnt {
+      padding: 3px;
+    }
+    .marketplace-nftart-content__status--text-box--name-box--title-cnt--title {
+      font-size: 11px;
+    }
+    .marketplace-nftart-content__status--text-box--cnt {
+      gap: 10px;
+    }
+    .marketplace-nftart-content__status--text-box--max-cnt {
+      gap: 10px;
+    }
+    .marketplace-nftart-content__status--text-box--exp-cnt {
+      gap: 10px;
+    }
+    .marketplace-nftart-content__skills {
+      justify-content: space-around;
+    }
+    .marketplace-nftart-content__skills--box {
+      width: 30%;
+    }
+    .marketplace-nftart-content__skills--box--img {
+      height: 100%;
+      -o-object-fit: contain;
+      object-fit: contain;
+      aspect-ratio: 1;
+    }
+    .NFT-direction-cnt {
+      gap: 7px;
+    }
+    .NFT-direction-btn {
+      width: 120px;
+      height: auto;
+      min-width: 140px;
+      white-space: nowrap;
+    }
+    .NFT-direction-btn-en {
+      width: 120px;
+      height: auto;
+      font-weight: 400;
+      font-size: 14px;
+      min-width: 140px;
+    }
+  }/*# sourceMappingURL=marketplace-nftart.css.map */
+}
+

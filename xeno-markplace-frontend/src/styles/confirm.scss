@@ -1,0 +1,92 @@
+#confirm {
+  height: 100%;
+}
+
+#confirm .container-center-horizontal {
+  height: 100vh;
+}
+
+#confirm .bg {
+  height: 100vh;
+  background-position: initial;
+}
+
+#confirm .modal {
+  padding: 0;
+}
+
+#confirm .dialog {
+  width: 410px;
+  padding: 30px 60px;
+  border-radius: 10px;
+}
+
+#confirm .dialog.en_confirm_modal {
+  width: 460px;
+}
+
+@media screen and (max-width: 699px) {
+  #confirm .dialog {
+    width: 420px;
+    padding: 30px 50px 70px;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media screen and (max-width: 499px) {
+  #confirm .dialog {
+    width: 340px;
+    padding: 30px 50px 70px;
+  }
+  #confirm .dialog.en_confirm_modal {
+    width: 90vw;
+    max-width: 360px;
+    padding: 30px 32px 70px;
+  }
+}
+
+#confirm .dialog-header-s .logo {
+  width: 120px;
+  height: 40px;
+}
+
+#confirm .dialog-header-s h2 {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+#confirm .dialog-input {
+  margin-top: 15px;
+  height: 35px;
+}
+
+#confirm .dialog-btn {
+  width: 80%;
+}
+
+#confirm .center {
+  margin-top: 15px;
+}
+
+#confirm .dialog-label-blue {
+  color: #3262AD;
+}
+
+#confirm .dialog-label {
+  margin-top: 15px;
+}
+
+#confirm .description {
+  margin-top: 30px;
+}
+
+#confirm .dialog-footer {
+  gap: 0;
+  margin-bottom: 10px;
+}
+
+#confirm .dialog-input {
+  border-radius: 5px;
+}

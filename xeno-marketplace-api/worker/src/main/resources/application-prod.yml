@@ -1,0 +1,17 @@
+cloud:
+  aws:
+    credentials:
+      instanceProfile: ${AWS-INSTANCE-PROFILE}
+      accessKey: ${AWS-ACCESS-KEY}
+      secretKey: ${AWS-SECRET-KEY}
+    region:
+      static: ${AWS-REGION}
+spring:
+  cloud:
+    stream:
+      bindings:
+        web3-stream-in-0:
+          destination: ${KINESIS-DESTINATION}
+          group: ${APP-KINESIS-GROUP}
+app:
+  django-manage: ${DJANGO-LOCATION-MANAGE}

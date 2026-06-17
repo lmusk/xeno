@@ -1,0 +1,17 @@
+{
+  "title": "Buy Market Money",
+  "selectAmount": "Quantity",
+  "amount": "Amount",
+  "blockchain": "Blockchain",
+  "BNBChain": "BNB chain(BEP-20)",
+  "ETHChain": "ETH chain(ERC-20)",
+  "selectTokenType": "Transfer\nCurrency",
+  "sendAmount": "Token\nConsumed",
+  "companyAddress": "Transfer\nAddress",
+  "note1": "After 180 days from the purchase, the Market Money will expire.",
+  "note2": "This action cannot be canceled.",
+  "note3": "Refunds are not available.",
+  "buy": "Buy",
+  "close": "Cancel",
+  "expiration": "After 180 days of purchase\n Market Money will be lost."
+}

@@ -1,0 +1,209 @@
+.nft-exhibit-confirm {
+  #nft-exhibit-confirm {
+    background-image: url(/img/file--@1x.png);
+    background-color: black;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .nft-exhibit-confirm-card {
+    max-width: 600px;
+    height: -webkit-fit-content;
+    height: -moz-fit-content;
+    height: fit-content;
+    width: 45%;
+    height: auto;
+    padding: 35px 25px 35px;
+    color: white;
+    background: linear-gradient(rgb(31, 30, 30), rgb(41, 41, 41));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 10px;
+    border: solid 2px rgb(25, 152, 190);
+  }
+  .nft-exhibit-confirm-card__title {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  .nft-exhibit-confirm-card__title--text {
+    color: #727477;
+    margin: 25px;
+  }
+  .nft-exhibit-confirm-card__content {
+    width: 90%;
+    height: 300px;
+    display: flex;
+    gap: 25px;
+  }
+  .nft-exhibit-confirm-card__content--img {
+    width: 211px;
+    height: 230px;
+    aspect-ratio: 1/2;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  .nft-exhibit-confirm-card__content--price {
+    width: 50%;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .nft-exhibit-confirm-card__content--price--title {
+    margin: 0%;
+    font-size: 15px;
+  }
+  .nft-exhibit-confirm-card__content--price--box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .nft-exhibit-confirm-card__content--price--box--title {
+    width: 70%;
+    background-color: black;
+    color: white;
+    outline: none;
+    border: solid 1px gray;
+    border-radius: 3px;
+    padding: 5px;
+    text-align: right;
+  }
+  .nft-exhibit-confirm-card__content--price--box--text {
+    font-size: 12px;
+  }
+  .nft-exhibit-confirm-card__content--price--unit {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    font-size: 12px;
+  }
+  .nft-exhibit-confirm-card__content--price--commission {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    font-size: 12px;
+  }
+  .nft-exhibit-confirm-card__note-text-box {
+    width: 90%;
+    color: rgb(228, 43, 43);
+  }
+  .nft-exhibit-confirm-card__note-text-box--color-text {
+    margin: 0%;
+  }
+  .nft-exhibit-confirm-card__buy-box--text {
+    margin: 25px;
+  }
+  .nft-exhibit-confirm-card__button-box {
+    width: 90%;
+    gap: 20px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .nft-exhibit-confirm-card__button-box--cansel {
+    width: 20%;
+    height: 100%;
+    background: linear-gradient(180deg, #888e96 0%, #464c55 100%);
+    border: 1px solid;
+    border-color: #888e96;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3960784314);
+    color: white;
+  }
+  .nft-exhibit-confirm-card__button-box--exhibit {
+    width: 20%;
+    height: 100%;
+    background: linear-gradient(180deg, #507cc1 0%, #233660 100%);
+    border: 1px solid;
+    border-color: #507cc1;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3960784314);
+    color: white;
+  }
+
+  @media screen and (max-width: 1199px) {
+    .nft-exhibit-confirm-card {
+      width: 70%;
+    }
+  }
+  @media screen and (max-width: 780px) {
+    .nft-exhibit-confirm-card {
+      width: 80%;
+    }
+    .nft-exhibit-confirm-card__title {
+      justify-content: center;
+    }
+    .nft-exhibit-confirm-card__title--text {
+      margin: 0%;
+      font-size: 15px;
+    }
+    .nft-exhibit-confirm-card__content {
+      width: 100%;
+      height: 200px;
+      gap: 0;
+    }
+    .nft-exhibit-confirm-card__content--price--box {
+      font-size: 10px;
+    }
+    .nft-exhibit-confirm-card__content--price--box-title {
+      margin: 0%;
+    }
+    .nft-exhibit-confirm-card__content--price--box--text {
+      font-size: 10px;
+      margin: 0%;
+    }
+    .nft-exhibit-confirm-card__content--price--unit {
+      font-size: 10px;
+    }
+    .nft-exhibit-confirm-card__content--price--unit-title {
+      margin: 0%;
+    }
+    .nft-exhibit-confirm-card__content--price--unit--text {
+      font-size: 10px;
+      margin: 0%;
+    }
+    .nft-exhibit-confirm-card__content--price--commission {
+      font-size: 10px;
+    }
+    .nft-exhibit-confirm-card__content--price--commission--title {
+      margin: 0%;
+    }
+    .nft-exhibit-confirm-card__content--price--commission--text {
+      font-size: 10px;
+      margin: 0%;
+    }
+    .nft-exhibit-confirm-card__note-text-box--color-text {
+      font-size: 11px;
+    }
+    .nft-exhibit-confirm-card__buy-box--text {
+      margin: 20px 0;
+      font-size: 11px;
+    }
+    .nft-exhibit-confirm-card__button-box {
+      height: 30px;
+    }
+    .nft-exhibit-confirm-card__button-box--cansel {
+      width: 50%;
+      font-size: 11px;
+    }
+    .nft-exhibit-confirm-card__button-box--exhibit {
+      width: 50%;
+      font-size: 11px;
+    }
+  }/*# sourceMappingURL=nft-exhibit-confirm.css.map */
+}

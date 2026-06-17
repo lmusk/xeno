@@ -1,0 +1,16 @@
+{
+  "title": ".لا يوجد ما يكفي من أموال السوق",
+  "buy_text": "الدفع",
+  "epoch_point": "نقص",
+  "confirm": "هل ترغب بشراء الأموال الناقصة؟",
+  "question": "هل ترغب بشراء الأموال الناقصة؟",
+  "paymentMethod": "طريقة الدفع ",
+  "alert": "يرجى ملاحظة أنه لا يمكن إلغاء هذا الإجراء،ولا يتم قبول عمليات الاسترداد والمرتجعات",
+  "btnPaymentMethod": "شراء",
+  "btn_buy": "شراء",
+  "btn_cancel": "إلغاء",
+  "payment_method_credit_card": "بطاقات الائتمان",
+  "payment_method_bsc_busd": "BSC (BUSD)",
+  "payment_method_bsc_usdt": "BSC (USDT)",
+  "payment_method_eth_usdt": "ETH (USDT)"
+}

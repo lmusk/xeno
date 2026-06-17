@@ -1,0 +1,218 @@
+.mypage-common {
+    .mobile-header,
+    .mobile-header-appear {
+        display: none;
+    }
+
+    @media screen and (max-width: 980px) {
+        .header {
+          display: none;
+        }
+    
+        .mobile-header {
+          position: fixed;
+          display: flex;
+          justify-content: space-between;
+          padding: 0 10px;
+          align-items: center;
+          width: 100vw;
+          height: 50px;
+          z-index: 50;
+        }
+    
+        .mobile-header .logo {
+          height: 29px;
+          width: 86px;
+        }
+    
+        .mobile-header .mobile-XP-wrap {
+          position: relative;
+          display: flex;
+          justify-content: end;
+          align-items: center;
+          flex-direction: row;
+          height: 40px;
+          background-color: rgba(34, 26, 95, 1);
+          border-radius: 35px;
+          border: solid 1px #707070;
+          padding: 0 20px;
+        }
+    
+        .mobile-header .hamburger {
+          width: 31px;
+          height: 28px;
+        }
+    
+        .mobile-header .hamburger img {
+          width: 100%;
+          height: 100%;
+        }
+    
+        .mobile-header-appear {
+          display: none;
+          flex-direction: column;
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          z-index: 9999;
+          background: #26252F;
+        }
+    
+        .mobile-header-appear .mobile-header-appear-top {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          margin-top: 28px;
+          width: 100%;
+          padding: 0 27px 0 42px;
+        }
+    
+        .mobile-header-appear .mobile-header-appear-top .logo {
+          width: 76px;
+          height: 26px;
+        }
+    
+        .mobile-header-appear .mobile-header-appear-top .close {
+          width: 28px;
+          height: 28px;
+        }
+    
+        .mobile-header-appear .mobile-header-appear-top .close img {
+          width: 100%;
+          height: 100%;
+        }
+    
+        .mobile-header-appear {
+          .side-header{
+            margin-top: 16px;
+          }
+          .large-btn{
+            height: 34px;
+          }
+        }
+    
+        .mobile-header-appear .side-content {
+          width: 250px;
+          margin: 0 auto 8px auto;
+          .sale-banner{
+            width: 100%;
+            cursor: pointer;
+            img{
+              width: 100%;
+            }
+          }
+        }
+    
+        .mobile-header-appear {
+          .side-footer{
+            width: 250px;
+            margin: 0 auto 40px auto;
+            &-innerrow{
+              display: flex;
+              gap: 4px;
+              & > .large-btn,
+              & > label {
+                font-size: 11px;
+                width: calc((100% - 4px)/2);
+              }
+            }
+          }
+          .NFT-buyboxbunner{
+            width: 100%;
+            height: 90px;
+            margin-top: 5px;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            border-radius: 10px;
+            display: flex;
+            position: relative;
+            &.sp-menu{
+              transform: scale(1.12)translateX(3px);
+              position: relative;
+              .nftbox_salse_info_wrap {
+                position: absolute;
+                right: 26px;  
+                .salseStart_ttl {
+                  font-family: sans-serif;
+                  font-size: 14px;
+                  font-weight: bold;
+                  margin-bottom: 6px;
+                  text-align: center;
+                }
+                .saleEnd_date {
+                  font-family: sans-serif;
+                  font-size: 10px;
+                  margin-bottom: 0;
+                  text-align: center;
+                }
+              }
+            }
+            &.XENO{
+              // TODO ヒカルのXENOがなくなり次第バナーを変更
+              // background-image: url(/img/nft-box/buybox_banner_xeno.png);
+              background-image: url(/img/nft-box/buybox_banner_xeno_hikaru.png);
+            }
+            &.XENO.en{
+              // TODO ヒカルのXENOがなくなり次第バナーをomit
+              background-image: url(/img/nft-box/buybox_banner_xeno_hikaru_en.png);
+            }
+            &.CHARM{
+              background-image: url(/img/nft-box/buybox_banner_charm.png);
+            }
+            &.CHARM.en{
+              background-image: url(/img/nft-box/buybox_banner_charm_en.png);
+            }
+            &.WEAPON{
+              background-image: url(/img/nft-box/buybox_banner_weapon.png);
+            }
+            &.WEAPON.en{
+              background-image: url(/img/nft-box/buybox_banner_weapon_en.png);
+            }
+  
+            .info {
+              position: absolute;
+              right: 28px;
+              top: 16px;
+              display: flex;
+              flex-direction: column;
+              &.en{
+                top: 16px;
+                right: 12px;
+              }
+              .salseStart_ttl {
+                font-family: sans-serif;
+                font-size: 12px;
+                font-weight: bold;
+                margin-bottom: 4px;
+                text-align: center;
+                &.en{
+                  font-size: 10px;
+                }
+              }
+              .sale_date {
+                font-family: sans-serif;
+                font-size: 10px;
+                margin-bottom: 8px;
+                text-align: center;
+                &.en{
+                  font-size: 10px;
+                }
+              }
+              & > *:last-child{
+                margin-bottom: 0;
+              }
+            }
+          }
+        }
+    
+        #menu-open:checked~.mobile-header-appear {
+          display: flex;
+        }
+    }
+}

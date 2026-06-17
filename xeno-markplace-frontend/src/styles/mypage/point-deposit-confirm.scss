@@ -1,0 +1,73 @@
+.point-deposit-confirm{
+  .PDC-dialog{
+    width: 530px;
+    background-color: rgb(44, 44, 44);
+    border-radius: 15px;
+    box-shadow: 0px 0px 3px 3px rgb(34 33 33 / 88%);
+    gap: 65px;
+  }
+  .PDC-col{
+    gap: 20px;
+    justify-content: flex-end;
+    align-items: flex-end;
+  }
+  .PDC-row{
+    justify-content: center;
+  }
+  .PDC-center{
+    gap: 20px;
+  }
+  .PDC-text-num{
+    font-size: 23px !important;
+  }
+  .PDC-text{
+    font-size: 16px !important;
+  }
+  .PDC-cell{
+    width: 32%;
+    white-space: nowrap;
+    font-size: 16px !important;
+  }
+  .PDC-area-width{
+    width: 50% !important;
+  }
+  .PDC-red-text{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 7px;
+  }
+  .PDC-red{
+    font-size: 16px !important;
+    color: red !important;
+  }
+  .PDC-red-nowrap{
+    font-size: 16px !important;
+    color: red !important;
+    white-space: nowrap;
+  }
+  .PDC-button-blue{
+    background: linear-gradient(#507CC1, #244367);
+    border: 1px solid #46628D;
+    border-radius: 3px;
+  }
+  .PDC-Button{
+    white-space: nowrap;
+  }
+  .PDC-footer{
+    margin: 10px 0 0px;
+  }
+  .PDC-footer-row{
+    gap: 16px;
+  }
+  @media screen and (max-width: 500px){
+    .PDC-dialog{
+      width: 90vw;
+    }
+    .PDC-row{
+      justify-content: space-between;
+    }
+  }
+}

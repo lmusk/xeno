@@ -1,0 +1,17 @@
+{
+  "title": "コイン",
+  "gxePoint": "Gコイン",
+  "uxePoint": "Uコイン",
+  "withdrawable": "出金可能数",
+  "balance": "所持数",
+  "deposit": "入金",
+  "withdraw": "出金",
+  "buy": "購入",
+  "info_pop": "ゲーム内で使用できるコインです。\nクレジットカード、またはGXE/UXEそれぞれで購入することができます。購入したコインは出金することができません。ゲーム内報酬として獲得したUコインは、UXEとして出金することができます。",
+  "creditCard": "クレカ",
+  "crypto": "仮想通貨",
+  "ios": "iOS（有償）",
+  "android": "Android（有償）",
+  "earn": "出金可能",
+  "earnFree": "無償"
+}

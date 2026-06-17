@@ -1,0 +1,29 @@
+ARG APP_IMAGE_URI
+FROM ${APP_IMAGE_URI}
+#FROM python:3-alpine
+
+ARG PROJECT_NAME
+ENV PROJECT_NAME ${PROJECT_NAME}
+# set work directory
+WORKDIR /app
+
+ENV PYTHONUNBUFFERED 1
+
+COPY requirements.txt /tmp/
+
+RUN apk update && \
+    apk add git && \
+    apk add openssh-client && \
+    apk add mysql-client && \
+    apk add mariadb-connector-c-dev && \
+    apk add gettext && \
+    apk add --no-cache --virtual .builddeps gcc musl-dev graphviz-dev && \
+    pip install -r /tmp/requirements.txt && rm /tmp/requirements.txt && \
+    apk del .builddeps
+
+# copy project
+COPY app .
+RUN chmod +x ./startup.sh
+
+# command
+CMD ./startup.sh ${PROJECT_NAME}

@@ -1,0 +1,23 @@
+{
+  "filter": "フィルター",
+  "class": "クラス",
+  "rarity": "レアリティ",
+  "level": "レベル",
+  "charge": "チャージ",
+  "specialSkill": "スペシャルスキル",
+  "passiveSkill": "パッシブスキル",
+  "name": "名称",
+  "parts": "パーツ",
+  "series": "セット効果",
+  "bracelet": "ブレスレット",
+  "necklace": "ネックレス",
+  "earrings": "リング",
+  "skillCard": "効果",
+  "specialCollaboration": "スペシャル コラボレーション",
+  "hikaru": "ヒカル",
+  "mayweather": "メイウェザー",
+  "anniePacquiao": "マニー・パッキャオ",
+  "clear": "クリア",
+  "search": "検索",
+  "breakingDownCollaboration" : "ブレイキングダウン"
+}

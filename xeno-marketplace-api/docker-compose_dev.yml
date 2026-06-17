@@ -1,0 +1,98 @@
+version: "3.8"
+
+services:
+  xeno_apis:
+    container_name: xeno_apis
+    build:
+      context: ./xeno_apis
+      dockerfile: Dockerfile.api
+    volumes:
+      - ./xeno_apis/app:/app
+    ports:
+      - "80:80"
+    tty: true
+    environment:
+      SETTINGS: apps.settings_dev
+      SECRET_KEY: 8td#*iic_!4n4626-^*d^x!z9njkagst+7b#6xtch6(&v&s^^j
+      DB_HOST: xeno-portal-instance-1.cupjxymup2uj.ap-northeast-1.rds.amazonaws.com
+      DB_PORT: 3306
+      DB_NAME: xeno_portal
+      DB_USER: dev
+      DB_PASSWORD: develop123
+      DB_XENO_MATER_HOST: xeno-dev-game.cluster-ro-cjiykjcbjjoh.us-west-2.rds.amazonaws.com
+      DB_XENO_MATER_PORT: 3306
+      DB_XENO_MATER_NAME: dev_develop_xeno_master
+      DB_XENO_MATER_USER: xenoGameRO_01
+      DB_XENO_MATER_PASSWORD: lzj_tsOx2Tq0
+      DB_XENO_NFT_HOST: xeno-dev-game.cluster-ro-cjiykjcbjjoh.us-west-2.rds.amazonaws.com
+      DB_XENO_NFT_PORT: 3306
+      DB_XENO_NFT_NAME: dev_develop_xeno_nft
+      DB_XENO_NFT_USER: xenoGameRO_01
+      DB_XENO_NFT_PASSWORD: lzj_tsOx2Tq0
+      DB_XENO_SHARD_HOST: xeno-dev-game.cluster-ro-cjiykjcbjjoh.us-west-2.rds.amazonaws.com
+      DB_XENO_SHARD_PORT: 3306
+      DB_XENO_SHARD_USER: xenoGameRO_01
+      DB_XENO_SHARD_PASSWORD: lzj_tsOx2Tq0
+      DB_XENO_SHARD_01_NAME: dev_develop_xeno_shard_01
+      DB_XENO_SHARD_02_NAME: dev_develop_xeno_shard_02
+      DB_XENO_SHARD_03_NAME: dev_develop_xeno_shard_03
+      DB_XENO_SHARD_04_NAME: dev_develop_xeno_shard_04
+      DB_XENO_SHARD_05_NAME: dev_develop_xeno_shard_05
+      DB_XENO_SHARD_06_NAME: dev_develop_xeno_shard_06
+      DB_XENO_SHARD_07_NAME: dev_develop_xeno_shard_07
+      DB_XENO_SHARD_08_NAME: dev_develop_xeno_shard_08
+      DB_XENO_INITIAL_SALE_HOST: xeno-portal-instance-1.cupjxymup2uj.ap-northeast-1.rds.amazonaws.com
+      DB_XENO_INITIAL_SALE_PORT: 3306
+      DB_XENO_INITIAL_SALE_NAME: xeno_initial_sale
+      DB_XENO_INITIAL_SALE_USER: dev
+      DB_XENO_INITIAL_SALE_PASSWORD: develop123
+      WEB3_URL: http://172.26.68.104:3000
+      WEB3_API_KEY: 314199DC-D666-465F-A8F9-781842380900
+      EMAIL_HOST: email-smtp.us-west-2.amazonaws.com
+      EMAIL_HOST_USER: AKIA5IYXI5NE243UII5B
+      EMAIL_HOST_PASSWORD: BPqJFGUhK+Cs9yR7UMRqnWCwyjDVrmEzxD2+BmJbpaeW
+      EMAIL_PORT: 587
+      EMAIL_USE_TLS: True
+      EMAIL_FROM: system@dev.project-xeno.com
+      FINCODE_API_URI_PREFIX: https://api.test.fincode.jp
+      FINCODE_SECRET_KEY: m_test_YmYwMTA1MGQtNGM3ZC00Mjg1LWFkMDMtNjczOGNhM2I4ZTQ0YjQ1MWJlOGUtMmM0ZS00NWYzLTkyMTAtMDA0ODkwOTE5YjU5c18yMzAzMTAwNTM0Mg
+      FINCODE_TDS2_RET_URL_PREFIX: https://market-dev.project-xeno.com
+      FINCODE_TDS2_RET_URL_REWRITE: "/v1,"
+      GAME_API_URI_PREFIX: http://127.0.0.1:3000
+      NFT_IMAGE_CDN_URI_PREFIX: https://market-static.dev.project-xeno.com
+      NFT_IMAGE_RAW_URI_PREFIX: https://xeno-dev-game-nft-images.s3.us-west-2.amazonaws.com
+      FORTER_API_URI_PREFIX: https://b8b21ed3810a.api.forter-secure.com
+      FORTER_SITE_ID: b8b21ed3810a
+      FORTER_AUTH_KEY: MzM5YWMwNGMzNmI3ZGQ2ZDljNzhlN2QyYWYyNzI1NmMzMGYxMDEzYTo=
+  worker:
+    restart: on-failure
+    build:
+      context: ./xeno_apis
+      dockerfile: Dockerfile.worker
+    volumes:
+      - ./xeno_apis/app:/app
+    tty: true
+    environment:
+      APP-KINESIS-GROUP: xeno-marketplace-worker
+      AWS-ACCESS-KEY: AKIA5IYXI5NEWVA3A564
+      AWS-SECRET-KEY: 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
+      AWS-REGION: us-west-2
+      DJANGO-LOCATION-MANAGE: /app/manage.py
+      SETTINGS: apps.settings_dev
+      DB_HOST: xeno-portal-instance-1.cupjxymup2uj.ap-northeast-1.rds.amazonaws.com
+      DB_PORT: 3306
+      DB_NAME: xeno_portal
+      DB_USER: dev
+      DB_PASSWORD: develop123
+      DB_XENO_MATER_HOST: xeno-dev-game.cluster-ro-cjiykjcbjjoh.us-west-2.rds.amazonaws.com
+      DB_XENO_MATER_PORT: 3306
+      DB_XENO_MATER_NAME: dev_develop_xeno_master
+      DB_XENO_MATER_USER: xenoGameRO_01
+      DB_XENO_MATER_PASSWORD: lzj_tsOx2Tq0
+      DB_XENO_NFT_HOST: xeno-dev-game.cluster-ro-cjiykjcbjjoh.us-west-2.rds.amazonaws.com
+      DB_XENO_NFT_PORT: 3306
+      DB_XENO_NFT_NAME: dev_develop_xeno_nft
+      DB_XENO_NFT_USER: xenoGameRO_01
+      DB_XENO_NFT_PASSWORD: lzj_tsOx2Tq0
+      SECRET_KEY: django-insecure--2%slnlwr=ikks6zp4he=-p1zs$&_9i0uw--b!2%cf3)hu6fs2
+

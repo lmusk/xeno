@@ -1,0 +1,10 @@
+app:
+  django-manage: ${DJANGO-LOCATION-MANAGE}
+
+api:
+  update-exchange-rate:
+    uxeusd: https://open-platform.nodereal.io/${api.pancake-swap.api-key}/pancakeswap/graphql
+  pancake-swap:
+    api-key: ${PANCAKE-API-KEY}
+  coin-market-cap:
+    api-key: ${COINMARKET-API-KEY}

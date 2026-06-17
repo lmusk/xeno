@@ -1,0 +1,87 @@
+.nft-list {
+  a{
+    text-decoration: none;
+  }
+  .import-items {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    height: 100%;
+    background-color: rgba(11, 15, 25, 0.8039215686);
+    border-radius: 5px;
+    padding: 24px 40px;
+    margin-top: 16px;
+  }
+  .Ndeposit{
+    height: 90svh;
+  }
+
+  @media screen and (max-width: 600px) {
+    .import-items {
+      width: 100%;
+      padding: 16px 32px;
+    }
+  }
+
+  .title-wrapper {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+
+  .title-wrapper .title {
+    font-size: 24px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .title-wrapper .title {
+      font-size: 22px;
+    }
+  }
+
+  .title-wrapper .title-right-icon {}
+
+  .items-wrapper {
+    width: 100%;
+    clear: both;
+    content: '';
+    display: block;
+  }
+  .N-item-wrap{
+    height: 85%;
+    overflow: auto;
+  }
+
+
+  .items-wrapper .item {
+    width: 160px;
+    height: 265px;
+    float: left;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 16px 8px 0 8px;
+    gap: 8px;
+    padding: 8px;
+    background-color: #050d1d;
+    border: 1px solid #17316c;
+    border-radius: 5px;
+
+  }
+
+  @media screen and (max-width: 600px) {
+    .items-wrapper .item {
+      width: 120px;
+      height: 207px;
+      float: left;
+      font-size: 14px;
+      height: 207px;
+    }
+  }
+
+  .items-wrapper .item img {
+    width: 100%;
+  }
+}

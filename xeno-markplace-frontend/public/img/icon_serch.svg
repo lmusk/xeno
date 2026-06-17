@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="18.414" height="18.414" viewBox="0 0 18.414 18.414">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <g id="Icon_feather-search" data-name="Icon feather-search" transform="translate(-3.5 -3.5)">
+    <path id="パス_11" data-name="パス 11" class="cls-1" d="M18.5,11.5a7,7,0,1,1-7-7,7,7,0,0,1,7,7Z"/>
+    <path id="パス_12" data-name="パス 12" class="cls-1" d="M29.33,29.33l-4.355-4.355" transform="translate(-8.83 -8.83)"/>
+  </g>
+</svg>

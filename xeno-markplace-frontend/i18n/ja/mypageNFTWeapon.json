@@ -1,0 +1,16 @@
+{
+    "buttonBuy":"購入",
+    "buttonSell":"出品",
+    "buttonWithdraw": "取出",
+    "buttonCancel": "出品取消",
+    "buttonChangePrice": "販売価格変更",
+    "title": "マジカルロッド",
+    "status": "ステータス",
+    "rare": "レアリティ",
+    "class": "クラス",
+    "head": "パーツ",
+    "lv": "LV",
+    "serial":"Series",
+    "description": "効果",
+    "no_exhibited": "出品不可"
+}

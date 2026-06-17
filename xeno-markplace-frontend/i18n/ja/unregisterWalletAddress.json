@@ -1,0 +1,20 @@
+{
+  "title": "ERROR",
+  "tokenPurchaseNote1": "ウォレットアドレスが未登録です。",
+  "tokenPurchaseNote2": " ",
+  "tokenPurchaseNote3": "からご登録をお願いします。",
+  "tokenWithdrawNote1": "ウォレットアドレスが未登録です。",
+  "tokenWithdrawNote2": " ",
+  "tokenWithdrawNote3": "からご登録をお願いします。",
+  "nftDepositNote1": "ウォレットアドレスが未登録です。",
+  "nftDepositNote2": " ",
+  "nftDepositNote3": "からご登録をお願いします。",
+  "nftWithdrawNote1": "ウォレットアドレスが未登録です。",
+  "nftWithdrawNote2": " ",
+  "nftWithdrawNote3": "からご登録をお願いします。",
+  "nftSellNote1": "ウォレットアドレスが未登録です。",
+  "nftSellNote2": " ",
+  "nftSellNote3": "からご登録をお願いします。",
+  "link": "こちら",
+  "close": "OK"
+}

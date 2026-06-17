@@ -1,0 +1,112 @@
+.filter-nft{
+  .filter-menu {
+    gap: 20px;
+    background-color: #2d2d30 !important;
+  }
+  .filter-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0px;
+  }
+  .filter-all{
+    justify-content: center;
+  }
+  .filter-grid3 {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 3px;
+    width: 100%;
+  }
+  .filter-accordion.is-content-active {
+    opacity: 1;
+    height: 100%;
+    width: 100%;
+    gap: 4px;
+  }
+  .filter-cell{
+    background-color: #232324;
+  }
+  .filter-cell.all{
+    justify-content: center;
+    border: 1px solid gray;
+  }
+  .filter-cell.red {
+    justify-content: center;
+    border: 1px solid rgb(255, 0, 0);
+  }
+  .filter-cell.blue {
+    justify-content: center;
+    border: 1px solid blue;
+  }
+  .filter-nft-accordion.is-content-active {
+    opacity: 1;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .filter-result {
+    width: 100%;
+    padding: 24px 12px;
+  }
+  .filter-result .dialog-content {
+    gap: 5px;
+    overflow-y: scroll;
+  }
+  .filter-clear{
+    margin-right: 30px;
+    color: rgb(207, 151, 48) !important;
+  }
+  .filter-result-row {
+    align-items: flex-start;
+    background-color: rgb(44, 43, 43);
+  }
+  .filter-result-row .icon {
+    min-width: 60px;
+    height: 60px;
+    border: 1px solid #45B7FF;
+  }
+  .filter-result-row .description {
+    line-height: 23px;
+  }
+  .filter-header-gap{
+    gap: 20px;
+  }
+  .filter-cell.red.btn-open{
+    background: red !important;
+  }
+  .filter-cell.blue.btn-open{
+    background: blue !important;
+  }
+  .filter-cell.green.btn-open{
+    background: green !important;
+  }
+  .filter-cell.yellow.btn-open{
+    background: yellow !important;
+  }
+  .filter-cell.orange.btn-open{
+    background: orange !important;
+  }
+  .filter-cell.purple.btn-open{
+    background: purple !important;
+  }
+  .filter-cell.pink.btn-open{
+    background: pink !important;
+  }
+  .filter-cell.white.btn-open{
+    background: white !important;
+    color: black !important;
+  }
+  .filter-cell.white.btn-open .dialog-label{
+    color: black !important;
+  }
+  .filter-cell.gray.btn-open{
+    background: gray !important;
+  }
+  .filter-cell.black.btn-open{
+    background: black !important;
+  }
+}

@@ -1,0 +1,1178 @@
+.marketplace-detail {
+  #marketplace-detail {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 60px;
+    padding-top: 30px;
+  }
+
+  .marketplace-detail-content-item {
+    width: 40%;
+    height: 91.4%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+  }
+  .marketplace-detail-content-item__img-box {
+    width: 100%;
+    height: 56%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .marketplace-detail-content-item__img-box--img {
+    width: 100%;
+    height: 80%;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  .marketplace-detail-content-item__buy-box {
+    width: 100%;
+    height: 30%;
+    padding: 10px;
+    background-color: rgb(44, 44, 44);
+    color: white;
+    border: 1px solid #fff;
+  }
+  .marketplace-detail-content-item__buy-box--border {
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    border: solid 1px white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 22px;
+  }
+  .marketplace-detail-content-item__buy-box--border--text-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+  }
+  .marketplace-detail-content-item__buy-box--border--text-box--id {
+    text-align: center;
+    font-size: 16px;
+    letter-spacing: 1.8px;
+  }
+  .marketplace-detail-content-item__buy-box--border--text-box--line {
+    width: 70%;
+    height: 1px;
+    background-color: white;
+  }
+  .marketplace-detail-content-item__buy-box--border--text-box--busd {
+    text-align: center;
+    font-size: 34px;
+    white-space: nowrap;
+  }
+  .marketplace-detail-content-item__buy-box--border--button {
+    width: 50%;
+    height: 35%;
+    padding: 2px;
+    background-color: rgb(232, 235, 52);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .exhabit_time{
+    white-space: nowrap;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    img {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+    }
+  }
+  .reroll-lock{
+    text-align: center;
+    line-height: 1.2;
+    @media screen and (max-width: 600px) {
+      font-size: 12px;
+      line-height: 1.4;
+    }
+  }
+  .marketplace-detail-content-item__buy-box--border--button--buy {
+    width: 100%;
+    height: 100%;
+    font-size: 16px;
+    background-color: rgb(255, 145, 0);
+    color: white;
+    border-color: rgb(255, 145, 0);
+    cursor: pointer;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .marketplace-detail-content {
+    min-width: 400px;
+    max-width: 440px;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    max-height: 92%;
+    height: 82%;
+    padding: 15px 15px 0 15px;
+    padding-top: 0;
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    // overflow-y: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    gap: 8px;
+    @media screen and (max-width: 950px) {
+      justify-content: flex-start;
+    }
+  }
+  .marketplace-detail-content .special-skill,
+  .marketplace-detail-content .passive-skill {
+    width: 100%;
+    min-width: 100%;
+  }
+  .marketplace-detail-content .special-skill .special-skill-title,
+  .marketplace-detail-content .special-skill .passive-skill-title,
+  .marketplace-detail-content .passive-skill .special-skill-title,
+  .marketplace-detail-content .passive-skill .passive-skill-title {
+    font-size: 16px;
+    font-weight: 700;
+    text-align: left;
+    display: block;
+    border-radius: 5px 5px 0 0;
+    background-color: rgb(44, 44, 44);
+    width: 100%;
+    padding: 8px 18px;
+    max-width: 200px;
+    min-width: -webkit-fit-content;
+    min-width: -moz-fit-content;
+    min-width: fit-content;
+    -webkit-border-radius: 5px 5px 0 0;
+    -moz-border-radius: 5px 5px 0 0;
+    -ms-border-radius: 5px 5px 0 0;
+    -o-border-radius: 5px 5px 0 0;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-detail-content .special-skill .special-skill-title,
+    .marketplace-detail-content .special-skill .passive-skill-title,
+    .marketplace-detail-content .passive-skill .special-skill-title,
+    .marketplace-detail-content .passive-skill .passive-skill-title {
+      font-size: 18px;
+    }
+  }
+  @media screen and (max-width: 500px) {
+    .marketplace-detail-content .special-skill .special-skill-title,
+    .marketplace-detail-content .special-skill .passive-skill-title,
+    .marketplace-detail-content .passive-skill .special-skill-title,
+    .marketplace-detail-content .passive-skill .passive-skill-title {
+      padding-left: 10px;
+    }
+  }
+  .marketplace-detail-content .special-skill-name,
+  .marketplace-detail-content .passive-skill-name {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-detail-content .special-skill-name,
+    .marketplace-detail-content .passive-skill-name {
+      font-size: 16px;
+    }
+  }
+  .marketplace-detail-content .passive-skill-level,
+  .marketplace-detail-content .special-skill-level {
+    font-size: 12px;
+    min-width: 30px;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-detail-content .passive-skill-level,
+    .marketplace-detail-content .special-skill-level {
+      min-width: unset;
+      padding-left: 2px;
+      font-size: 10px;
+    }
+  }
+  .marketplace-detail-content__status {
+    width: 100%;
+    height: auto;
+    padding: 12px;
+    padding-bottom: 4px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+    background-color: rgb(44, 44, 44);
+    border-radius: 10px;
+  }
+  .marketplace-detail-content__status--img-box {
+    width: 30%;
+  }
+  .marketplace-detail-content__status--img-box--img {
+    width: 100%;
+  }
+  .marketplace-detail-content__status--text-box {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .marketplace-detail-content__status--text-box--title {
+    width: 100%;
+    max-width: 390px;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 1.9px;
+    color: rgb(180, 179, 179);
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+  .marketplace-detail-content__status--text-box--title .earan-text {
+    font-size: 16px;
+  }
+  .marketplace-detail-content__status--text-box--name-box {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt {
+    width: calc((100% - 16px)/3);
+    min-width: calc((100% - 16px)/3);
+    font-size: 14px;
+    height: auto;
+    padding: 3px 10px 3px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: solid 1px rgb(15, 15, 15);
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt--icon {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .MD-icon-cc {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_samurai.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .g1-icon {
+    transform: scale(1.1);
+    background-image: url(/img/filter-icon/xeno_rare/g1.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .g2-icon {
+    transform: scale(1.1);
+    background-image: url(/img/filter-icon/xeno_rare/g2.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .g3-icon {
+    transform: scale(1.1);
+    background-image: url(/img/filter-icon/xeno_rare/g3.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .g4-icon {
+    transform: scale(1.1);
+    background-image: url(/img/filter-icon/xeno_rare/g4.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .g5-icon {
+    transform: scale(1.1);
+    background-image: url(/img/filter-icon/xeno_rare/g5.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .gS-icon {
+    transform: scale(1.1);
+    background-image: url(/img/filter-icon/xeno_rare/gS.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .breaker-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_breaker.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .grappler-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_grappler.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .ninja-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_ninja.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .psychic-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_psychic.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .guardian-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_guardian.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt .samurai-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_samurai.png);
+    background-size: contain;
+  }
+  .marketplace-detail-content__status--text-box--name-box--title-cnt--title {
+    min-width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 14px;
+  }
+  .marketplace-detail-content__status--text-box--name-box .none-cnt {
+    border: rgba(22, 44, 90, 0);
+  }
+  .marketplace-detail-content__status--text-box .full-cnt-detail {
+    justify-content: flex-start !important;
+  }
+  .marketplace-detail-content__status--text-box--cnt {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 8px;
+  }
+  .marketplace-detail-content__status--text-box--cnt--first-box {
+    width: calc((100% - 16px)/3);
+    min-width: calc((100% - 16px)/3);
+    font-size: 14px;
+    height: auto;
+    padding: 5px 10px 5px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: solid 1px rgb(15, 15, 15);
+    @media screen and (max-width: 500px) {
+      font-size: 12px;
+    }
+  }
+  .marketplace-detail-content__status--text-box--cnt--first-box--first {
+    color: gray;
+  }
+  .marketplace-detail-content__status--text-box--cnt--second-box {
+    width: calc((100% - 16px)/3);
+    min-width: calc((100% - 16px)/3);
+    font-size: 14px;
+    height: auto;
+    padding: 5px 10px 5px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: solid 1px rgb(15, 15, 15);
+    @media screen and (max-width: 500px) {
+      font-size: 12px;
+    }
+  }
+  .marketplace-detail-content__status--text-box--cnt--second-box--second {
+    color: gray;
+  }
+  .marketplace-detail-content__status--text-box--max-cnt {
+    width: 100%;
+    max-width: 407px;
+    padding: 5px 10px 5px 6px;
+    border: solid 1px rgb(15, 15, 15);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    @media screen and (max-width: 500px) {
+      font-size: 12px;
+    }
+  }
+  .marketplace-detail-content__status--text-box--max-cnt--first {
+    color: gray;
+  }
+  .marketplace-detail-content__status--text-box--max-cnt--second{
+    &.opacity{
+      opacity: 0.4;
+    }
+  }
+  .marketplace-detail-content__status--text-box--exp-cnt {
+    width: 100%;
+    max-width: 407px;
+    padding: 5px 0px 5px 0px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+  }
+  .marketplace-detail-content__status--text-box--exp-cnt--text {
+    min-width: 71px;
+    position: absolute;
+    z-index: 10;
+    right: 3%;
+    top: 25%;
+    text-shadow: 2px 2px 4px BLACK;
+    @media screen and (max-width: 500px) {
+      font-size: 14px;
+    }
+  }
+  .marketplace-detail-content__status--text-box--exp-cnt--gage {
+    width: 100%;
+    height: 30px;
+    position: relative;
+    overflow-x: hidden;
+  }
+  .marketplace-detail-content__status--text-box--exp-cnt--gage--back-boal {
+    width: 26px;
+    height: 26px;
+    position: absolute;
+    left: 0%;
+    top: 50%;
+    z-index: 10;
+    border-radius: 50%;
+    transform: translate(0%, -50%);
+    background-color: rgb(148, 41, 112);
+    border: solid 1px black;
+  }
+  .marketplace-detail-content__status--text-box--exp-cnt--gage--back-boal--cnt {
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+  .marketplace-detail-content__status--text-box--exp-cnt--gage--back-boal--cnt--front-boal {
+    width: 22px;
+    height: 22px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border-radius: 50%;
+    background-color: black;
+    transform: translate(-50%, -50%);
+    background-image: url(/img/charge_icon.png);
+    background-repeat: no-repeat;
+    background-size: 11px 22px;
+    background-position: 50%;
+  }
+  .marketplace-detail-content__status--text-box--exp-cnt--gage--back-line {
+    width: 100%;
+    height: 58%;
+    z-index: 1;
+    position: absolute;
+    background-color: black;
+    border-radius: 15px 5px 5px 15px;
+    top: 50%;
+    transform: translate(0%, -50%);
+  }
+  .marketplace-detail-content__status--text-box--exp-cnt--gage--back-line--cnt {
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+  .marketplace-detail-content__status--text-box--exp-cnt--gage--back-line--cnt--front-line {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(0deg, rgb(148, 41, 112) 0%, rgb(148, 41, 112) 50%, rgb(199, 84, 161) 50%, rgb(199, 84, 161) 100%);
+    border-radius: 15px 5px 5px 15px;
+  }
+  .marketplace-detail-content__series {
+    padding: 20px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(44, 44, 44);
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 3px rgba(34, 33, 33, 0.884);
+  }
+  .marketplace-detail-content__skills {
+    padding: 16px 12px 10px 12px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: start;
+    background-color: rgb(44, 44, 44);
+    border-radius: 0 10px 10px 10px;
+    border-radius: 10px;
+    -webkit-border-radius: 0 10px 10px 10px;
+    -moz-border-radius: 0 10px 10px 10px;
+    -ms-border-radius: 0 10px 10px 10px;
+    -o-border-radius: 0 10px 10px 10px;
+    gap: 20px;
+    position: relative;
+    &.reroll_active {
+      .reroll_mark {
+        display: flex;
+      }
+    }
+    .reroll_mark {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      bottom: 0;
+      z-index: 2;
+      background: rgba($color: #000000, $alpha: 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      p {
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      .reroll_img_wrap {
+        width: 40px;
+        height: auto;
+        position: relative;
+        img {
+          max-width: 100%;
+        }
+      }
+    }
+  }
+  @media screen and (max-width: 500px) {
+    .marketplace-detail-content__skills {
+      padding: 10px;
+    }
+  }
+  .marketplace-detail-content__skills--box {
+    width: 20%;
+  }
+  .marketplace-detail-content__skills--box--img {
+    width: 100%;
+  }
+  .marketplace-detail-content__skills--passive-box {
+    width: 80px;
+    height: 108px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .marketplace-detail-content__skills--passive-box.has_special_cost_mark {
+    position: relative;
+  }
+  .marketplace-detail-content__skills--passive-box.has_special_cost_mark .special_cost_mark_wrap {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .marketplace-detail-content__skills--passive-box.has_special_cost_mark .special_cost_mark_wrap .special_cost_mark_cnt {
+    position: relative;
+    width: 50px;
+  }
+  .marketplace-detail-content__skills--passive-box.has_special_cost_mark .special_cost_mark_wrap .special_cost_mark_cnt img {
+    width: 100%;
+  }
+  .marketplace-detail-content__skills--passive-box.has_special_cost_mark .special_cost_mark_wrap .special_cost_mark_cnt span {
+    display: block;
+    position: absolute;
+    white-space: nowrap;
+    font-size: 16px;
+    text-shadow: 0px 2px 2px #000, 2px 0 2px #000, -2px 0 2px #000, 0 2px 2px #000;
+    top: 46%;
+    left: 50%;
+    transform: translate3d(-50%, -50%, 0);
+    -webkit-transform: translate3d(-50%, -50%, 0);
+    -moz-transform: translate3d(-50%, -50%, 0);
+    -ms-transform: translate3d(-50%, -50%, 0);
+    -o-transform: translate3d(-50%, -50%, 0);
+  }
+  @media screen and (max-width: 1299px) {
+    .marketplace-detail-content__skills--passive-box {
+      width: 80px;
+      height: 108px;
+      min-height: 108px;
+      min-width: 80px;
+    }
+    .marketplace-detail-content__skills--passive-box img {
+      height: 100%;
+      width: 100%;
+    }
+  }
+  .marketplace-detail-content__skills--passive-box.square {
+    height: 80px;
+    width: 80px;
+    min-height: 80px;
+    min-width: 80px;
+  }
+  @media screen and (max-width: 1299px) {
+    .marketplace-detail-content__skills--passive-box.square {
+      height: 80px;
+      width: 80px;
+      min-height: 80px;
+      min-width: 80px;
+    }
+  }
+  .marketplace-detail-content__skills--passive-box--img {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: center;
+    -o-object-fit: cover;
+    -o-object-position: center;
+  }
+  .marketplace-detail-content__skills--text-box {
+    width: 80%;
+    max-width: 300px;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .marketplace-detail-content__skills--text-box--title {
+    height: auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .marketplace-detail-content__skills--text-box--title--ttl_wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .marketplace-detail-content__skills--text-box--title--ttl_wrap .skill_name_level {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .marketplace-detail-content__skills--text-box--title--ttl_wrap .cost_mark {
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-detail-content__skills--text-box--title--ttl_wrap .cost_mark {
+      font-size: 10px;
+    }
+  }
+  .marketplace-detail-content__skills--text-box--title--cnt {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    height: 100%;
+    gap: 10px;
+  }
+  .marketplace-detail-content__skills--text-box--title--cnt h3 {
+    text-align: left;
+  }
+  .marketplace-detail-content__skills--text-box--title--cnt p {
+    text-align: left;
+  }
+  .marketplace-detail-content__skills--text-box--explanation-box {
+    height: 80%;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #242a36;
+    border: 1px solid #17316c;
+    border-radius: 5px;
+    padding: 10px 15px;
+  }
+  .marketplace-detail-content__skills--text-box--explanation-box--text {
+    font-size: 12px;
+    line-height: 20px;
+    text-align: left;
+  }
+
+  .skill {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+    border-radius: 10px;
+  }
+  .skill .skill-title {
+    position: relative;
+    z-index: 2;
+  }
+  .skill .skill-title .skill-title-text {
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 700;
+    text-align: left;
+    display: block;
+    white-space: nowrap;
+    border-radius: 5px 5px 0 0;
+    background-color: rgb(44, 44, 44);
+    width: 100%;
+    padding: 8px 18px;
+    max-width: 200px;
+    min-width: -webkit-fit-content;
+    min-width: -moz-fit-content;
+    min-width: fit-content;
+    -webkit-border-radius: 5px 5px 0 0;
+    -moz-border-radius: 5px 5px 0 0;
+    -ms-border-radius: 5px 5px 0 0;
+    -o-border-radius: 5px 5px 0 0;
+  }
+  @media screen and (max-width: 768px) {
+    .skill .skill-title .skill-title-text {
+      font-size: 22px;
+    }
+  }
+  @media screen and (max-width: 500px) {
+    .skill .skill-title .skill-title-text {
+      padding-left: 10px;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .skill .skill-title .skill-title-text {
+      font-size: 22px;
+    }
+  }
+  .skill .skill-title .skill-title-text span {
+    font-size: 16px;
+  }
+  .skill .skill-inner {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgb(44, 44, 44);
+    border-radius: 0 10px 10px 10px;
+  }
+  .skill .skill-name {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    border-collapse: collapse;
+  }
+  .skill .skill-name .skill-name-text {
+    font-size: 20px;
+    text-align: left;
+  }
+  .skill .skill-name .skill-name-text span {
+    font-size: 16px;
+    padding-left: 24px;
+  }
+  @media screen and (max-width: 768px) {
+    .skill .skill-name .skill-name-text span {
+      font-size: 14px;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .skill .skill-name .skill-name-text {
+      font-size: 18px;
+    }
+  }
+  .skill .skill-name .skill-detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #242a36;
+    border: 1px solid #17316c;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: left;
+    width: 100%;
+    max-width: 407px;
+  }
+  @media screen and (max-width: 768px) {
+    .skill .skill-name .skill-detail {
+      font-size: 14px;
+    }
+  }
+  .skill .skill-name .skill-detail .skill-detail-text {
+    width: calc(100% - 100px);
+  }
+  .skill .skill-name .skill-detail .skill-detail-icon {
+    width: 70px;
+    height: 95px;
+  }
+  .skill .skill-name .skill-detail .skill-detail-icon img {
+    width: 100%;
+    height: 100%;
+    border-radius: 6px;
+  }
+  .skill .skill-name .skill-detail .has_common_skill_icon {
+    position: relative;
+  }
+  .skill .skill-name .skill-detail .has_common_skill_icon .common_skill_icon_wrap {
+    position: absolute;
+    left: -10px;
+    top: -10px;
+  }
+  .skill .skill-name .skill-detail .has_common_skill_icon .common_skill_icon_wrap .common_skill_icon_cnt {
+    width: 36px;
+    position: relative;
+  }
+  .skill .skill-name .skill-detail .has_common_skill_icon .common_skill_icon_wrap .common_skill_icon_cnt span {
+    font-size: 16px;
+    font-weight: bold;
+    position: absolute;
+    text-shadow: 0px 2px 2px #000, 2px 0 2px #000, -2px 0 2px #000, 0 2px 2px #000;
+    top: 43%;
+    left: 47%;
+    transform: translate3d(-50%, -50%, 0);
+    -webkit-transform: translate3d(-50%, -50%, 0);
+    -moz-transform: translate3d(-50%, -50%, 0);
+    -ms-transform: translate3d(-50%, -50%, 0);
+    -o-transform: translate3d(-50%, -50%, 0);
+  }
+
+  .marketplace-detail-content::-webkit-scrollbar {
+    display: none;
+  }
+
+  .NFT-direction-cnt {
+    background-color: rgba(22, 44, 90, 0);
+    flex-direction: column;
+    gap: 15px;
+    height: 50%;
+    transform: skew(0deg);
+    width: 50%;
+  }
+
+  .NFT-direction-btn {
+    background: linear-gradient(0deg, rgb(9, 43, 96) 0%, rgb(0, 95, 214) 100%);
+    text-shadow: 0px 1px 10px var(--button-text-shadow-color);
+    border: 1px solid var(--button-border-color);
+    border-radius: 2px;
+    width: 300px;
+    height: 40px;
+    cursor: pointer;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 17px;
+  }
+
+  .NFT-direction-btn-en {
+    background: linear-gradient(0deg, rgb(9, 43, 96) 0%, rgb(0, 95, 214) 100%);
+    text-shadow: 0px 1px 10px var(--button-text-shadow-color);
+    border: 1px solid var(--button-border-color);
+    border-radius: 2px;
+    width: 300px;
+    height: 40px;
+    cursor: pointer;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 18px;
+  }
+
+  @media screen and (max-width: 1299px) {
+    .marketplace-detail-content__status {
+      flex-direction: column;
+      align-items: center;
+    }
+    .marketplace-detail-content__status--img-box {
+      width: 56%;
+    }
+    .marketplace-detail-content__status--img-box--img {
+      width: 100%;
+      height: 100%;
+    }
+    .marketplace-detail-content__status--text-box {
+      width: 100%;
+    }
+    .marketplace-detail-content__skills--box {
+      width: 30%;
+    }
+    .marketplace-detail-content__skills--box--img {
+      width: 100%;
+    }
+    .marketplace-detail-content__skills--text-box {
+      width: calc(100% - 110px);
+    }
+  }
+  .max-width {
+    width: 100%;
+  }
+
+  @media screen and (max-width: 950px) {
+    #marketplace-detail {
+      height: auto;
+      flex-direction: column;
+      align-items: center;
+      overflow-y: scroll;
+      gap: 10px;
+    }
+    .marketplace-detail-content-item {
+      width: 90%;
+      height: 25%;
+      max-width: 400px;
+    }
+    .marketplace-detail-content-item__img-box {
+      width: 60%;
+      height: 80%;
+      padding: 0%;
+    }
+    .marketplace-detail-content-item__img-box--img {
+      width: 100%;
+      height: 90%;
+      -o-object-fit: contain;
+      object-fit: contain;
+    }
+    .marketplace-detail-content-item__buy-box {
+      position: fixed;
+      width: 90%;
+      height: 19%;
+      bottom: 0%;
+      z-index: 11;
+    }
+    .marketplace-detail-content-item__buy-box--border {
+      flex-direction: initial;
+      gap: 15px;
+      justify-content: center;
+      padding: 2%;
+      &.column{
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+    .marketplace-detail-content-item__buy-box--border--text-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      width: 50%;
+      gap: 10px;
+    }
+    .marketplace-detail-content-item__buy-box--border--text-box--id {
+      width: 100%;
+      text-align: left;
+      font-size: 16px;
+      letter-spacing: 1.8px;
+      padding-left: 0;
+    }
+    .marketplace-detail-content-item__buy-box--border--text-box--line {
+      width: 70%;
+      height: 1px;
+      background-color: white;
+      display: none;
+    }
+    .marketplace-detail-content-item__buy-box--border--text-box--busd {
+      width: 100%;
+      text-align: right;
+      font-size: 24px;
+      padding-left: 10px;
+      white-space: nowrap;
+    }
+    .marketplace-detail-content-item__buy-box--border--button {
+      width: 36%;
+      height: 60px;
+      padding: 2px;
+      margin: 0 10px;
+      background-color: rgb(232, 235, 52);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .marketplace-detail-content-item__buy-box--border--button--buy {
+      width: 100%;
+      height: 100%;
+      font-size: 18px;
+      background-color: rgb(255, 145, 0);
+      color: white;
+      border-color: rgb(255, 145, 0);
+    }
+    .marketplace-detail-content {
+      width: 90%;
+      max-width: 400px;
+    }
+    .marketplace-detail-content__status {
+      flex-direction: row;
+      justify-content: space-around;
+    }
+    .marketplace-detail-content__status--img-box {
+      width: 50%;
+    }
+    .marketplace-detail-content__skills {
+      justify-content: space-around;
+    }
+    .marketplace-detail-content__skills--box {
+      width: 30%;
+    }
+    .marketplace-detail-content__skills--box--img {
+      height: 100%;
+      -o-object-fit: contain;
+      object-fit: contain;
+      aspect-ratio: 1;
+    }
+    .NFT-direction-cnt {
+      background-color: rgba(22, 44, 90, 0);
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 15px;
+      height: 100%;
+      transform: skew(0deg);
+      width: 50%;
+    }
+    .NFT-direction-btn {
+      width: 100%;
+    }
+    .NFT-direction-btn-en {
+      width: 100%;
+    }
+  }
+  @media screen and (max-width: 600px) {
+    #marketplace-detail {
+      height: auto;
+      flex-direction: column;
+      align-items: center;
+      overflow-y: scroll;
+      gap: 10px;
+      padding-top: 16px;
+    }
+    .marketplace-detail-content-item {
+      height: auto;
+      width: 90%;
+      justify-content: flex-end;
+    }
+    .marketplace-detail-content-item__img-box {
+      width: 90%;
+      height: 70%;
+    }
+    .marketplace-detail-content-item__img-box--img {
+      width: 100%;
+      height: 100%;
+      -o-object-fit: contain;
+      object-fit: contain;
+    }
+    .marketplace-detail-content-item__buy-box {
+      position: fixed;
+      width: 90%;
+      height: 18%;
+      bottom: 0%;
+    }
+    .marketplace-detail-content-item__buy-box--border {
+      flex-direction: initial;
+      gap: 20px;
+      justify-content: center;
+      &.column{
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+    .marketplace-detail-content-item__buy-box--border--text-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      width: 50%;
+      gap: 10px;
+      padding-left: 4px;
+    }
+    .marketplace-detail-content-item__buy-box--border--text-box--id {
+      width: 100%;
+      text-align: left;
+      font-size: 14px;
+      letter-spacing: 1.8px;
+    }
+    .marketplace-detail-content-item__buy-box--border--text-box--line {
+      width: 70%;
+      height: 1px;
+      background-color: white;
+      display: none;
+    }
+    .marketplace-detail-content-item__buy-box--border--text-box--busd {
+      white-space: nowrap;
+      padding-left: 0;
+      width: 100%;
+      text-align: left;
+      font-size: 24px;
+      white-space: nowrap;
+      gap: 4px;
+    }
+    .marketplace-detail-content-item__buy-box--border--button {
+      width: 50%;
+      height: 40px;
+      padding: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .marketplace-detail-content-item__buy-box--border--button--buy {
+      width: 100%;
+      height: 100%;
+      font-size: 16px;
+      background-color: rgb(255, 145, 0);
+      color: white;
+      border-color: rgb(255, 145, 0);
+    }
+    .marketplace-detail-content {
+      min-width: 0;
+      width: 100%;
+      padding: 0%;
+      padding-top: 10%;
+    }
+    .marketplace-detail-content__status {
+      flex-direction: column;
+      padding: 20px 10px 20px;
+      gap: 20px;
+    }
+    .marketplace-detail-content__status--img-box {
+      width: 40%;
+    }
+    .marketplace-detail-content__status--text-box {
+      width: 100%;
+    }
+    .marketplace-detail-content__status--text-box--name-box {
+      gap: 8px;
+    }
+    .marketplace-detail-content__status--text-box--name-box--title-cnt {
+      padding: 3px;
+      min-width: 100px;
+    }
+    .marketplace-detail-content__status--text-box--name-box--title-cnt--title {
+      font-size: 14px;
+      @media screen and (max-width: 500px) {
+        font-size: 12px;
+      }
+    }
+    .marketplace-detail-content__status--text-box--cnt {
+      gap: 8px;
+    }
+    .marketplace-detail-content__status--text-box--max-cnt {
+      gap: 8px;
+    }
+    .marketplace-detail-content__status--text-box--exp-cnt {
+      gap: 10px;
+    }
+    .NFT-direction-cnt {
+      gap: 7px;
+    }
+    .NFT-direction-btn {
+      width: 120px;
+      height: auto;
+      min-width: 140px;
+      white-space: nowrap;
+    }
+    .NFT-direction-btn-en {
+      width: 120px;
+      height: auto;
+      font-weight: 400;
+      font-size: 14px;
+      min-width: 140px;
+    }
+  }/*# sourceMappingURL=marketplace-detail.css.map */
+}

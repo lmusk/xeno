@@ -1,0 +1,13 @@
+{
+    "buttonBuy":"بيع",
+    "buttonSell":"شراء",
+    "buttonWithdraw": "إخراج",
+    "buttonCancel": "إلغاء العرض",
+    "buttonChangePrice": "تغيير مبلغ العرض",
+    "title": "الحالة",
+    "RARE": "الندرة",
+    "FACE": "الوجه",
+    "EYE": "العين",
+    "HEAD": "الرأس",
+    "no_exhibited": "غير معروض"
+}

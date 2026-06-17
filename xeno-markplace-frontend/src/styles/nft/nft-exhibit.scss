@@ -1,0 +1,250 @@
+#nft-exhibit{
+    background-image: url(/img/file--@1x.png);
+    background-color: black;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.nft-exhibit-card{
+    width: 45%;
+    height: auto;
+    padding:35px 25px 35px;
+    color: white;
+    background: linear-gradient(rgb(31, 30, 30), rgb(41, 41, 41));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 10px;
+    border: solid 2px rgb(25, 152, 190);
+    &__title{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        &--text{
+            color: #727477;
+            margin: 25px;
+        }
+    }
+    &__content{
+        width: 90%;
+        height: 300px;
+        display: flex;
+        gap: 25px;
+        &--img{
+            width: 50%;
+            aspect-ratio: 1/2;
+            object-fit: contain;
+        }
+        &--price{
+            width: 50%;
+            display: flex;
+            align-items: flex-start;
+            flex-direction: column;
+            justify-content: center;
+            &--input-box{
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                &--input{
+                    padding: 5px;
+                    background-color: black;
+                    border: solid 1px rgb(124, 121, 121);
+                    border-radius: 5px;
+                    text-align: right;
+                    color: white;
+                }
+                &--text{
+                    font-size: 12px;
+                }
+            }
+            &--title{
+                margin: 0%;
+                font-size: 15px;
+            }
+            &--box{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 10px;
+                &--title{
+                    width: 70%;
+                    background-color: black;
+                    color: white;
+                    outline: none;
+                    border: solid 1px gray;
+                    border-radius: 3px;
+                    padding: 5px;
+                    text-align: right;
+                }
+                &--text{
+                    font-size: 12px;
+                }
+            }
+            &--unit{
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                gap: 10px;
+                font-size: 12px;
+            }
+            &--commission{
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                gap: 10px;
+                font-size: 12px;
+            }
+        }
+    }
+    &__note-text-box{
+        width: 90%;
+        color: rgb(228, 43, 43);
+        &--color-text{
+            margin: 0%;
+        }
+    }
+    &__buy-box{
+        &--text{
+            margin: 25px;
+        }
+    }
+    &__content--button-box{
+        width: 90%;
+        gap: 20px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 30px;
+        &--cansel{
+            width: 20%;
+            height: 100%;
+            background: linear-gradient(180deg, #888e96 0%, #464c55 100%);
+            border: 1px solid;
+            border-color: #888e96;
+            border-radius: 4px;
+            box-shadow: 0 2px 6px #00000065;
+            color: white;
+        }
+        &--exhibit{
+            width: 20%;
+            height: 100%;
+            background: linear-gradient(180deg, #507cc1 0%, #233660 100%);
+            border: 1px solid;
+            border-color: #507cc1;
+            border-radius: 4px;
+            box-shadow: 0 2px 6px #00000065;
+            color: white;
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .nft-exhibit-card{
+        width: 70%;
+    }
+}
+
+@media screen and (max-width: 780px) {
+    .nft-exhibit-card{
+        width: 80%;
+        &__title{
+            justify-content: center;
+            &--text{
+                margin: 0%;
+                font-size: 15px;
+            }
+        }
+        &__content{
+            width: 100%;
+            height: 200px;
+            gap: 0;
+            &--price{
+                &--title{
+                    font-size: 10px;
+                    margin: 7px 0;
+                }
+                &--box{
+                    font-size: 10px;
+                    &-title{
+                        margin: 0%;
+                    }
+                    &--text{
+                        font-size: 10px;
+                        margin: 0%;
+                    }
+                }
+                &--input-box{
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    &--input{
+                        padding: 3px;
+                        background-color: black;
+                        border: solid 1px rgb(124, 121, 121);
+                        border-radius: 5px;
+                        text-align: right;
+                        color: white;
+                        width: 70%;
+                        font-size: 10px;
+                    }
+                    &--text{
+                        margin: 0%;
+                        width: 30%;
+                        font-size: 10px;
+                    }
+                }
+                &--unit{
+                    font-size: 10px;
+                    &-title{
+                        margin: 0%;
+                    }
+                    &--text{
+                        font-size: 10px;
+                        margin: 0%;
+                    }
+                }
+                &--commission{
+                    font-size: 10px;
+                    &--title{
+                        margin: 0%;
+                    }
+                    &--text{
+                        font-size: 10px;
+                        margin: 0%;
+                    }
+                }
+            }
+        }
+        &__note-text-box{
+            &--color-text{
+                font-size: 11px;
+            }
+        }
+        &__buy-box{
+            &--text{
+                margin: 20px 0;
+                font-size: 11px;
+            }
+        }
+        &__content--button-box{
+            height: 30px;
+            &--cansel{
+                width: 50%;
+                font-size: 11px;
+            }
+            &--exhibit{
+                width: 50%;
+                font-size: 11px;
+            }
+        }
+    }
+}

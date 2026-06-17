@@ -1,0 +1,13 @@
+{
+  "amountNumber": "Please enter 10 Market Money or more.",
+  "amountMin": "The minimum listing price is 10 Market Money.",
+  "success": "Changes to exhibit information have been completed.",
+  "fail": "Exhibit change failed",
+  "title": "Change The Listing Amount",
+  "amount": "Listing Amount",
+  "text1": "Fee：",
+  "text2": "Amount Won：",
+  "text3": "This action cannot be canceled. Please note that the minimum listing price is $10.",
+  "cancel": "Cancel",
+  "ok": "Confirm"
+}

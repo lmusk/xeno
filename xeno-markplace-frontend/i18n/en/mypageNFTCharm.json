@@ -1,0 +1,15 @@
+{
+    "buttonBuy":"BUY",
+    "buttonSell":"SELL",
+    "buttonWithdraw": "EXPORT",
+    "buttonCancel": "Listing Cancel",
+    "buttonChangePrice": "Change The Listing Amount",
+    "status": "STATUS",
+    "rare": "Rarity",
+    "part": "PARTS",
+    "lv": "LV",
+    "serial":"Series",
+    "effects": "Effect",
+    "setEffects": "Set Effect",
+    "no_exhibited": "No Exhibited"
+}

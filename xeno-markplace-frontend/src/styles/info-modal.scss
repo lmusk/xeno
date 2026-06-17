@@ -1,0 +1,183 @@
+.info-modal {
+  /* accordion common css  */
+
+  .accordion {
+    background-color: #eee;
+    color: #444;
+    cursor: pointer;
+    padding: 12px 18px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 15px;
+    transition: 0.4s;
+    position: relative;
+  }
+
+  .active,
+  .accordion:hover {
+    background-color: #ccc;
+  }
+
+  .accordion::after {
+    content: "";
+    position: absolute;
+    top: 40%;
+    right: 20px;
+    -webkit-transform: translateY(-50%) rotate(-45deg);
+    -ms-transform: translateY(-50%) rotate(-45deg);
+    transform: translateY(-50%) rotate(-45deg);
+    width: 15px;
+    height: 15px;
+    border-bottom: 2px solid;
+    border-left: 2px solid;
+    -webkit-transition: 0.2s ease;
+    -o-transition: 0.2s ease;
+    transition: 0.2s ease;
+    -moz-transform: translateY(-50%) rotate(-45deg);
+    -o-transform: translateY(-50%) rotate(-45deg);
+  }
+
+  .active:after {
+    top: 43%;
+    transform: rotate(135deg);
+    -webkit-transform: rotate(135deg);
+    -moz-transform: rotate(135deg);
+    -ms-transform: rotate(135deg);
+    -o-transform: rotate(135deg);
+  }
+
+  .panel {
+    padding: 0 18px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    margin-bottom: 12px;
+  }
+
+
+
+  /* end accordion common css */
+
+  .info_desc_accordion {
+    height: 30vh;
+    overflow-y: scroll;
+    /* padding-right: 8px; */
+  }
+
+  .info_desc_accordion::-webkit-scrollbar {
+    width: 0px;
+  }
+
+  .info_desc_accordion::-webkit-scrollbar-track {
+    box-shadow: inset 0 0px 4px rgb(0, 0, 0);
+    border-radius: 10px;
+  }
+
+  .info_desc_accordion::-webkit-scrollbar-thumb {
+    background: #000;
+    border-radius: 10px;
+  }
+
+  .info_desc_accordion::-webkit-scrollbar-thumb:hover {
+    background: #000;
+  }
+
+  .info_desc_accordion button {
+    background: linear-gradient(90deg, #163372 0, #295fd7);
+    outline: none;
+    border: none;
+    font-size: 20px;
+    color: #fff;
+    line-height: 1.5;
+  }
+
+  .info_desc_accordion .panel {
+    transition: 0.3s ease;
+    background-color: #000000;
+    -webkit-transition: 0.3s ease;
+    -moz-transition: 0.3s ease;
+    -ms-transition: 0.3s ease;
+    -o-transition: 0.3s ease;
+  }
+
+  .info_desc_accordion .panel .panel_content_wrap {
+    padding: 24px 0;
+    font-size: 16px;
+    color: #fff;
+    line-height: 1.5;
+  }
+
+  .modal_desc {
+    font-size: 16px;
+    color: #fff;
+    width: 100%;
+    line-height: 1.4;
+  }
+
+  .info_modal .dialog-title {
+    margin-bottom: 0;
+  }
+
+  .info_modal .dialog-section {
+    gap: 30px;
+    max-width: 600px;
+  }
+
+  .info_modal .dialog-content {
+    background: #000;
+    padding: 16px 16px 54px;
+  }
+
+  .info_modal .dialog {
+    padding: 24px 8px;
+  }
+
+  .info_modal .info_image {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .info_modal .info_image {
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  /* タイトル */
+  .info-modal-ttl{
+    font-size: 20px;
+    font-weight: 700;
+  }
+  .info-modal-ttl:first-child{
+    margin-top: 24px;
+  }
+  .info_modal_explane{
+    padding: 24px 8px;
+    line-height: 1.5;
+  }
+
+  @media (max-width:768px) {
+    .info_desc_accordion button {
+      font-size: 18px;
+    }
+    .info_desc_accordion .panel .panel_content_wrap {
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width:600px) {
+    #modal.info_modal_container.status-open {
+      display: block !important;
+      padding: 50px 0;
+    }
+    .info_modal .dialog {
+      padding: 24px 8px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+}

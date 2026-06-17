@@ -1,0 +1,14 @@
+{
+  "order_created_at" : "最近追加された順",
+  "order_selling_price_desc" : "価格が安い順",
+  "order_selling_price_asc" : "価格が高い順",
+  "filters": "FILTERS",
+  "rarity": "Rarity",
+  "series": "シリーズ",
+  "parts": "パーツ",
+  "note": "注意事項",
+  "note1": "XENOはバトルに使用するキャラクターNFTでPROJECT XENOのメインNFTです。\n6つのクラスと数十種類以上のパッシブスキルと必殺技によって数千種類以上のユニークな性能を持ち、\n見た目にはコスチュームとカラーの組み合わせにより数万通りのデザインが生成されます。\nPlay-To-Earnするためにも必要なNFTで、\nXENOを所有する全てのプレイヤーはユーティリティトークン（UT）が獲得（EARN）できるアリーナバトルに参加することができます。\nXENOが生成される数は有限です。\nPROJECT XENOに参加している人数やマーケットの状況によりコントロールされます。\n XENOの中には発行数が限定された特別なNFTとしてGENESISが用意されます。\nGENESISは一目でわかる見た目と「効率的な育成」や「獲得EARNの上昇」などの効果が付帯した非常に希少性の高いNFTキャラクターとなるため、\n主にオークションやセールによって流通されます。",
+  "note2": "",
+  "note3": "",
+  "close": "OK"
+}

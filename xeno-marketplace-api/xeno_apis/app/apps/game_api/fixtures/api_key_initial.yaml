@@ -1,0 +1,9 @@
+- model: game_api.apikey
+  pk: 1
+  fields:
+    key: 2652c23e-bd41-44af-9347-945b2c9a4403
+    description: GAME API Key READ_WRITE
+    role: 2
+    enabled: true
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00

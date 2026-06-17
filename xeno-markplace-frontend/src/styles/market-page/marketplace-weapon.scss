@@ -1,0 +1,937 @@
+.marketplace-weapon {
+  #marketplace-weapon {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 60px;
+    // padding-top: 50px;
+  }
+
+  .marketplace-weapon-content-item {
+    width: 40%;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  @media screen and (max-width: 950px) {
+    .marketplace-weapon-content-item {
+      height: 65vh;
+    }
+  }
+  .marketplace-weapon-content-item__img-box {
+    width: 100%;
+    height: 65%;
+    padding-bottom: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 16px;
+  }
+  @media screen and (max-width: 500px) {
+    .marketplace-weapon-content-item__img-box {
+      padding: 0;
+    }
+  }
+  .marketplace-weapon-content-item__img-box--img {
+    width: 280px;
+    height: 80%;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  .marketplace-weapon-content-item__img-box .ttl {
+    font-size: 28px;
+    line-height: 1.5;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-weapon-content-item__img-box .ttl {
+      font-size: 24px;
+    }
+  }
+  .marketplace-weapon-content-item-box {
+    width: 100%;
+    height: 30%;
+    padding: 10px;
+    background-color: rgb(44, 44, 44);
+    color: white;
+    border: 1px solid #fff;
+  }
+  .marketplace-weapon-content-item__buy-box {
+    width: 100%;
+    height: 30%;
+    padding: 10px;
+    background-color: rgb(44, 44, 44);
+    color: white;
+    border: 1px solid #fff;
+  }
+  .marketplace-weapon-content-item__buy-box--border {
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    border: solid 1px white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 22px;
+  }
+  .marketplace-weapon-content-item__buy-box--border--text-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+  }
+  .marketplace-weapon-content-item__buy-box--border--text-box--id {
+    text-align: center;
+    font-size: 16px;
+    letter-spacing: 1.8px;
+  }
+  .marketplace-weapon-content-item__buy-box--border--text-box--line {
+    width: 70%;
+    height: 1px;
+    background-color: white;
+  }
+  .marketplace-weapon-content-item__buy-box--border--text-box--busd {
+    text-align: center;
+    font-size: 33px;
+    white-space: nowrap;
+  }
+  .marketplace-weapon-content-item__buy-box--border--button {
+    width: 50%;
+    height: 35%;
+    padding: 2px;
+    background-color: rgb(232, 235, 52);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .exhabit_time{
+    white-space: nowrap;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    img {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+    }
+  }
+  .marketplace-weapon-content-item__buy-box--border--button--buy {
+    width: 100%;
+    height: 100%;
+    font-size: 24px;
+    background-color: rgb(255, 145, 0);
+    color: white;
+    border-color: rgb(255, 145, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .marketplace-weapon-content {
+    min-width: 400px;
+    width: -moz-fit-content;
+    width: fit-content;
+    height: 85vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    overflow-y: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    gap: 25px;
+    padding: 4px;
+    max-width: 440px;
+  }
+  .marketplace-weapon-content__status {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+    background-color: rgb(44, 44, 44);
+    border-radius: 15px;
+  }
+  .marketplace-weapon-content__status .flex-inner-row {
+    display: flex;
+    width: 100%;
+    gap: 8px;
+  }
+  .marketplace-weapon-content__status--img-box {
+    width: 30%;
+  }
+  .marketplace-weapon-content__status--img-box--img {
+    width: 100%;
+  }
+  .marketplace-weapon-content__status--text-box {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .marketplace-weapon-content__status--text-box--title {
+    width: 100%;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 1.9px;
+    text-align: left;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-weapon-content__status--text-box--title {
+      font-size: 22px;
+    }
+  }
+  .marketplace-weapon-content__status--text-box--cnt {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+  .marketplace-weapon-content__status--text-box--cnt--first-box {
+    width: 100%;
+    height: auto;
+    padding: 5px 10px 5px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+  .marketplace-weapon-content__status--text-box--cnt--first-box--first {
+    color: white;
+  }
+  .marketplace-weapon-content__status--text-box--cnt--first-box--first-icon {
+    width: 22px;
+    height: 22px;
+  }
+  .marketplace-weapon-content__status--text-box--cnt--first-box--first-icon--img {
+    width: 100%;
+    height: 100%;
+  }
+  .marketplace-weapon-content__status--text-box--cnt--second-box {
+    width: 50%;
+    height: auto;
+    padding: 5px 10px 5px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: solid 1px rgb(15, 15, 15);
+  }
+  .marketplace-weapon-content__status--text-box--cnt--second-box--second {
+    color: gray;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt {
+    width: 100%;
+    max-width: 200px;
+    padding: 3px 10px 3px 6px;
+    border: solid 1px rgb(15, 15, 15);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    @media screen and (max-width: 768px) {
+      font-size: 12px;
+    }
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first {
+    font-size: 16px;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-weapon-content__status--text-box--max-cnt--first {
+      font-size: 14px;
+    }
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.breaker-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/xeno_class/icon_class_breaker.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.grappler-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/xeno_class/icon_class_grappler.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.ninja-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/xeno_class/icon_class_ninja.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.psychic-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/xeno_class/icon_class_psychic.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.guardian-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/xeno_class/icon_class_guardian.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.samurai-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/xeno_class/icon_class_samurai.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.common-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/rarerity/rarity_common.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.uncommon-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/rarerity/rarity_uncommon.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.rare-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/rarerity/rarity_rare.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.epic-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/rarerity/rarity_epic.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.legend-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/rarerity/rarity_legendary.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__status--text-box--max-cnt--first.mystic-ico {
+    height: 22px;
+    width: 22px;
+    background-repeat: no-repeat;
+    background-image: url(/img/filter-icon/rarerity/rarity_mystic.png);
+    background-size: contain;
+  }
+  .marketplace-weapon-content__skills {
+    padding: 20px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(44, 44, 44);
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 3px rgba(34, 33, 33, 0.884);
+    gap: 20px;
+  }
+  .marketplace-weapon-content__skills--box {
+    width: 20%;
+  }
+  .marketplace-weapon-content__skills--box--img {
+    width: 100%;
+  }
+  .marketplace-weapon-content__skill-explane {
+    padding: 20px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+    background-color: rgb(44, 44, 44);
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 3px rgba(34, 33, 33, 0.884);
+    gap: 25px;
+  }
+  @media screen and (max-width: 500px) {
+    .marketplace-weapon-content__skill-explane {
+      padding: 30px 16px;
+      gap: 16px;
+    }
+  }
+  .marketplace-weapon-content__skill-explane--title-cnt {
+    width: 100%;
+  }
+  .marketplace-weapon-content__skill-explane--title-cnt--title {
+    font-size: 24px;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-weapon-content__skill-explane--title-cnt--title {
+      font-size: 22px;
+    }
+  }
+  .marketplace-weapon-content__skill-explane--line {
+    width: 100%;
+    height: 1px;
+    background-color: black;
+  }
+  .marketplace-weapon-content__skill-explane--text-content {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .marketplace-weapon-content__skill-explane--text-content--detail_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #242a36;
+    border: 1px solid #17316c;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: left;
+    width: 100%;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-weapon-content__skill-explane--text-content--detail_box {
+      align-items: flex-start;
+    }
+  }
+  .marketplace-weapon-content__skill-explane--text-content--detail_box--text-box {
+    width: calc(100% - 100px);
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-weapon-content__skill-explane--text-content--detail_box--text-box {
+      width: calc(100% - 85px);
+    }
+  }
+  .marketplace-weapon-content__skill-explane--text-content--detail_box--text-box--text {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: left;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-weapon-content__skill-explane--text-content--detail_box--text-box--text {
+      font-size: 14px;
+    }
+  }
+  .marketplace-weapon-content__skill-explane--text-content--detail_box--detail_img {
+    width: 70px;
+    height: 70px;
+  }
+  .marketplace-weapon-content__skill-explane--text-content--detail_box--detail_img img {
+    width: 100%;
+  }
+  .marketplace-weapon-content__skill-explane--text-content--title {
+    font-size: 20px;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-weapon-content__skill-explane--text-content--title {
+      font-size: 18px;
+    }
+  }
+  .marketplace-weapon-content__skill-explane--text-content--text {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-weapon-content__skill-explane--text-content--text {
+      font-size: 14px;
+    }
+  }
+  .marketplace-weapon-content .skillbox {
+    min-width: 100%;
+    width: 100%;
+  }
+  .marketplace-weapon-content .skillbox-ttl {
+    font-weight: 700;
+    position: relative;
+    z-index: 2;
+    font-size: 24px;
+    text-align: left;
+    display: block;
+    border-radius: 5px 5px 0 0;
+    background-color: rgb(44, 44, 44);
+    width: -moz-fit-content;
+    width: fit-content;
+    padding: 8px 18px;
+    min-width: -moz-fit-content;
+    min-width: fit-content;
+    -webkit-border-radius: 5px 5px 0 0;
+    -moz-border-radius: 5px 5px 0 0;
+    -ms-border-radius: 5px 5px 0 0;
+    -o-border-radius: 5px 5px 0 0;
+  }
+  @media screen and (max-width: 768px) {
+    .marketplace-weapon-content .skillbox-ttl {
+      font-size: 22px;
+    }
+  }
+  @media screen and (max-width: 500px) {
+    .marketplace-weapon-content .skillbox-ttl {
+      padding-left: 10px;
+    }
+  }
+  .marketplace-weapon-content .skillbox .skillbox-list-wrapper {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+    width: 100%;
+    height: auto;
+    background-color: rgb(44, 44, 44);
+    border-radius: 0 0 10px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .marketplace-weapon-content .skillbox .skillbox-list {
+    width: 100%;
+    max-width: 407px;
+    display: block;
+    list-style: none;
+    background-color: #242a36;
+    border: 1px solid #17316c;
+    padding: 4px;
+  }
+  .marketplace-weapon-content .skillbox .skillbox-list .skill-ttl {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .marketplace-weapon-content .skillbox .skillbox-list .skill-ttl .icon {
+    height: 32px;
+    width: 32px;
+    min-width: 32px;
+  }
+  .marketplace-weapon-content .skillbox .skillbox-list .skill-ttl .icon img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    -o-object-fit: cover;
+    -o-object-position: center;
+  }
+  .marketplace-weapon-content .skillbox .skillbox-list .skill-ttl .name {
+    line-height: 1.5;
+    font-size: 14px;
+    margin-top: 2px;
+    text-align: left;
+  }
+  .marketplace-weapon-content .skillbox .skillbox-list .skill-ttl .name span {
+    font-size: 16px;
+    margin-left: 8px;
+  }
+  .marketplace-weapon-content .skillbox .skillbox-list .txt {
+    width: 100%;
+    border-radius: 5px;
+    padding: 10px 15px;
+    text-align: left;
+    line-height: 1.5;
+  }
+  .marketplace-weapon-content .skillbox .skillbox-list.disable .skill-ttl .icon {
+    opacity: 0.3;
+    position: relative;
+  }
+  .marketplace-weapon-content .skillbox .skillbox-list.disable p,
+  .marketplace-weapon-content .skillbox .skillbox-list.disable span,
+  .marketplace-weapon-content .skillbox .skillbox-list.disable .txt {
+    color: #696969;
+  }
+  .marketplace-weapon-content .skillbox .skillbox-list.locked .skill-ttl .icon::after {
+    content: "";
+    position: absolute;
+    right: 0px;
+    bottom: -1px;
+    width: 12px;
+    height: 16px;
+    background-image: url("/img/icon_lock.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    z-index: 1;
+  }
+
+  .marketplace-weapon-content::-webkit-scrollbar {
+    display: none;
+  }
+
+  .NFT-buy-box {
+    height: 50%;
+  }
+
+  .NFT-direction-cnt {
+    background-color: rgba(22, 44, 90, 0);
+    flex-direction: column;
+    gap: 15px;
+    height: 50%;
+    transform: skew(0deg);
+    width: 50%;
+  }
+
+  .NFT-direction-btn {
+    background: linear-gradient(0deg, rgb(9, 43, 96) 0%, rgb(0, 95, 214) 100%);
+    text-shadow: 0px 1px 10px var(--button-text-shadow-color);
+    border: 1px solid var(--button-border-color);
+    border-radius: 2px;
+    width: 300px;
+    height: 40px;
+    cursor: pointer;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 18px;
+  }
+
+  .NFT-direction-btn-en {
+    background: linear-gradient(0deg, rgb(9, 43, 96) 0%, rgb(0, 95, 214) 100%);
+    text-shadow: 0px 1px 10px var(--button-text-shadow-color);
+    border: 1px solid var(--button-border-color);
+    border-radius: 2px;
+    width: 300px;
+    height: 40px;
+    cursor: pointer;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 18px;
+  }
+
+  @media screen and (max-width: 1200px) {
+    .marketplace-weapon-content__status {
+      flex-direction: column;
+      align-items: center;
+    }
+    .marketplace-weapon-content__status--img-box {
+      width: 45%;
+    }
+    .marketplace-weapon-content__status--img-box--img {
+      width: 100%;
+      height: 100%;
+    }
+    .marketplace-weapon-content__status--text-box {
+      width: 100%;
+    }
+    .marketplace-weapon-content__skills--box {
+      width: 30%;
+    }
+    .marketplace-weapon-content__skills--box--img {
+      width: 100%;
+    }
+    .marketplace-weapon-content__skills--passive-box {
+      width: 30%;
+    }
+    .marketplace-weapon-content__skills--text-box {
+      width: 70%;
+    }
+  }
+  @media screen and (max-width: 950px) {
+    #marketplace-weapon {
+      height: auto;
+      flex-direction: column;
+      align-items: center;
+      overflow-y: scroll;
+      gap: 20px;
+    }
+    .marketplace-weapon-content-item {
+      width: 90%;
+      height: auto;
+      max-width: 400px;
+    }
+    .marketplace-weapon-content-item__img-box {
+      width: 60%;
+      height: 90%;
+    }
+    .marketplace-weapon-content-item__img-box--img {
+      width: 100%;
+      height: 80%;
+      -o-object-fit: contain;
+      object-fit: contain;
+    }
+    .marketplace-weapon-content-item__buy-box {
+      position: fixed;
+      width: 90%;
+      height: 19%;
+      bottom: 0%;
+      z-index: 11;
+    }
+    .marketplace-weapon-content-item__buy-box--border {
+      flex-direction: initial;
+      gap: 15px;
+      justify-content: center;
+    }
+    .marketplace-weapon-content-item__buy-box--border--text-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      width: 50%;
+      gap: 10px;
+    }
+    .marketplace-weapon-content-item__buy-box--border--text-box--id {
+      width: 100%;
+      text-align: left;
+      font-size: 16px;
+      letter-spacing: 1.8px;
+      padding-left: 10px;
+    }
+    .marketplace-weapon-content-item__buy-box--border--text-box--line {
+      width: 70%;
+      height: 1px;
+      background-color: white;
+      display: none;
+    }
+    .marketplace-weapon-content-item__buy-box--border--text-box--busd {
+      width: 100%;
+      text-align: right;
+      font-size: 23px;
+      padding-left: 10px;
+      white-space: nowrap;
+    }
+    .marketplace-weapon-content-item__buy-box--border--button {
+      width: 30%;
+      height: 60px;
+      padding: 2px;
+      margin: 0 10px;
+      background-color: rgb(232, 235, 52);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .marketplace-weapon-content-item__buy-box--border--button--buy {
+      width: 100%;
+      height: 100%;
+      font-size: 16px;
+      background-color: rgb(255, 145, 0);
+      color: white;
+      border-color: rgb(255, 145, 0);
+    }
+    .marketplace-weapon-content {
+      width: 90%;
+      height: 85vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      overflow-y: initial;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+      gap: 25px;
+      padding: 0;
+      max-width: 400px;
+      margin-bottom: 140px;
+    }
+    .marketplace-weapon-content__status {
+      flex-direction: row;
+      justify-content: space-around;
+    }
+    .marketplace-weapon-content__status--img-box {
+      width: 50%;
+    }
+    .marketplace-weapon-content__skills {
+      justify-content: space-around;
+    }
+    .marketplace-weapon-content__skills--box {
+      width: 30%;
+    }
+    .marketplace-weapon-content__skills--box--img {
+      height: 100%;
+      -o-object-fit: contain;
+      object-fit: contain;
+      aspect-ratio: 1;
+    }
+    .NFT-buy-box {
+      height: 50%;
+      padding-left: 10px;
+    }
+    .NFT-direction-cnt {
+      background-color: rgba(22, 44, 90, 0);
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 15px;
+      height: 100%;
+      transform: skew(0deg);
+      width: 50%;
+    }
+    .NFT-direction-btn {
+      width: 100%;
+    }
+    .NFT-direction-btn-en {
+      width: 100%;
+    }
+  }
+  @media screen and (max-width: 600px) {
+    #marketplace-weapon {
+      height: auto;
+      flex-direction: column;
+      align-items: center;
+      overflow-y: scroll;
+      gap: 10px;
+      padding-top: 16px;
+    }
+    .marketplace-weapon-content-item {
+      height: auto;
+      width: 90%;
+    }
+    .marketplace-weapon-content-item__img-box {
+      width: 80%;
+      height: 70%;
+    }
+    .marketplace-weapon-content-item__img-box--img {
+      width: 100%;
+      height: 100%;
+      -o-object-fit: contain;
+      object-fit: contain;
+    }
+    .marketplace-weapon-content-item__buy-box {
+      position: fixed;
+      width: 91%;
+      height: 18%;
+      bottom: 0;
+    }
+    .marketplace-weapon-content-item__buy-box--border {
+      flex-direction: initial;
+      // gap: 16px;
+      justify-content: center;
+      min-height: 85px;
+      padding: 2%;
+    }
+    .marketplace-weapon-content-item__buy-box--border--text-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      width: 50%;
+      gap: 10px;
+      padding-left: 0;
+    }
+    .marketplace-weapon-content-item__buy-box--border--text-box--id {
+      width: 100%;
+      text-align: left;
+      font-size: 14px;
+      letter-spacing: 1.8px;
+    }
+    .marketplace-weapon-content-item__buy-box--border--text-box--line {
+      width: 70%;
+      height: 1px;
+      background-color: white;
+      display: none;
+    }
+    .marketplace-weapon-content-item__buy-box--border--text-box--busd {
+      width: 100%;
+      word-break: keep-all;
+      text-align: left;
+      font-size: 24px;
+      line-height: 18px;
+      padding-left: 0;
+      white-space: nowrap;
+      gap: 4px;
+    }
+    .marketplace-weapon-content-item__buy-box--border--button {
+      width: 50%;
+      height: 40px;
+      padding: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .marketplace-weapon-content-item__buy-box--border--button--buy {
+      width: 100%;
+      height: 100%;
+      font-size: 16px;
+      background-color: rgb(255, 145, 0);
+      color: white;
+      border-color: rgb(255, 145, 0);
+    }
+    .marketplace-weapon-content {
+      min-width: 0;
+      width: 100%;
+      padding: 0%;
+      height: auto;
+    }
+    .marketplace-weapon-content__status {
+      flex-direction: column;
+      justify-content: space-around;
+      padding: 20px 10px 20px;
+      gap: 20px;
+      min-width: 100%;
+    }
+    .marketplace-weapon-content__status--img-box {
+      width: 40%;
+    }
+    .marketplace-weapon-content__status--text-box {
+      width: 100%;
+    }
+    .marketplace-weapon-content__status--text-box--name-box {
+      gap: 10px;
+    }
+    .marketplace-weapon-content__status--text-box--name-box--title-cnt {
+      padding: 3px;
+    }
+    .marketplace-weapon-content__status--text-box--name-box--title-cnt--title {
+      font-size: 11px;
+    }
+    .marketplace-weapon-content__status--text-box--cnt {
+      gap: 10px;
+    }
+    .marketplace-weapon-content__status--text-box--max-cnt {
+      white-space: nowrap;
+      gap: 10px;
+    }
+    .marketplace-weapon-content__status--text-box--exp-cnt {
+      gap: 10px;
+    }
+    .marketplace-weapon-content__skills {
+      justify-content: space-around;
+    }
+    .marketplace-weapon-content__skills--box {
+      width: 30%;
+    }
+    .marketplace-weapon-content__skills--box--img {
+      height: 100%;
+      -o-object-fit: contain;
+      object-fit: contain;
+      aspect-ratio: 1;
+    }
+    .NFT-direction-cnt {
+      gap: 7px;
+    }
+    .NFT-direction-btn {
+      width: 120px;
+      height: auto;
+      min-width: 140px;
+      white-space: nowrap;
+    }
+    .NFT-direction-btn-en {
+      width: 120px;
+      height: auto;
+      font-weight: 400;
+      font-size: 14px;
+      min-width: 140px;
+    }
+  }/*# sourceMappingURL=marketplace-weapon.css.map */
+}

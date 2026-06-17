@@ -1,0 +1,18 @@
+- model: portal_api.network
+  pk: 1
+  fields:
+    chain_id: 5
+    rpc_urls: https://goerli.infura.io/v3/
+    block_explorer_urls: https://goerli.etherscan.io/
+    chain_name: Goerli Test Network
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.network
+  pk: 2
+  fields:
+    chain_id: 97
+    rpc_urls: https://bsc-testnet.public.blastapi.io
+    block_explorer_urls: https://testnet.bscscan.com/
+    chain_name: Binance Smart Chain Testnet
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00

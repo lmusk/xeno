@@ -1,0 +1,20 @@
+{
+  "title": "ERROR",
+  "tokenPurchaseNote1": "Wallet address is not yet registered.",
+  "tokenPurchaseNote2": "Please register ",
+  "tokenPurchaseNote3": ".",
+  "tokenWithdrawNote1": "Wallet address is not yet registered.",
+  "tokenWithdrawNote2": "Please register ",
+  "tokenWithdrawNote3": ".",
+  "nftDepositNote1": "Wallet address is not yet registered.",
+  "nftDepositNote2": "Please register ",
+  "nftDepositNote3": ".",
+  "nftWithdrawNote1": "Wallet address is not yet registered.",
+  "nftWithdrawNote2": "Please register ",
+  "nftWithdrawNote3": ".",
+  "nftSellNote1": "Wallet address is not yet registered.",
+  "nftSellNote2": "Please register ",
+  "nftSellNote3": ".",
+  "link": "here",
+  "close": "Close"
+}

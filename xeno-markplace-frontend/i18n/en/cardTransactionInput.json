@@ -1,0 +1,16 @@
+{
+  "title": "Register card information",
+  "paymentAmount": "Payment amount",
+  "signUp": "Sign up",
+  "registered": "Registered",
+  "cardSupport": "The following cards are accepted.",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "creditCardNumber": "Credit Card Number",
+  "dateOfExpiry": "Date Of Expiry",
+  "note1": "The following cards are accepted.",
+  "browser_setting": "Please disable the pop up blocker in your browser setting.",
+  "note2": "You can register your credit card information at Account Information. If you register your credit card information, you can use it without entering your credit card information from the next purchase.",
+  "note_3d": "Credit cards that do not support 3D Secure cannot be used.",
+  "registerCard": "Register your credit card information."
+}

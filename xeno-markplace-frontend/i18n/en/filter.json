@@ -1,0 +1,23 @@
+{
+  "class": "CLASS",
+  "filter": "FILTERS",
+  "rarity": "RARITY",
+  "level": "LEVEL",
+  "charge": "CHARGE",
+  "specialSkill": "SPECIAL SKILL",
+  "passiveSkill": "PASSIVE SKILL",
+  "name": "NAME",
+  "parts": "PARTS",
+  "series": "SERIES",
+  "bracelet": "BRACELET",
+  "necklace": "NECKLACE",
+  "earrings": "RING",
+  "skillCard": "PASSIVE SKILL",
+  "specialCollaboration": "SPECIAL COLLABORATION",
+  "hikaru": "Hikaru",
+  "mayweather": "Mayweather",
+  "anniePacquiao": "Manny Pacquiao",
+  "clear": "Clear",
+  "search": "Search",
+  "breakingDownCollaboration" : "Breaking Down"
+}

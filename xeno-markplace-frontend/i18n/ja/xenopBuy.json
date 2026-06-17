@@ -1,0 +1,11 @@
+{
+  "title": "マーケットマネー購入",
+  "selectAmount": "購入数量",
+  "amount": "販売価格",
+  "amountJPY": "日本円換算",
+  "note1": "購入から180日経過後",
+  "note2": "Market Moneyは消失します",
+  "buy": "を購入する",
+  "close": "キャンセル",
+  "fee": "販売手数料"
+}

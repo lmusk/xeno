@@ -1,0 +1,2 @@
+rootProject.name = 'xeno-marketplace-batch'
+new File("src/main/resources/application-default.yml").createNewFile()

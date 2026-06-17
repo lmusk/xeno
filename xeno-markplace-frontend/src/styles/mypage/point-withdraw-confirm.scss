@@ -1,0 +1,257 @@
+.point-withdraw-confirm {
+  .lim_custom_modal .dialog-title {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 36px;
+    padding-bottom: 12px;
+  }
+  @media screen and (max-width: 500px) {
+    .lim_custom_modal .dialog-title {
+      font-size: 20px;
+    }
+  }
+
+  .lim_custom_modal .dialog {
+    gap: 0;
+    padding: 32px 80px;
+    width: fit-content;
+  }
+
+  .lim_custom_modal .dialog .dialog-row {
+    margin-bottom: 16px;
+  }
+
+  .lim_custom_modal .PWCpoint-content-min p,
+  .lim_custom_modal .PWCpoint-content-right p {
+    font-size: 16px;
+  }
+
+  .lim_custom_modal .dialog .notice,
+  .dialog p.notice {
+    text-align: center;
+    font-size: 16px;
+  }
+
+  .lim_custom_modal .PWCfooter {
+    margin-top: 10px;
+    margin-bottom: 0;
+  }
+
+  .lim_custom_modal .dialog .PWCfooter .dialog-row {
+    margin-bottom: 0;
+  }
+
+  .PWCdialog {
+    width: 390px;
+  }
+
+  .PWCheader {
+    height: auto;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .PWCheader-line {
+    width: 100%;
+    height: 2px;
+    background-color: #ffffff;
+  }
+
+  .PWCheader-title {
+    width: auto !important;
+    line-height: initial !important;
+    color: white !important;
+  }
+
+  .PWCdialog-cnt {
+    border: solid 1px #707070;
+    background-color: #19191c;
+    padding: 35px 30px 30px 30px;
+    gap: 40px;
+  }
+
+  .PWCpoint-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    gap: 20px;
+  }
+
+  .PWCpoint-content-min {
+    display: flex;
+    width: 40%;
+    max-width: 116px;
+    justify-content: space-between;
+  }
+
+  .PWCpoint-content-right {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 60%;
+    max-width: 244px;
+  }
+
+  .input-icon {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 5px;
+    left: 55px;
+  }
+
+  .PWCpoint-content-min p,
+  .PWCpoint-content-right p {
+    font-size: 16px;
+    font-weight: 400;
+  }
+
+  .PWC-big-text {
+    font-size: 24px !important;
+  }
+  @media screen and (max-width: 500px) {
+    .PWC-big-text {
+      font-size: 22px !important;
+    }
+  }
+
+  .PWC-first-text {
+    width: auto;
+  }
+
+  .PWCsection {
+    width: 85%;
+  }
+
+  .PWCrow {
+    width: 100%;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .PWCpoint-red-cnt {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .PWC-red-text {
+    color: red !important;
+    white-space: nowrap;
+  }
+
+  .PWCcol {
+    width: 100%;
+  }
+
+  .PWCinput {
+    width: 100%;
+    border-radius: 3px;
+  }
+
+  .PWCdropdownCnt {
+    width: 30%;
+  }
+
+  .PWCdropdown {
+    width: 55%;
+    height: 100%;
+    padding: 8px;
+    background: linear-gradient(#507cc1, #244367);
+    border: 1px solid #46628d;
+    border-radius: 3px;
+    box-shadow: 0 2px 6px #00000065;
+  }
+
+  .PWCdropdown-long {
+    width: 100%;
+    height: 100%;
+    padding: 8px;
+    background: linear-gradient(#507cc1, #244367);
+    border: 1px solid #46628d;
+    border-radius: 3px;
+    box-shadow: 0 2px 6px #00000065;
+  }
+
+  .PWCdropdown option {
+    background-color: #507cc1;
+    color: white;
+  }
+
+  .PWCcellbox {
+    justify-content: flex-start;
+    align-items: center !important;
+    margin-top: 10px;
+  }
+
+  .PWCcelltext {
+    width: 145px;
+  }
+
+  .PWCbutton {
+    width: 35%;
+  }
+
+  .PWCblue {
+    background: linear-gradient(#507cc1, #244367);
+    border: 1px solid #46628d;
+    border-radius: 3px;
+  }
+
+  .PWCfooter {
+    margin: 0px 0 20px;
+  }
+
+  .PWCfooterrow {
+    gap: 20px;
+  }
+
+  .PWCtext {
+    white-space: nowrap;
+  }
+
+  @media screen and (max-width: 630px)  {
+
+    .PWCdialog,
+    .lim_custom_modal .dialog {
+      padding-left: 8px;
+      padding-right: 8px;
+      width: 90vw;
+    }
+  }
+
+  @media screen and (max-width: 500px) {
+
+    .lim_custom_modal .PWCpoint-content-min p,
+    .lim_custom_modal .PWCpoint-content-right p,
+    .lim_custom_modal .dialog .notice,
+    .dialog p.notice {
+      font-size: 14px;
+    }
+    .lim_custom_modal .dialog-footer .btn {
+      width: 50%;
+      max-width: 158px;
+    }
+    .PWCrow {
+      width: 100%;
+      gap: 20px;
+    }
+    .PWCdialog-cnt {
+      width: 80vw;
+    }
+    .PWCpoint-content-min {
+      display: flex;
+      width: 43%;
+    }
+    .PWCpoint-content-right {
+      width: 50%;
+    }
+    .PWC-red-text {
+      color: red !important;
+      white-space: pre-wrap;
+      text-align: center;
+    }
+  }
+}

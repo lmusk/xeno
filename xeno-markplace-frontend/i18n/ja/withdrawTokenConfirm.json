@@ -1,0 +1,18 @@
+{
+  "title": "出金確認",
+  "question": "本当によろしいですか？",
+  "tokenWithdraw": "出金金額",
+  "withdrawableAmount": "Withdrawable Amount",
+  "network": "ブロックチェーン",
+  "fee": "手数料",
+  "toAddress": "出金先アドレス",
+  "confirm": "確定",
+  "close": "キャンセル",
+  "minAmount": "Minimum amount must be greater than 0",
+  "validateAmount": "Please enter the correct withdrawal amount",
+  "note1": "この操作は取り消すことが出来ません。",
+  "note2": "出金後、ゲーム内で利用することが出来なくなります。",
+  "note3": "返金は受け付けておりません。",
+  "note4": "ブロックチェーンにお間違いがないことをご確認ください。",
+  "note5": "ブロックチェーンの都合により、出金に時間を要する可能性がございます。"
+}

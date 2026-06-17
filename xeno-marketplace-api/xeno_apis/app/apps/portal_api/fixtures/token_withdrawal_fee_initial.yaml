@@ -1,0 +1,20 @@
+- model: portal_api.tokenwithdrawalfee
+  pk: 1
+  fields:
+    fee_type: FIXED_VALUE
+    value: '5.00000'
+    token: 1
+    fee_token_id: 1
+    status: ACTIVE
+    created_by: 0
+    created_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.tokenwithdrawalfee
+  pk: 2
+  fields:
+    fee_type: FIXED_VALUE
+    value: '5.00000'
+    token: 2
+    fee_token_id: 2
+    status: ACTIVE
+    created_by: 0
+    created_at: 2023-01-01 00:00:00+00:00

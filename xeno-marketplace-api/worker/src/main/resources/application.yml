@@ -1,0 +1,39 @@
+cloud:
+  aws:
+    credentials:
+      instanceProfile: false
+      accessKey: AKIA5IYXI5NEWVA3A564
+      secretKey: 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
+    region:
+      static: us-west-2
+    stack:
+      auto: false
+
+spring:
+  application:
+    name: xeno-marketplace-worker
+  jackson:
+    property-naming-strategy: LOWER_CAMEL_CASE
+    default-property-inclusion: non_null
+    serialization:
+      WRITE_DATES_AS_TIMESTAMPS: true
+  cloud:
+    stream:
+      bindings:
+        web3-stream-in-0:
+          destination: xeno-dev-web3-stream
+          group: xeno-marketplace-worker-4
+          content-type: application/json
+          consumer:
+            concurrency: 10
+            max-attempts: 3
+app:
+  django-manage: worker/manage.py
+
+logging:
+  level:
+    root: INFO
+    org.springframework.*: INFO
+    org.apache.ibatis.*: DEBUG
+    org.mybatis.*: DEBUG
+    services.workers.xeno.*: DEBUG

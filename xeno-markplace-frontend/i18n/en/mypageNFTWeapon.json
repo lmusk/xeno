@@ -1,0 +1,16 @@
+{
+    "buttonBuy":"BUY",
+    "buttonSell":"SELL",
+    "buttonWithdraw": "EXPORT",
+    "buttonCancel": "Listing Cancel",
+    "buttonChangePrice": "Change The Listing Amount",
+    "title": "[EN]マジカルロッド",
+    "status": "STATUS",
+    "class": "Class",
+    "rare": "RARITY",
+    "head": "[EN]パーツ",
+    "lv": "LV",
+    "serial":"[EN]Series",
+    "description": "Effect",
+    "no_exhibited": "No Exhibited"
+}

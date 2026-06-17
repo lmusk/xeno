@@ -1,0 +1,16 @@
+{
+    "buttonBuy":"شراء",
+    "buttonSell":"بيع",
+    "buttonWithdraw": "إخراج",
+    "buttonCancel": "إلغاء العرض",
+    "buttonChangePrice": "تغيير مبلغ العرض",
+    "title": "[EN]マジカルロッド",
+    "status": "حالة",
+    "class": "فئة",
+    "rare": "ندرة",
+    "head": "[EN]パーツ",
+    "lv": "المستوى",
+    "serial":"سلسلة",
+    "description": "تأثير",
+    "no_exhibited": "غير معروض"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "マーケットマネー購入",
+  "selectAmount": "購入数量",
+  "amount": "販売価格",
+  "blockchain": "ブロックチェーン",
+  "BNBChain": "BNBチェーン(BEP-20)",
+  "ETHChain": "ETHチェーン(ERC-20)",
+  "selectTokenType": "送金通貨",
+  "sendAmount": "消費トークン",
+  "companyAddress": "送付先アドレス",
+  "note1": "購入から180日経過後",
+  "note2": "Market Moneyは消失します。",
+  "note3": "この操作は取り消すことが出来ません。",
+  "note4": "返金は受け付けておりません。",
+
+  "buy": "を購入",
+  "close": "キャンセル",
+  "expiration": "購入から180日経過後\n Market Moneyは消失します"
+}

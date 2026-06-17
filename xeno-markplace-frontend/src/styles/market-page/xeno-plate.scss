@@ -1,0 +1,671 @@
+.xeno-plate-wrapper {
+  /* レイアウト */
+
+  .xeno-plate {
+    background: linear-gradient(-10deg, #0e0e19 0%, #184865 100%);
+    border: 2px solid #141417;
+    border-radius: 8px;
+    display: flex;
+    flex-flow: column;
+    width: 240px;
+    height: auto;
+    max-width: 277px;
+    align-items: center;
+    position: relative;
+    aspect-ratio: 1/1.44;
+    justify-content: space-between;
+    padding: 4px 0px;
+    gap: 0px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .xeno-plate {
+      width: 180px;
+      gap: 3px;
+    }
+  }
+
+  .xeno-plate a {
+    width: 100%;
+    height: auto;
+  }
+
+  .ttl_has_info_icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0;
+  }
+
+  .ttl_has_info_icon .info_icon {
+    display: block;
+    margin-left: 8px;
+    background-image: url('/img/plate_icon/info.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+  }
+
+
+  /* メイン画像 */
+
+  .xeno-plate .plate-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding-top: 10%;
+  }
+
+  .xeno-plate .plate-content {
+    display: flex;
+    padding: 0 8px 3px;
+    flex-flow: column;
+    gap: 5px;
+    width: 100%;
+  }
+
+  @media screen and (max-width: 600px) {
+    .xeno-plate .plate-content {
+      padding: 0 6px 3px;
+      gap: 2px;
+    }
+  }
+
+  .xeno-plate .plate-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 65%;
+    position: relative;
+  }
+
+  .xeno-plate .plate-row p {
+    display: flex;
+    justify-content: space-between;
+    white-space: pre-wrap;
+  }
+
+  .xeno-plate .plate-buy .plate-row p {
+    white-space: nowrap;
+  }
+
+  .gauge-line {
+    margin-top: 3px;
+  }
+
+  .plate-buy {
+    height: 30px;
+    background-color: #141417;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    border-radius: 0px 0px 8px 8px;
+    .reroll-lock{
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 40px;
+      background-color: #000000db;
+      z-index: 1;
+      font-size: 11px;
+      line-height: 1.2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      word-break: normal;
+      @media screen and (max-width: 600px) {
+        font-size: 10px;
+        // padding: 0 14px;
+        // line-height: 1;
+        height: 30px;
+      }
+    }
+  }
+
+  .xeno-plate .plate-cell {
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    /* background-color: rgba(0, 0, 0, 0.4);
+    border: rgba(0, 0, 0, 0.4) !important; */
+    padding: 2px 2px;
+    /* border-radius: 4px; */
+    width: fit-content;
+  }
+
+  @media screen and (max-width: 600px) {
+    .xeno-plate .plate-cell {
+      padding: 0px;
+      font-size: 10px;
+      white-space: nowrap;
+      gap: 2px;
+    }
+  }
+
+  .xeno-plate .plate-row p.point_txt {
+    align-items: center;
+  }
+
+  @media screen and (max-width: 600px) {
+    .xeno-plate .plate-row p.point_txt {
+      font-size: 11px;
+    }
+  }
+
+  .plate-cell-min {
+    width: 37% !important;
+  }
+
+  .plate-cell-long {
+    width: 61% !important;
+  }
+
+  .cell-none-border {
+    border: solid 0px !important;
+  }
+
+  .plate-buypoint-row .plate-cell {
+    width: auto;
+  }
+
+  .plate-buypoint-row {
+    width: 94% !important;
+  }
+
+  .plate-row__footer {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .xeno-plate .ico-class {
+    background-size: cover;
+    border-radius: 100%;
+    display: flex;
+    flex-flow: column;
+    width: 14px;
+    height: 14px;
+  }
+
+  .xeno-plate .breaker-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_breaker.png);
+  }
+
+  .xeno-plate .grappler-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_grappler.png);
+  }
+
+  .xeno-plate .ninja-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_ninja.png);
+  }
+
+  .xeno-plate .psychic-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_psychic.png);
+  }
+
+  .xeno-plate .guardian-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_guardian.png);
+  }
+
+  .xeno-plate .samurai-ico {
+    background-image: url(/img/filter-icon/xeno_class/icon_class_samurai.png);
+  }
+
+  .necklece-charm-icon {
+    background-image: url(/img/filter-icon/charm/NecklaceIcon.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+
+  .ring-charm-icon {
+    background-image: url(/img/filter-icon/charm/RingIcon.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+
+  .nexklece-charm-icon {
+    background-image: url(/img/filter-icon/charm/BraceletIcon.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+
+  .xeno-plate .ico-rarity {
+    background-size: cover;
+    border-radius: 100%;
+    display: flex;
+    flex-flow: column;
+    width: 17px;
+    height: 17px;
+  }
+
+  .xeno-plate .g1-ico-rarity {
+    background-image: url(/img/filter-icon/xeno_rare/g1.png);
+  }
+
+  .xeno-plate .g2-ico-rarity {
+    background-image: url(/img/filter-icon/xeno_rare/g2.png);
+  }
+
+  .xeno-plate .g3-ico-rarity {
+    background-image: url(/img/filter-icon/xeno_rare/g3.png);
+  }
+
+  .xeno-plate .g4-ico-rarity {
+    background-image: url(/img/filter-icon/xeno_rare/g4.png);
+  }
+
+  .xeno-plate .g5-ico-rarity {
+    background-image: url(/img/filter-icon/xeno_rare/g5.png);
+  }
+  .xeno-plate .gS-ico-rarity {
+    background-image: url(/img/filter-icon/xeno_rare/gS.png);
+  }
+
+  .xeno-plate .ico-price {
+    display: flex;
+    width: 17px;
+    height: 17px;
+    background-image: url("/img/4687-2@1x.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+
+  .xeno-plate .btn-buy {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 28px;
+    min-width: 18px;
+    font-size: 16px;
+    background-image: url("/img/btn-buy.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    /* background-color: rgb(20, 20, 202); */
+    /* border-radius: 25px; */
+    font-weight: 700;
+    color: #fff;
+    cursor: pointer;
+    z-index: 1;
+  }
+
+  @media screen and (max-width: 600px) {
+    .xeno-plate .btn-buy {
+      font-size: 13px;
+      height: 18px;
+      width: 56px;
+      line-height: 18px;
+    }
+    .plate-buypoint-row {
+      width: 98% !important;
+      padding-left: 4px;
+    }
+  }
+
+  .xeno-plate p {
+    font-size: 13px;
+    line-height: 16px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  .gauge-num {
+    top: -80%;
+    right: 0px;
+    text-shadow: 2px 2px 4px BLACK;
+    position: absolute;
+  }
+
+  @media screen and (max-width: 600px) {
+    .gauge-num {
+      top: -20%;
+    }
+  }
+
+  .xeno-plate h3 {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 16px;
+    color: gray;
+  }
+
+  .xeno-plate .plate-gauge {
+    display: flex;
+    background: linear-gradient(0deg, rgb(148, 41, 112) 0%, rgb(148, 41, 112) 50%, rgb(199, 84, 161) 50%, rgb(199, 84, 161) 100%);
+    border-radius: 15px 5px 5px 15px;
+    width: 100%;
+    height: 10px;
+    align-items: center;
+    margin-left: 9px;
+  }
+
+  .xeno-plate .ico-gauge {
+    display: flex;
+    position: relative;
+    left: -9px;
+    width: 18px;
+    height: 18px;
+    background-image: url("/img/ico-gauge.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .xeno-plate .ico-gauge img {
+    width: 12px;
+    height: 12px;
+    object-fit: contain;
+    display: flex;
+  }
+
+  .xeno-plate .plate-gauge p {
+    display: flex;
+    position: relative;
+    margin-left: auto;
+    right: 8px;
+  }
+
+  .xeno-plate .plate-header {
+    display: block;
+    position: absolute;
+    top: 8px;
+    font-size: 13px;
+  }
+
+  .xeno-plate .plate-header p {
+    width: fit-content;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 12px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .xeno-plate .plate-header p {
+      font-size: 10px;
+      width: 100px;
+    }
+    .xeno-plate p {
+      font-size: 10px;
+      font-weight: 100;
+      line-height: 12px;
+    }
+    .xeno-plate h3 {
+      font-size: 10px;
+      font-weight: 100;
+      line-height: 12px;
+      color: gray;
+    }
+  }
+
+  .xeno-plate .plate-footer {
+    display: flex;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 15%;
+    height: 100%;
+  }
+
+
+  /* スキルエリア */
+
+  .xeno-plate .plate-stats {
+    display: flex;
+    justify-content: flex-end;
+    position: absolute;
+    top: 10px;
+    right: 3px;
+    width: fit-content;
+  }
+
+  @media screen and (max-width: 1200px) {
+    .xeno-plate .plate-stats {
+      /* top: 4px; */
+    }
+  }
+
+  .xeno-plate .plate-stats-right {
+    display: flex;
+    flex-flow: column;
+    align-items: flex-end;
+    gap: 12px;
+  }
+  @media screen and (max-width: 1200px) {
+    .xeno-plate .plate-stats-right {
+      gap: 4px;
+    }
+  }
+
+  .xeno-plate .plate-skill {
+    display: flex;
+    align-items: center;
+    flex-flow: column;
+    position: relative;
+    &.reroll_active {
+      .reroll_img_wrap {
+        display: flex;
+      }
+    }
+    .reroll_img_wrap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 35px;
+      z-index: 2;
+      background: rgba($color: #000000, $alpha: 0.80);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      @media screen and (max-width: 600px) {
+        height: 24px;
+      }
+      img {
+        max-width: 60%;
+      }
+    }
+  }
+
+  .xeno-plate .plate-cycle {
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    margin-top: 0px;
+    gap: 4px;
+    margin-right: 4px;
+    @media screen and (max-width:600px) {
+      margin-right: 2px;
+    }
+  }
+
+  @media screen and (max-width: 1200px) {
+    .xeno-plate .plate-cycle {
+      margin-top: 0;
+    }
+  }
+
+  @media screen and (max-width:600px){   
+    .xeno-plate .plate-cycle {
+      margin-top: 1px;
+    }
+  }
+
+  .xeno-plate .ico-skill {
+    display: flex;
+    width: 35px;
+    height: 35px;
+    background-color: white;
+  }
+
+  @media screen and (max-width: 600px) {
+    .xeno-plate .ico-skill {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  /* 最初だけスペシャルスキルで縦長 */
+  .xeno-plate .plate-skill:first-child .ico-skill {
+    height: 48px;
+  }
+  @media screen and (max-width: 600px) {
+    .xeno-plate .plate-skill:first-child .ico-skill {
+      height: 33px;
+    }
+  }
+
+
+  /* @media screen and (max-width: 1200px) {
+    .xeno-plate .ico-skill {
+      width: 30px;
+      height: 30px;
+    }
+  } */
+
+   // 使用箇所がコメントアウトされていたため
+   .xeno-plate .ico-cycle {
+     display: flex;
+     width: 16px;
+     height: 16px;
+     background-image: url("/img/reload_icon.png");
+     background-size: cover;
+     background-repeat: no-repeat;
+     background-position: 50%;
+     filter: brightness(5);
+     @media screen and (max-width:600px){      
+      width: 9px;
+      height: 9px;
+     }
+   }
+
+  .xeno-plate .plate-number {
+    font-size: var(--font-size-xxxl);
+    font-weight: 500;
+    line-height: 16px;
+    color: #fff;
+    white-space: nowrap;
+    @media screen and (max-width:600px){
+      font-size: 12px;
+    }
+    &.opacity{
+      opacity: 0.4;
+    }
+  }
+
+  .xeno-plate .ico-info {
+    display: flex;
+    position: absolute;
+    right: 14px;
+    bottom: 41%;
+    width: 16px;
+    height: 16px;
+    border-radius: 100%;
+    background-image: url("/img/info-solid@1x.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: #646a7b;
+    background-position: center;
+  }
+
+  @media screen and (max-width: 1200px) {
+    .xeno-plate .ico-info {
+      bottom: 46%;
+    }
+  }
+
+  .plate-max-box {
+    width: 100% !important;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.4);
+    border: rgba(0, 0, 0, 0.4) !important;
+  }
+
+  .plate-max-box h3 {
+    color: white;
+  }
+
+  .plate-max-center {
+    width: 100% !important;
+    justify-content: center !important;
+    background-color: rgba(0, 0, 0, 0);
+    border: rgba(0, 0, 0, 0) !important;
+  }
+
+  .plate-max-center h3 {
+    color: white;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  @media screen and (max-width: 600px) {
+    .plate-max-center h3 {
+      font-size: 10px;
+    }
+  }
+
+  .plate-max-center div {
+    height: 14px;
+    width: 14px;
+  }
+
+  .plate-max-center div img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .plate-col-box {
+    width: 49% !important;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.4);
+    border: rgba(0, 0, 0, 0.4) !important;
+  }
+
+  .plate-full-box {
+    width: 100% !important;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 8px 0px;
+  }
+
+  .plate-color-gray {
+    color: gray !important;
+  }
+
+  .plate-flexcenter {
+    justify-content: center !important;
+  }
+
+  @media screen and (max-width: 600px) {
+    .ttl_has_info_icon .info_icon {
+      margin-left: 6px;
+      margin-right: 6px;
+    }
+  }
+
+
+  /* commonのスタイルを上書き */
+
+  span.decimal-point {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: -2px;
+    height: 100%;
+    font-size: 0.7em;
+  }
+
+  @media screen and (max-width: 600px) {
+    span.decimal-point {
+      margin-bottom: 0px;
+      font-size: 0.8em;
+    }
+  }
+}

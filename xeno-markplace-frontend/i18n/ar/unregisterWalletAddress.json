@@ -1,0 +1,20 @@
+{
+  "title": "خطأ",
+  "tokenPurchaseNote1": ".لم يتم تسجيل عنوان المحفظة بعد",
+  "tokenPurchaseNote2": "الرجاء التسجيل ",
+  "tokenPurchaseNote3": ".",
+  "tokenWithdrawNote1": ".لم يتم تسجيل عنوان المحفظة بعد",
+  "tokenWithdrawNote2": "الرجاء التسجيل ",
+  "tokenWithdrawNote3": ".",
+  "nftDepositNote1": ".لم يتم تسجيل عنوان المحفظة بعد",
+  "nftDepositNote2": "الرجاء التسجيل ",
+  "nftDepositNote3": ".",
+  "nftWithdrawNote1": ".لم يتم تسجيل عنوان المحفظة بعد",
+  "nftWithdrawNote2": "الرجاء التسجيل ",
+  "nftWithdrawNote3": ".",
+  "nftSellNote1": ".لم يتم تسجيل عنوان المحفظة بعد",
+  "nftSellNote2": "الرجاء التسجيل",
+  "nftSellNote3": ".",
+  "link": "هنا",
+  "close": "إغلاق"
+}

@@ -1,0 +1,2 @@
+rootProject.name = 'xeno-marketplace-worker'
+new File("src/main/resources/application-default.yml").createNewFile()

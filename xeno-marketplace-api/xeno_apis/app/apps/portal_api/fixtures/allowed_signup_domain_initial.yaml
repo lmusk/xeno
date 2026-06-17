@@ -1,0 +1,234 @@
+- model: portal_api.allowedsignupdomain
+  pk: 1
+  fields:
+    domain: icloud.com
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 2
+  fields:
+    domain: gmail.com
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 3
+  fields:
+    domain: docomo.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 4
+  fields:
+    domain: mopera.net
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 5
+  fields:
+    domain: softbank.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 6
+  fields:
+    domain: vodafone.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 7
+  fields:
+    domain: disney.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 8
+  fields:
+    domain: i.softbank.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 9
+  fields:
+    domain: ezweb.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 10
+  fields:
+    domain: biz.ezweb.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 11
+  fields:
+    domain: augps.ezweb.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 12
+  fields:
+    domain: uqmobile.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 13
+  fields:
+    domain: ido.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 14
+  fields:
+    domain: au.com
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 15
+  fields:
+    domain: biz.au.com
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 16
+  fields:
+    domain: emnet.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 17
+  fields:
+    domain: emobile.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 18
+  fields:
+    domain: emobile-s.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 19
+  fields:
+    domain: ymobile1.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 20
+  fields:
+    domain: ymobile.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 21
+  fields:
+    domain: yahoo.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 22
+  fields:
+    domain: pdx.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 23
+  fields:
+    domain: willcom.com
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 24
+  fields:
+    domain: wcm.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 25
+  fields:
+    domain: y-mobile.ne.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.allowedsignupdomain
+  pk: 26
+  fields:
+    domain: rakumail.jp
+    enabled: true
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00

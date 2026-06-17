@@ -1,0 +1,6 @@
+{
+  "title" : "Log out",
+  "question": "Do you want to logout?",
+  "close": "Cancel",
+  "confirm": "Log out"
+}

@@ -1,0 +1,36 @@
+- model: portal_api.systemconstraint
+  pk: 1
+  fields:
+    key: TOKEN_WITHDRAWAL
+    value: '1'
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    udpated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.systemconstraint
+  pk: 2
+  fields:
+    key: NFT_WITHDRAWAL
+    value: '1'
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    udpated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.systemconstraint
+  pk: 3
+  fields:
+    key: MAKETPLACE
+    value: '1'
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    udpated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.systemconstraint
+  pk: 4
+  fields:
+    key: TOKEN_APPROVAL_MODE
+    value: '0'
+    created_by: null
+    updated_by: null
+    created_at: 2023-01-01 00:00:00+00:00
+    udpated_at: 2023-01-01 00:00:00+00:00

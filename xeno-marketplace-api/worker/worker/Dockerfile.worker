@@ -1,0 +1,10 @@
+FROM vunt/java-worker-wrapper-python
+
+COPY ./worker ./app
+
+RUN pip install –upgrade setuptools
+
+RUN pip install -r /app/app/requirements.txt
+
+# RUN python /app/manage.py runscript healthcheck
+

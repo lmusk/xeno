@@ -1,0 +1,90 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-04-19 04:10+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: apps/core/mail_messages.py:7
+msgid "[Project XENO]Create a new account"
+msgstr "[Project XENO]マイページアカウント新規登録のお知らせ"
+
+#: apps/core/mail_messages.py:10 apps/core/mail_messages.py:54
+msgid "Thank you for using PROJECT XENO."
+msgstr "XENOをご利用いただきありがとうございます。"
+
+#: apps/core/mail_messages.py:11 apps/core/mail_messages.py:55
+msgid ""
+"Please enter the following authorization code directly into the screen to "
+"complete the registration process."
+msgstr ""
+"以下の承認コードを承認コード入力画面に直接入力し、\n"
+"登録手続きを行うようお願いいたします。"
+
+#: apps/core/mail_messages.py:14 apps/core/mail_messages.py:58
+msgid "[Verification Code]"
+msgstr "【認証コード】"
+
+#: apps/core/mail_messages.py:17 apps/core/mail_messages.py:61
+#, python-format
+msgid ""
+"Please fill out the information for registration within %(minutes)s minutes "
+"before expiring the verification code."
+msgstr ""
+"認証コード有効期限の%(minutes)s分以内に入力を完了いただくようお願いいたしま"
+"す。"
+
+#: apps/core/mail_messages.py:20 apps/core/mail_messages.py:64
+msgid "If you do not recognize this email, please delete it."
+msgstr ""
+"内容に心当たりのない方は、お手数ではございますが、このままメールを削除してく"
+"ださい。"
+
+#: apps/core/mail_messages.py:22 apps/core/mail_messages.py:66
+msgid "[Contact]"
+msgstr "【お問い合わせ】"
+
+#: apps/core/mail_messages.py:23 apps/core/mail_messages.py:67
+msgid "Customer Center"
+msgstr "サービスセンター"
+
+#: apps/core/mail_messages.py:33
+msgid "XENO login auth code"
+msgstr "XENO ログイン認証コード"
+
+#: apps/core/mail_messages.py:36
+msgid "Please enter the auth code to login."
+msgstr "認証コードを入力してログインしてください。"
+
+#: apps/core/mail_messages.py:38 apps/core/mail_messages.py:86
+msgid "Auth code"
+msgstr "認証コード"
+
+#: apps/core/mail_messages.py:41 apps/core/mail_messages.py:89
+msgid "Expires at"
+msgstr "有効期限"
+
+#: apps/core/mail_messages.py:51
+msgid "[Project XENO]Link date Verification Code"
+msgstr "[Project XENO]データ連携用認証コードの送付"
+
+#: apps/core/mail_messages.py:81
+msgid "XENO Update E-mail auth code"
+msgstr "XENO メールアドレス変更認証コード"
+
+#: apps/core/mail_messages.py:84
+msgid "Please enter the auth code to update your email address."
+msgstr "認証コードを入力してメールアドレスを変更ください。"

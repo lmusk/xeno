@@ -1,0 +1,18 @@
+{
+  "title": "入金",
+  "depositTitle": "入力 GXE/UXE",
+  "balance": "入金可能額：",
+  "tokenType": "ポイント種類",
+  "depositAmount": "入金金額:",
+  "network": "ブロックチェーン：",
+  "sourceAddress": "入金元アドレス：",
+  "maxAmount": "許可されている最大値は",
+  "validNumber": "有効な数字を入力してください",
+  "fromAddress": "入金元アドレス：",
+  "send": "入金",
+  "close": "キャンセル",
+  "cancel": "キャンセル",
+  "sendSuccess": "仮想通貨の送金指示が完了しました。\n送金時間はネットワーク状態によって異なるため、着金確認に時間を要する場合が（数分〜数十分）がございます。",
+  "notEnoughMoney": "残高が不足しています。",
+  "minAmount": "最低金額は 0 より大きくする必要があります"
+}

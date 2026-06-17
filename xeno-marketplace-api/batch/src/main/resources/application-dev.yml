@@ -1,0 +1,7 @@
+app:
+  django-manage: ${DJANGO-LOCATION-MANAGE}
+
+scheduled-task:
+  cron:
+    update-exchange-rate: 0 */10 * * * *
+    change-nft-status: 0 */10 * * * *

@@ -1,0 +1,12 @@
+{
+  "title": "Opening of NFT-BOX",
+  "submit_btn": "Open",
+  "close_btn": "Cancel",
+  "alert": "This operation is irrevocable. No refunds will be accepted.",
+  "alert_balance": "There are not enough coins.",
+  "gxe_title": "GCoin Consumption",
+  "uxe_title": "UCoin Consumption",
+  "rarely": "Rarity",
+  "class": "Class",
+  "skill": "Skill"
+}

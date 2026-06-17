@@ -1,0 +1,65 @@
+@import './reset.scss';
+@import './styleguide.scss';
+@import './mypage/reset.scss';
+@import './mypage/globals.scss';
+@import './common.scss';
+@import './header.scss';
+@import './footer.scss';
+@import './sidebar.scss';
+@import './sp-menu.scss';
+@import './mypage/lost-point.scss';
+@import './mypage.scss';
+@import './account.scss';
+@import './game-modal.scss';
+@import './mypage/account-address-change.scss';
+@import './mypage/account-mail-confirm.scss';
+@import './mypage/history-activity.scss';
+@import './mypage/history-transaction.scss';
+@import './mypage/credit-card-info.scss';
+@import './confirm.scss';
+@import './login-out.scss';
+@import './wallet-connect.scss';
+@import './contact-us.scss';
+@import './mypage/point-depoist.scss';
+@import './mypage/point-deposit-confirm.scss';
+@import './mypage/point-widraw.scss';
+@import './mypage/point-withdraw-confirm.scss';
+@import './mypage/point-buy.scss';
+@import './mypage/point-buy-confirm.scss';
+@import './mypage/credit-select.scss';
+@import './mypage/sale-item-result.scss';
+
+
+@import './market-page/marketplace.scss';
+@import './market-page/marketplace-charm.scss';
+@import './market-page/marketplace-detail.scss';
+@import './market-page/marketplace-nftart.scss';
+@import './market-page/marketplace-weapon.scss';
+@import './market-page/marketplace-top.scss';
+@import './market-page/add-point-confirm.scss';
+@import './market-page/filter-nft.scss';
+@import './market-page/xeno-plate.scss';
+@import './market-page/hikaru-second-sale.scss';
+@import './market-page/brave-frontier-sale.scss';
+
+@import './nft/nft-detail.scss';
+@import './nft/nft-exhibit.scss';
+@import './nft/nft-deposit.scss';
+@import './nft/nft-modal.scss';
+@import './nft/nft-exhibit-confirm.scss';
+@import './nft/nft-list.scss';
+@import './nft/nft-buybox.scss';
+@import './mypage/nft-box-modal.scss';
+@import './react-select.scss';
+
+@import './info-modal.scss';
+@import './alpha-notice.scss';
+
+// @import './skeleton.scss';
+@import './faq.scss';
+:root {
+    white-space: pre-line;
+}
+body {
+  margin: 0;
+}

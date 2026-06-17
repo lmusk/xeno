@@ -1,0 +1,13 @@
+{
+    "amountNumber": "10 Market Money以上を入力下さい。",
+    "amountMin": "最低出品価格は10 Market Moneyです。",
+    "success": "出品情報の変更が完了しました。",
+    "fail": "価格変更が失敗しました。",
+    "title": "販売価格変更",
+    "amount": "販売価格",
+    "text1": "手数料：",
+    "text2": "販売利益：",
+    "text3": "この操作は取消すことができません。",
+    "cancel": "キャンセル",
+    "ok": "変更"
+}

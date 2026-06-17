@@ -1,0 +1,19 @@
+set $maintenance false;
+
+if (-e /usr/share/nginx/maintenance) {
+  set $maintenance true;
+}
+
+if ($uri ~ ^/maintenance) {
+  set $maintenance false;
+}
+
+if ($maintenance = true) {
+  return 302 /maintenance/;
+}
+
+location ~ ^/maintenance {
+  root   /usr/share/nginx/html;
+  index  index.html index.htm;
+  try_files $uri $uri/ /index.html;
+}

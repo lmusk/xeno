@@ -1,0 +1,574 @@
+- model: portal_api.nft
+  pk: 1
+  fields:
+    nft_token_id: null
+    nft_type: 1
+    serial: 1/100
+    name: CHAR1
+    description: Test charcter
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 2
+  fields:
+    nft_token_id: null
+    nft_type: 1
+    serial: 2/100
+    name: CHAR1
+    description: Test charcter
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 3
+  fields:
+    nft_token_id: null
+    nft_type: 1
+    serial: 3/100
+    name: CHAR1
+    description: Test charcter
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 4
+  fields:
+    nft_token_id: null
+    nft_type: 1
+    serial: 4/100
+    name: CHAR1
+    description: Test charcter
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 5
+  fields:
+    nft_token_id: null
+    nft_type: 1
+    serial: 5/100
+    name: CHAR1
+    description: Test charcter
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 6
+  fields:
+    nft_token_id: null
+    nft_type: 1
+    serial: 6/100
+    name: CHAR1
+    description: Test charcter
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: 423017bd-bf73-4f4a-a8db-158ff7e65269
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 7
+  fields:
+    nft_token_id: null
+    nft_type: 1
+    serial: 7/100
+    name: CHAR1
+    description: Test charcter
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: 423017bd-bf73-4f4a-a8db-158ff7e65269
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 8
+  fields:
+    nft_token_id: null
+    nft_type: 1
+    serial: 8/100
+    name: CHAR1
+    description: Test charcter
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: a6d22522-6ea8-422b-a369-5c303e5ac26c
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 9
+  fields:
+    nft_token_id: null
+    nft_type: 1
+    serial: 9/100
+    name: CHAR1
+    description: Test charcter
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 10
+  fields:
+    nft_token_id: null
+    nft_type: 1
+    serial: 10/100
+    name: CHAR1
+    description: Test charcter
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 11
+  fields:
+    nft_token_id: null
+    nft_type: 2
+    serial: 1/100
+    name: WEAPON1
+    description: Test weapon
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 12
+  fields:
+    nft_token_id: null
+    nft_type: 2
+    serial: 2/100
+    name: WEAPON1
+    description: Test weapon
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 13
+  fields:
+    nft_token_id: null
+    nft_type: 2
+    serial: 3/100
+    name: WEAPON1
+    description: Test weapon
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 14
+  fields:
+    nft_token_id: null
+    nft_type: 2
+    serial: 4/100
+    name: WEAPON1
+    description: Test weapon
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 15
+  fields:
+    nft_token_id: null
+    nft_type: 2
+    serial: 5/100
+    name: WEAPON1
+    description: Test weapon
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 16
+  fields:
+    nft_token_id: null
+    nft_type: 2
+    serial: 6/100
+    name: WEAPON1
+    description: Test weapon
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: 423017bd-bf73-4f4a-a8db-158ff7e65269
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 17
+  fields:
+    nft_token_id: null
+    nft_type: 2
+    serial: 7/100
+    name: WEAPON1
+    description: Test weapon
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: 423017bd-bf73-4f4a-a8db-158ff7e65269
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 18
+  fields:
+    nft_token_id: null
+    nft_type: 2
+    serial: 8/100
+    name: WEAPON1
+    description: Test weapon
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: a6d22522-6ea8-422b-a369-5c303e5ac26c
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 19
+  fields:
+    nft_token_id: null
+    nft_type: 2
+    serial: 9/100
+    name: WEAPON1
+    description: Test weapon
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 20
+  fields:
+    nft_token_id: null
+    nft_type: 2
+    serial: 10/100
+    name: WEAPON1
+    description: Test weapon
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 21
+  fields:
+    nft_token_id: null
+    nft_type: 3
+    serial: 1/100
+    name: CHARM1
+    description: Test charm
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 22
+  fields:
+    nft_token_id: null
+    nft_type: 3
+    serial: 2/100
+    name: CHARM1
+    description: Test charm
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 23
+  fields:
+    nft_token_id: null
+    nft_type: 3
+    serial: 3/100
+    name: CHARM1
+    description: Test charm
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 24
+  fields:
+    nft_token_id: null
+    nft_type: 3
+    serial: 4/100
+    name: CHARM1
+    description: Test charm
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 25
+  fields:
+    nft_token_id: null
+    nft_type: 3
+    serial: 5/100
+    name: CHARM1
+    description: Test charm
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 26
+  fields:
+    nft_token_id: null
+    nft_type: 3
+    serial: 6/100
+    name: CHARM1
+    description: Test charm
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: 423017bd-bf73-4f4a-a8db-158ff7e65269
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 27
+  fields:
+    nft_token_id: null
+    nft_type: 3
+    serial: 7/100
+    name: CHARM1
+    description: Test charm
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: 423017bd-bf73-4f4a-a8db-158ff7e65269
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 28
+  fields:
+    nft_token_id: null
+    nft_type: 3
+    serial: 8/100
+    name: CHARM1
+    description: Test charm
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: a6d22522-6ea8-422b-a369-5c303e5ac26c
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 29
+  fields:
+    nft_token_id: null
+    nft_type: 3
+    serial: 9/100
+    name: CHARM1
+    description: Test charm
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 30
+  fields:
+    nft_token_id: null
+    nft_type: 3
+    serial: 10/100
+    name: CHARM1
+    description: Test charm
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 31
+  fields:
+    nft_token_id: null
+    nft_type: 6
+    serial: ''
+    name: NFT BOX
+    description: Test NFT BOX
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 32
+  fields:
+    nft_token_id: null
+    nft_type: 6
+    serial: ''
+    name: NFT BOX
+    description: Test NFT BOX
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 33
+  fields:
+    nft_token_id: null
+    nft_type: 6
+    serial: ''
+    name: NFT BOX
+    description: Test NFT BOX
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 34
+  fields:
+    nft_token_id: null
+    nft_type: 6
+    serial: ''
+    name: NFT BOX
+    description: Test NFT BOX
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 35
+  fields:
+    nft_token_id: null
+    nft_type: 6
+    serial: ''
+    name: NFT BOX
+    description: Test NFT BOX
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 36
+  fields:
+    nft_token_id: null
+    nft_type: 6
+    serial: ''
+    name: NFT BOX
+    description: Test NFT BOX
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 37
+  fields:
+    nft_token_id: null
+    nft_type: 6
+    serial: ''
+    name: NFT BOX
+    description: Test NFT BOX
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 38
+  fields:
+    nft_token_id: null
+    nft_type: 6
+    serial: ''
+    name: NFT BOX
+    description: Test NFT BOX
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 39
+  fields:
+    nft_token_id: null
+    nft_type: 6
+    serial: ''
+    name: NFT BOX
+    description: Test NFT BOX
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 40
+  fields:
+    nft_token_id: null
+    nft_type: 6
+    serial: ''
+    name: NFT BOX
+    description: Test NFT BOX
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00
+- model: portal_api.nft
+  pk: 41
+  fields:
+    nft_token_id: null
+    nft_type: 6
+    serial: ''
+    name: NFT BOX
+    description: Test NFT BOX
+    ipfs_path: localhost://
+    local_path: localhost://
+    owner: null
+    status: OPEN
+    created_at: 2023-01-01 00:00:00+00:00
+    updated_at: 2023-01-01 00:00:00+00:00

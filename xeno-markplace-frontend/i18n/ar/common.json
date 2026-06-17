@@ -1,0 +1,11 @@
+{
+  "walletAddressChanged": ".MY PAGE يرجى الاتصال باستخدام عنوان المحفظة المسجل في",
+  "walletAddressNeedRegister": "يجب تسجيل عنوان المحفظة",
+  "category": "قائمة الفئات",
+  "close": "موافق",
+  "success": "نجاح",
+  "error": "خطأ",
+  "paymentCardInfoRequired": "يرجى ملء جميع المعلومات",
+  "page_404_title": ".الصفحة غير موجودة",
+  "page_404_link": "العودة إلى أعلى الصفحة"
+}

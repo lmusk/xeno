@@ -1,0 +1,40 @@
+scheduled-task:
+  cron:
+    update-exchange-rate: 0 */1 * * * *
+    change-nft-status: 0 */10 * * * *
+
+api:
+  update-exchange-rate:
+    gxeusd: https://pro-api.coinmarketcap.com/v2/tools/price-conversion?amount=1&convert_id=2781&id=23442&CMC_PRO_API_KEY=${api.coin-market-cap.api-key}
+    usdjpy: https://pro-api.coinmarketcap.com/v2/tools/price-conversion?amount=1&convert_id=2797&id=2781&CMC_PRO_API_KEY=${api.coin-market-cap.api-key}
+    uxeusd: https://open-platform.nodereal.io/${api.pancake-swap.api-key}/pancakeswap-free/graphql
+  pancake-swap:
+    api-key: 3d6dbe771cdb41f98c17d2011a666bfc
+  uxe-contract-address: "0x94EF1c2d0F7Dc899978944F2898d78a255AFad3E"
+  coin-market-cap:
+    api-key: 6421a69f-8d3c-4192-934f-a67e4e1808ad
+
+config:
+  rest-template:
+    connect-timeout: 30000
+    read-timeout: 30000
+
+spring:
+  application:
+    name: xeno-marketplace-batch
+  jackson:
+    property-naming-strategy: LOWER_CAMEL_CASE
+    default-property-inclusion: non_null
+    serialization:
+      WRITE_DATES_AS_TIMESTAMPS: true
+
+app:
+  django-manage: worker/manage.py
+
+logging:
+  level:
+    root: INFO
+    org.springframework.*: INFO
+    org.apache.ibatis.*: DEBUG
+    org.mybatis.*: DEBUG
+    services.xeno.*: DEBUG

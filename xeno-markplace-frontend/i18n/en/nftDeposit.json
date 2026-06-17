@@ -1,0 +1,12 @@
+{
+  "title": "Importable Character/Item",
+  "image": "Image",
+  "tokenId": "ID",
+  "name": "Item name",
+  "type": "Item type",
+  "deposit": "Import",
+  "nftEmpty": "There are no importable characters/items.",
+  "sendSuccess": "Your NFT import instructions have been completed. You can check it from My Page after receiving the payment.\nThe remittance time varies depending on network conditions, so it may take a few minutes to several tens of minutes to confirm receipt of payment.",
+  "mypage": "My Page",
+  "lockMessage": "When the NFT is imported, it will be locked for 24 hours."
+}

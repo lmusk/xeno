@@ -1,0 +1,529 @@
+.mypage-common {
+     /* サイドバーのボタン */
+
+  .side .btn-wrap,
+  .side-hidden .btn-wrap {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .btn-ripple{
+      // TODO NFT-BOXセールのヒカルが完売後オミット
+      // &.hikaru{
+      //   position: relative;
+      //   &::before{
+      //     content: "";
+      //     position: absolute;
+      //     bottom: 2px;
+      //     right: 2px;
+      //     height: 24px;
+      //     width: 24px;
+      //     background-image: url("/img/filter-icon/collaboration/icon_hikaru_01_1_006.png");
+      //     background-size: contain;
+      //     background-repeat: no-repeat;
+      //     background-position: center;
+      //   }
+      // }
+    }
+    .sale-banner{
+      width: 100%;
+      max-width: 86%;
+      cursor: pointer;
+      img{
+        width: 100%;
+        object-fit: contain;
+        border-radius: 2px;
+      }
+    }
+  }
+  .side-content .NFT-buyboxbunner{
+    width: 100%;
+    max-width: 85%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0 auto;
+    transform: scale(1.13)translateX(3px);
+    border-radius: 10px;
+    position: relative;
+    @media screen and (max-width: 600px) {
+      height: 90px;
+      display: none;
+      margin: 5px auto 0 auto;
+    }
+
+    &.XENO{
+      // TODO ヒカルのXENOがなくなり次第バナーを変更
+      // background-image: url(/img/nft-box/buybox_banner_xeno.png);
+      background-image: url(/img/nft-box/buybox_banner_xeno_hikaru.png);
+    }
+    &.XENO.en{
+      // TODO ヒカルのXENOがなくなり次第バナーをomit
+      background-image: url(/img/nft-box/buybox_banner_xeno_hikaru_en.png);
+    }
+    &.CHARM{
+      background-image: url(/img/nft-box/buybox_banner_charm.png);
+    }
+    &.CHARM.en{
+      background-image: url(/img/nft-box/buybox_banner_charm_en.png);
+    }
+    &.WEAPON{
+      background-image: url(/img/nft-box/buybox_banner_weapon.png);
+    }
+    &.WEAPON.en{
+      background-image: url(/img/nft-box/buybox_banner_weapon_en.png);
+    }
+
+    .info {
+      position: absolute;
+      right: 20px;
+      top: 21px;
+      display: flex;
+      flex-direction: column;
+      &.en{
+        top: 24px;
+        right: 8px;
+      }
+      .salseStart_ttl {
+        font-family: sans-serif;
+        font-size: 12px;
+        font-weight: bold;
+        margin-bottom: 4px;
+        text-align: center;
+        &.en{
+          font-size: 10px;
+        }
+      }
+      .sale_date {
+        font-family: sans-serif;
+        font-size: 10px;
+        margin-bottom: 8px;
+        text-align: center;
+        &.en{
+          font-size: 10px;
+        }
+      }
+      & > *:last-child{
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .sns-btn-wrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    gap: 16px;
+  }
+
+  @media screen and (max-width: 980px) {
+    .sns-btn-wrapper {
+      margin-bottom: 0;
+    }
+  }
+
+  .side .sns-btn-wrapper .btn-info,
+  .side-hidden .sns-btn-wrapper .btn-info {
+    left: 50%;
+    transform: translateX(-50%);
+    top: calc(-100% - 8px);
+  }
+
+  .side .btn-wrap.btn-border,
+  .side-hidden .btn-wrap.btn-border {
+    padding: 14px 0;
+    border-top: 1px solid #fff;
+    border-bottom: 1px solid #fff;
+    margin-bottom: 14px;
+  }
+
+  .side .btn-wrap.btn-border .large-btn,
+  .side-hidden .btn-wrap.btn-border .btn {
+    margin: 0;
+  }
+
+  .btn-wrap .large-btn_wrapper {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .btn-wrap .large-btn {
+    max-width: 85%;
+    margin: 0 auto;
+  }
+
+  .side-content .large-btn {
+    width: 100%;
+  }
+
+  @media screen and (max-width: 980px) {
+    .side-content .large-btn {
+      width: 100%;
+    }
+  }
+
+
+  /* ボタンホバー時のタイトルボックス */
+
+  .side .btn-info,
+  .side-hidden .btn-info {
+    position: absolute;
+    top: -10px;
+    left: calc(100% + 4px);
+    padding: 4px 8px;
+    white-space: nowrap;
+    font-size: 14px;
+    color: white;
+    border-radius: 2px;
+    background-color: #33337c;
+    width: fit-content;
+    z-index: -1;
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.4s;
+  }
+
+  .btn-wrap:hover>.btn-info,
+  .btn-wrap:hover>.btn-info {
+    z-index: 1;
+    visibility: visible;
+    opacity: 1;
+  }
+
+
+  /* ボタンホバー時のカテゴリボックス */
+
+  .side .btn-box,
+  .side-hidden .btn-box {
+    position: absolute;
+    top: 0;
+    left: calc(100% + 4px);
+    font-size: 14px;
+    color: white;
+    border-radius: 2px;
+    z-index: -1;
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.4s;
+  }
+
+  .side .btn-box .ttl,
+  .side-hidden .btn-box .ttl {
+    font-size: 14px;
+    margin-bottom: 16px;
+    white-space: nowrap;
+    font-weight: 700;
+  }
+
+  .btn-wrap:hover>.btn-box,
+  .btn-wrap:hover>.btn-box {
+    z-index: 1;
+    visibility: visible;
+    opacity: 1;
+  }
+
+  .btn-wrap .btn-box .btn {
+    border: none;
+    background: linear-gradient(180deg, #5d55a3 0%, #333263 100%);
+  }
+
+  .btn-wrap .btn-box .row {
+    margin-bottom: 8px;
+  }
+
+  .side-hidden {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    z-index: 11;
+    display: flex;
+    flex-direction: column;
+    width: 70px;
+    background-color: var(--side-bar-bg-color);
+    box-shadow: 0 0 10px #0000004d;
+    opacity: 1;
+    transition: 0.4s;
+    pointer-events: inherit;
+  }
+
+  .side-hidden .logo {
+    margin: 19px auto 0 auto;
+    width: 63px;
+    height: 75px;
+  }
+
+  .side-hidden .logo img {
+    width: 100%;
+  }
+
+  .side-hidden .btns {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .side-hidden .btns:nth-of-type(2) {
+    margin-top: 17.5px;
+  }
+
+  .side-hidden .btns:nth-of-type(3) {
+    margin-top: auto;
+  }
+
+  .side-hidden .btns .btn img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+
+  .side-hidden .btns:nth-of-type(2) .btn {
+    margin-bottom: 9px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    &.sale{
+      background: linear-gradient(0deg, #695503 0%, #FFCE00 100%);
+    }
+  }
+
+
+  /* 下部のボタン */
+
+  .side-hidden .btns:nth-of-type(3) .btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+  }
+
+  .btn.sns {
+    background: none;
+    border: none;
+    opacity: 0.7;
+    transition: all 0.4s;
+  }
+
+  .btn.sns img {
+    max-width: 24px;
+  }
+
+  .btn.sns:hover {
+    opacity: 1;
+  }
+
+  .side-hidden .btns:nth-of-type(3) .btn img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .btns-scale {
+    scale: 1.7;
+  }
+
+  .side-hidden .btns:nth-of-type(3) .btn img.el_logout {
+    display: none;
+    height: 21px;
+    width: 21px;
+  }
+
+  .side-hidden .btns:nth-of-type(3) .btn img.el_login {
+    display: none;
+    height: 40px;
+    width: 40px;
+  }
+
+  .side-hidden .btns:nth-of-type(3) .btn img.el_logout.active {
+    display: block;
+  }
+
+  .side-hidden .btns:nth-of-type(3) .btn img.el_login.active {
+    display: block;
+  }
+
+  .side-hidden .btns:nth-of-type(3) .btn:nth-child(2) img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .side-hidden .btns:nth-of-type(3) .btn:last-child.active {
+    background: linear-gradient(180deg, #fa9622 0%, #983a00 100%);
+  }
+
+  .side-footer .logout {
+    background: linear-gradient(180deg, #fa9622 0%, #983a00 100%);
+  }
+
+  .side-hidden .sb-btn {
+    rotate: 180deg;
+  }
+
+  #menu-open:checked~.side {
+    display: flex;
+    opacity: 1;
+    pointer-events: inherit;
+  }
+
+  #menu-open:checked~.side-hidden {
+    display: flex;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  #menu-open:checked~.sb-btn {
+    display: none;
+  }
+
+  .side-header {
+    margin-top: 40px;
+  }
+
+  .side-header .text {
+    font-size: var(--font-size-xxxxl);
+    font-weight: 700;
+    line-height: 14px;
+    color: var(--oslo-gray);
+    letter-spacing: 2.8px;
+    white-space: nowrap;
+  }
+
+  .side-content {
+    display: flex;
+    flex-flow: column;
+    gap: 8px;
+    margin-top: 16px;
+  }
+
+  .side-content .row {
+    width: 100%;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 8px;
+    background-color: var(--bunker-2);
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .side-content .row.active {
+    background: rgb(9, 43, 96);
+    background: linear-gradient(0deg, rgba(9, 43, 96, 1) 0%, rgba(0, 95, 214, 1) 100%);
+    text-shadow: 0px 1px 10px var(--button-text-shadow-color);
+  }
+
+  .side-content .row.active .text {
+    color: #fff;
+  }
+
+  .category .btn {
+    background-color: var(--bunker-2);
+    border-radius: 4px;
+    border: none;
+  }
+
+  .side-content .row .icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .side-content .row .icon img {
+    width: 100%;
+  }
+
+  .side-content .row .text {
+    font-size: var(--font-size-xxl);
+    font-weight: 700;
+    line-height: 16px;
+    // color: var(--oslo-gray);
+    color: #fff;
+    letter-spacing: 0.32px;
+    white-space: nowrap;
+  }
+
+  .side-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: auto;
+  }
+
+  .side-footer .large-btn {
+    width: 100%;
+    box-shadow: 0 2px 6px #00000065;
+    text-decoration: none;
+  }
+
+  .side-footer .large-btn {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    line-height: 16px;
+    color: var(--white);
+    letter-spacing: 0.8px;
+  }
+
+  .side-footer .text {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    line-height: 16px;
+    color: var(--white);
+    letter-spacing: 0.8px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 85%;
+    margin: 0 auto;
+    &.f9 {
+      font-size: 9px;
+    }
+  }
+
+  .side-footer .text span {
+    display: inline-block;
+    width: 94px;
+  }
+
+  .side-footer .select-language {
+    position: relative;
+    right: -30%;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid white;
+  }
+
+  .large-btn_wrapper {
+    position: relative;
+  }
+
+  .side .select-language_target {
+    transition: all 0.4s;
+    transform: translateY(0);
+    opacity: 1;
+    display: block;
+    position: absolute;
+    z-index: 2;
+    bottom: -95%;
+    width: 100%;
+    height: 100%;
+    width: 85%;
+    left: 50%;
+    transform: translate(-50%, 0);
+  }
+  @media screen and (max-width: 980px) {
+    .side-hidden{
+      display: none;
+    }
+  }
+}

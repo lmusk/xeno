@@ -1,0 +1,16 @@
+{
+  "title": "Not enough market money.",
+  "buy_text": "Payment",
+  "epoch_point": "Shortage",
+  "confirm": "[en]足りないマーケットマネーを購入しますか？",
+  "question": "Do you want to buy missing market money?",
+  "paymentMethod": "Payment Method",
+  "alert": "Please note that this action cannot be canceled, \nand refunds/returns are not accepted.",
+  "btnPaymentMethod": "Buy",
+  "btn_buy": "Buy",
+  "btn_cancel": "Cancel",
+  "payment_method_credit_card": "Credit Card",
+  "payment_method_bsc_busd": "BSC (BUSD)",
+  "payment_method_bsc_usdt": "BSC (USDT)",
+  "payment_method_eth_usdt": "ETH (USDT)"
+}

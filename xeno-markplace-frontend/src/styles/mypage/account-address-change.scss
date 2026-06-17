@@ -1,0 +1,44 @@
+.wallet-address-change {
+    .modal{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .dialog.m {
+        width: 90%;
+        max-width: 530px;
+    }
+    .area{
+        border: solid 1px white;
+        padding: 15px;
+        border-radius: 5px;
+        line-height: 20px !important;
+    }
+    .area-first{
+        background-color: #5b5c5c;
+    }
+    .dialog-content {
+        gap: 45px;
+    }
+    .dialog-footer{
+        margin-top: 20px;
+    }
+    .dialog-row{
+        gap: 40px;
+        justify-content: center;
+    }
+    .btn-ripple{
+        width: 30%;
+        padding: 0% !important;
+    }
+    @media screen and (max-width: 575px) {
+        .btn-ripple{
+            width: 50%;
+            padding: 0% !important;
+        }
+        .dialog-row{
+            margin-bottom: 20px;
+        }
+    }
+}

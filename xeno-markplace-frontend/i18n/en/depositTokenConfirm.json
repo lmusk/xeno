@@ -1,0 +1,12 @@
+{
+  "title": "Payment confirmation",
+  "network": "Blockchain:",
+  "sourceAddress": "Deposit source address:",
+  "question": "Deposit Are you really sure?",
+  "PDC1": "[en]この操作は取り消すことが出来ません。",
+  "PDC2": "[en]入金した通貨は、自動的にゲーム内ポイントに変換され、",
+  "PDC3": "[en]出金することが出来なくなります。",
+  "PDC4": "[en]返金は受け付けておりません",
+  "cancel": "Cancel",
+  "confirm": "Confirm"
+}

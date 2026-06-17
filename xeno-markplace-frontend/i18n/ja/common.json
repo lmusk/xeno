@@ -1,0 +1,11 @@
+{
+  "walletAddressChanged": "マイページに登録しているウォレットアドレスで接続してください。",
+  "walletAddressNeedRegister": "[JP]WalletAddress need register.",
+  "category": "CATEGORY LIST",
+  "close": "OK",
+  "success": "成功",
+  "error": "失敗",
+  "paymentCardInfoRequired": "[JP]Please fill in all the information",
+  "page_404_title": "このページは存在しません。",
+  "page_404_link": "TOPページへ戻る"
+}

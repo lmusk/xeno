@@ -1,0 +1,2127 @@
+openapi: 3.0.3
+info:
+  title: XENO Portal API
+  description: XENO Portal API
+  version: 0.0.5
+externalDocs:
+  description: Portal-機能一覧_r01.xlsx
+  url: >-
+    https://docs.google.com/spreadsheets/d/1uLBq345ldiSsYJLNnMDDGX4IUB3jcvcn/edit#gid=1295536472
+servers:
+  - url: http://127.0.0.1:8000/api/v1
+tags:
+  - name: User Auth
+  - name: User Me
+  - name: User NFT
+  - name: User Market
+  - name: User Token
+  - name: NFT
+  - name: Market
+  - name: Market NFT Search
+    externalDocs:
+      description: MarketPlace画面-R004
+      url: >-
+        https://docs.google.com/spreadsheets/d/15pU0cjDTYm4e_vohLUbDR72gWcQzBnE4/edit#gid=1314006511
+
+paths:
+  /users/auth/email_verification:
+    post:
+      tags:
+        - User Auth
+      summary: emailログイン用の認証コード送信
+      description: |-
+        emailログイン用の認証コードを送信します。
+      operationId: emailVerification
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+                country_code:
+                  type: string
+                  example: JP
+              required:
+                - email
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+                country_code:
+                  type: string
+                  example: JP
+              required:
+                - email
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  auth_token:
+                    type: string
+                    example: xxxxxxxxxxxxxxxxxxxx
+                  user:
+                    $ref: '#/components/schemas/User'
+        '400':
+          description: failed
+  /users/auth/login/email:
+    post:
+      tags:
+        - User Auth
+      summary: ログイン
+      description: |-
+        emailログイン用の認証コードを返します。
+      operationId: emailLogin
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+                verification_code:
+                  type: string
+                  example: ABCDEF
+              required:
+                - email
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+                verification_code:
+                  type: string
+                  example: ABCDEF
+              required:
+                - email
+                - verification_code
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  auth_token:
+                    type: string
+                    example: xxxxxxxxxxxxxxxxxxxx
+                  user:
+                    $ref: '#/components/schemas/User'
+        '400':
+          description: failed
+  /users/auth/wallet_address_verification:
+    post:
+      tags:
+        - User Auth
+      summary: wallet-addressログイン用の認証コード送信
+      description: wallet-addressログイン用の認証コードを送信します。
+      operationId: walletAddressVerification
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                wallet_address:
+                  type: string
+                  example: "0xab77357342Cd39Dc135d68c5d8C826B5935Ddb16"
+              required:
+                - wallet_address
+          application/json:
+            schema:
+              type: object
+              properties:
+                wallet_address:
+                  type: string
+                  example: "0xab77357342Cd39Dc135d68c5d8C826B5935Ddb16"
+              required:
+                - wallet_address
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  verification_code:
+                    type: string
+                    example: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZWY0Yjk4NWE4MDE3NDg1NWJmOGIwNjJiYzgzYmM5ZGQiLCJleHAiOjE2NzgwNTExODZ9.oqc2JdZsRdj8a1jEtVXS-71gWL2sz4VpDeuiindX_y0"
+        '400':
+          description: failed
+  /users/auth/login/wallet_address:
+    post:
+      tags:
+        - User Auth
+      summary: ログイン
+      description: |-
+        wallet_addressでログインします。<br>
+        登録されているwallet_addressが存在しない場合は、新規でユーザーを作成してログイン状態にします。
+      operationId: walletLogin
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                wallet_address:
+                  type: string
+                  example: "0x0123456789abcdef0123456789abcdef0123456789abcdef"
+                signature:
+                  type: string
+                  example: "0x85bf20e16a9c3c61f7f47ce736f3254c7ded705a3de1ad6f6e13c523ac8231b31d4dbfda3752e8877cae13db0416375b7be954d09ec3d5294ab9e77e09e3f3a71b"
+              required:
+                - wallet_address
+                - verification_code
+                - signature
+          application/json:
+            schema:
+              type: object
+              properties:
+                wallet_address:
+                  type: string
+                  example: "0x0123456789abcdef0123456789abcdef0123456789abcdef"
+                signature:
+                  type: string
+                  example: "0x85bf20e16a9c3c61f7f47ce736f3254c7ded705a3de1ad6f6e13c523ac8231b31d4dbfda3752e8877cae13db0416375b7be954d09ec3d5294ab9e77e09e3f3a71b"
+              required:
+                - wallet_address
+                - verification_code
+                - signature
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  auth_token:
+                    type: string
+                    example: xxxxxxxxxxxxxxxxxxxx
+                  user:
+                    $ref: '#/components/schemas/User'
+        '400':
+          description: failed
+  /users/auth/signup/email_verification:
+    post:
+      tags:
+        - User Auth
+      summary: emailサインアップ用の認証コード送信
+      description: |-
+        emailサインアップ用の認証コードを送信します。
+      operationId: emailSignupVerification
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+                country_code:
+                  type: string
+                  example: JP
+              required:
+                - email
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+                country_code:
+                  type: string
+                  example: JP
+              required:
+                - email
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  verification_code:
+                    type: string
+                    example: "ABCDEF"
+        '400':
+          description: failed
+  /users/auth/signup/email:
+    post:
+      tags:
+        - User Auth
+      summary: アカウント登録
+      description: |-
+        emailでアカウントを登録します。\
+        `/users/auth/signup/email_verification`で取得した`verification_code`をパラメータに設定します。
+      operationId: emailSignup
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+                verification_code:
+                  type: string
+                  example: ABCDEF
+                country_code:
+                  type: string
+                  example: JP
+              required:
+                - email
+                - verification_code
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+                verification_code:
+                  type: string
+                  example: ABCDEF
+                country_code:
+                  type: string
+                  example: JP
+              required:
+                - email
+                - verification_code
+      responses:
+        '202':
+          description: Successful operation
+        '400':
+          description: failed
+  /users/me:
+    get:
+      tags:
+        - User Me
+      summary: ユーザー情報取得
+      description: ユーザー情報取得
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+        '400':
+          description: failed
+  /users/me/wallet_address_verification:
+    post:
+      tags:
+        - User Me
+      summary: Wallet addressアップデート用の認証コード送信
+      description: Wallet addressアップデート用の認証コードを送信します。
+      security:
+        - bearerAuth: []
+      operationId: updateWalletAddressVerification
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                wallet_address:
+                  type: string
+                  example: "0xab77357342Cd39Dc135d68c5d8C826B5935Ddb16"
+              required:
+                - wallet_address
+          application/json:
+            schema:
+              type: object
+              properties:
+                wallet_address:
+                  type: string
+                  example: "0xab77357342Cd39Dc135d68c5d8C826B5935Ddb16"
+              required:
+                - wallet_address
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  verification_code:
+                    type: string
+                    example: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZWY0Yjk4NWE4MDE3NDg1NWJmOGIwNjJiYzgzYmM5ZGQiLCJleHAiOjE2NzgwNTExODZ9.oqc2JdZsRdj8a1jEtVXS-71gWL2sz4VpDeuiindX_y0"
+        '400':
+          description: failed
+  /users/me/wallet_address:
+    put:
+      tags:
+        - User Me
+      summary: Wallet addressアップデート
+      description: |
+      security:
+        - bearerAuth: []
+      operationId: walletAddressUpdate
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                wallet_address:
+                  type: string
+                  example: "0x0123456789abcdef0123456789abcdef0123456789abcdef"
+                signature:
+                  type: string
+                  example: "0x85bf20e16a9c3c61f7f47ce736f3254c7ded705a3de1ad6f6e13c523ac8231b31d4dbfda3752e8877cae13db0416375b7be954d09ec3d5294ab9e77e09e3f3a71b"
+              required:
+                - wallet_address
+                - signature
+          application/json:
+            schema:
+              type: object
+              properties:
+                wallet_address:
+                  type: string
+                  example: "0x0123456789abcdef0123456789abcdef0123456789abcdef"
+                signature:
+                  type: string
+                  example: "0x85bf20e16a9c3c61f7f47ce736f3254c7ded705a3de1ad6f6e13c523ac8231b31d4dbfda3752e8877cae13db0416375b7be954d09ec3d5294ab9e77e09e3f3a71b"
+              required:
+                - wallet_address
+                - verification_code
+                - signature
+      responses:
+        '202':
+          description: Successful operation
+        '400':
+          description: failed
+  /users/me/email_verification:
+    post:
+      tags:
+        - User Me
+      summary: emailアップデート用の認証コード送信
+      description: |-
+        emailアップデート用の認証コードを送信します。
+      security:
+        - bearerAuth: []
+      operationId: emailUpdateVerification
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+              required:
+                - email
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+              required:
+                - email
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  auth_token:
+                    type: string
+                    example: xxxxxxxxxxxxxxxxxxxx
+        '400':
+          description: failed
+  /users/me/email:
+    put:
+      tags:
+        - User Me
+      summary: emailのアップデート
+      description: emailのアップデート
+      security:
+        - bearerAuth: []
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+                verification_code:
+                  type: string
+                  example: ABCDEF
+              required:
+                - email
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: xeno@localhost
+                verification_code:
+                  type: string
+                  example: ABCDEF
+              required:
+                - email
+                - verification_code
+      responses:
+        '202':
+          description: Successful operation
+        '400':
+          description: Failed
+  /users/nfts:
+    get:
+      tags:
+        - User NFT
+      summary: 保有NFT一覧の取得
+      description: 保有NFT一覧の取得
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: nft_type
+          in: query
+          schema:
+            type: string
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/PageSize"
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/Paginate'
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/NftListItem'
+        '400':
+          description: failed
+  /users/nfts/{id}:
+    get:
+      tags:
+        - User NFT
+      summary: 保有NFTの詳細
+      description: 保有しているNFTの詳細を取得します。
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: query
+          schema:
+            type: integer
+          required: true
+          description: NFT ID
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NFTDetail'
+        '400':
+          description: failed
+  /markets/nfts/characters:
+    get:
+      tags:
+        - Market NFT Search
+      summary: NFTタイプ別 出品中NFT一覧の取得 (CHARCTER)
+      description: NFTタイプ別 出品中NFT一覧の取得 (CHARCTER)
+      parameters:
+        - $ref: "#/components/parameters/PriceMin"
+        - $ref: "#/components/parameters/PriceMax"
+        - $ref: "#/components/parameters/Class"
+        - $ref: "#/components/parameters/LevelMin"
+        - $ref: "#/components/parameters/Rarity"
+        - $ref: "#/components/parameters/RankMin"
+        - $ref: "#/components/parameters/RankMax"
+        - $ref: "#/components/parameters/PassiveSkills"
+        - $ref: "#/components/parameters/SpecialSkills"
+        - $ref: "#/components/parameters/HpMin"
+        - $ref: "#/components/parameters/HpMax"
+        - $ref: "#/components/parameters/AtackMin"
+        - $ref: "#/components/parameters/AtackMax"
+        - $ref: "#/components/parameters/SpeedMin"
+        - $ref: "#/components/parameters/SpeedMax"
+        - $ref: "#/components/parameters/EarnMin"
+        - $ref: "#/components/parameters/EarnMax"
+        - $ref: "#/components/parameters/RemainEarnMin"
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/PageSize"
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/Paginate'
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/NftListItem'
+        '400':
+          description: failed
+  /markets/nfts/weapons:
+    get:
+      tags:
+        - Market NFT Search
+      summary: NFTタイプ別 出品中NFT一覧の取得 (WEAPON)
+      description: NFTタイプ別 出品中NFT一覧の取得 (WEAPON)
+      parameters:
+        - $ref: "#/components/parameters/PriceMin"
+        - $ref: "#/components/parameters/PriceMax"
+        - $ref: "#/components/parameters/Class"
+        - $ref: "#/components/parameters/LevelMin"
+        - $ref: "#/components/parameters/Rarity"
+        - $ref: "#/components/parameters/Series"
+        - $ref: "#/components/parameters/SkillCards"
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/PageSize"
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/Paginate'
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/NftListItem'
+        '400':
+          description: failed
+  /markets/nfts/charms:
+    get:
+      tags:
+        - Market NFT Search
+      summary: NFTタイプ別 出品中NFT一覧の取得 (CHARM)
+      description: NFTタイプ別 出品中NFT一覧の取得 (CHARM)
+      parameters:
+        - $ref: "#/components/parameters/PriceMin"
+        - $ref: "#/components/parameters/PriceMax"
+        - $ref: "#/components/parameters/LevelMin"
+        - $ref: "#/components/parameters/Rarity"
+        - $ref: "#/components/parameters/Parts"
+        - $ref: "#/components/parameters/Series"
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/PageSize"
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/Paginate'
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/NftListItem'
+        '400':
+          description: failed
+  # /markets/nfts/nft-arts:
+  #   get:
+  #     tags:
+  #       - Market NFT Search
+  #     summary: NFTタイプ別 出品中NFT一覧の取得 (NFT-ART)
+  #     description: NFTタイプ別 出品中NFT一覧の取得 (NFT-ART)
+  #     parameters:
+  #       - $ref: "#/components/parameters/PriceMin"
+  #       - $ref: "#/components/parameters/PriceMax"
+  #       - $ref: "#/components/parameters/Rarity"
+  #       - $ref: "#/components/parameters/ColorHead"
+  #       - $ref: "#/components/parameters/ColorFace"
+  #       - $ref: "#/components/parameters/ColorEye"
+  #       - $ref: "#/components/parameters/Page"
+  #       - $ref: "#/components/parameters/PageSize"
+  #     responses:
+  #       '200':
+  #         description: Successful operation
+  #         content:
+  #           application/json:
+  #             schema:
+  #               allOf:
+  #                 - $ref: '#/components/schemas/Paginate'
+  #               properties:
+  #                 data:
+  #                   type: array
+  #                   items:
+  #                     $ref: '#/components/schemas/NftListItem'
+  #       '400':
+  #         description: failed
+  # /markets/nfts/skins:
+  #   get:
+  #     tags:
+  #       - Market NFT Search
+  #     summary: NFTタイプ別 出品中NFT一覧の取得 (SKIN)
+  #     description: NFTタイプ別 出品中NFT一覧の取得 (SKIN)
+  #     parameters:
+  #       - $ref: "#/components/parameters/PriceMin"
+  #       - $ref: "#/components/parameters/PriceMax"
+  #       - $ref: "#/components/parameters/Class"
+  #       - $ref: "#/components/parameters/Page"
+  #       - $ref: "#/components/parameters/PageSize"
+  #     responses:
+  #       '200':
+  #         description: Successful operation
+  #         content:
+  #           application/json:
+  #             schema:
+  #               allOf:
+  #                 - $ref: '#/components/schemas/Paginate'
+  #               properties:
+  #                 data:
+  #                   type: array
+  #                   items:
+  #                     $ref: '#/components/schemas/NftListItem'
+  #       '400':
+  #         description: failed
+  /users/nfts/transactions:
+    get:
+      tags:
+        - User NFT
+      summary: ブロックチェーンからのNFT入出金履歴一覧
+      description: ブロックチェーンからのNFT入出金履歴一覧
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: division
+          in: query
+          description: "['DEPOSIT', 'WITHDRAW']"
+          example: DEPOSIT
+          schema:
+            type: string
+        - $ref: "#/components/parameters/From"
+        - $ref: "#/components/parameters/To"
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/PageSize"
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/Paginate'
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/NFTTransactionItem'
+        '400':
+          description: failed
+  /users/nfts/transactions/{id}:
+    get:
+      tags:
+        - User NFT
+      summary: ブロックチェーンからのNFT入出金詳細
+      description: ブロックチェーンからのNFT入出金詳細
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          description: NFT入出金ID
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NFTTransaction'
+        '400':
+          description: failed
+  /users/nfts/quantities:
+    get:
+      tags:
+        - User NFT
+      summary: NFTタイプ毎の合計
+      description: NFTタイプ毎の合計
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: successful operation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NFTQuantity'
+              example:
+                {
+                  "data": [
+                    {
+                      "nft_type_id": 1,
+                      "nft_type_code": "CHARACTER",
+                      "quantity": 30
+                    },
+                    {
+                      "nft_type_id": 2,
+                      "nft_type_code": "WEAPON",
+                      "quantity": 12
+                    },
+                    {
+                      "nft_type_id": 3,
+                      "nft_type_code": "CHARM",
+                      "quantity": 3
+                    },
+                    {
+                      "nft_type_id": 4,
+                      "nft_type_code": "SKIN",
+                      "quantity": 50
+                    },
+                    {
+                      "nft_type_id": 5,
+                      "nft_type_code": "NFT-ART",
+                      "quantity": 15
+                    },
+                    {
+                      "nft_type_id": 6,
+                      "nft_type_code": "NFT-BOX",
+                      "quantity": 100
+                    },
+                  ]
+                }
+        '400':
+          description: failed
+  /users/nfts/sale_purchase_histories:
+    get:
+      tags:
+        - User NFT
+      summary: 初期NFTセール購入履歴一覧取得
+      description: 初期NFTセール購入履歴一覧取得
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/PageSize"
+      responses:
+        '200':
+          description: successful operation
+          content:
+            application/json:
+              example:
+                {
+                  "total": 5,
+                  "page": 2,
+                  "total_pages": 3,
+                  "page_size": 2,
+                  "data": [
+                      {
+                          "id": 3,
+                          "sale_name": "1st NFT Auction",
+                          "amount": 0.0001,
+                          "purchase_time": "2022-10-05T14:56:16+09:00",
+                          "token_code": "BUSD",
+                          "status": "SUCCESS",
+                          "payment_method": "CRYPTO",
+                          "tx_hash": "0x3ece0d1ff38cfbba5499e66e327a8a07a259d348ed724e31cd9576c9bf59b7e8"
+                      },
+                      {
+                          "id": 2,
+                          "sale_name": "1st NFT Auction",
+                          "amount": 1.5,
+                          "purchase_time": "2022-09-30T22:07:26+09:00",
+                          "token_code": "BUSD",
+                          "status": "SUCCESS",
+                          "payment_method": "CRYPTO",
+                          "tx_hash": "0x9b4541540c0cf18ccaa77e8a2b1a90f21d0fdb53d9e260b2a5ef20cfa42a94a1"
+                      }
+                  ]
+                }
+        '400':
+          description: failed
+          
+  /users/markets/transactions:
+    get:
+      tags:
+        - User Market
+      summary: NFTマーケット売買履歴一覧
+      description: NFTマーケット売買履歴一覧
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: division
+          in: query
+          description: "['buy', 'sell']"
+          example: buy
+          schema:
+            type: string
+        - $ref: "#/components/parameters/From"
+        - $ref: "#/components/parameters/To"
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/PageSize"
+      responses:
+        '200':
+          description: successful operation
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/Paginate'
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/UserMarketNFTTransactionItem'
+        '400':
+          description: failed
+  # /users/markets/transactions/{id}:
+  #   get:
+  #     tags:
+  #       - User Market
+  #     summary: NFTマーケット売買履歴詳細
+  #     description: NFTマーケット売買履歴詳細
+  #     security:
+  #       - bearerAuth: []
+  #     parameters:
+  #       - name: id
+  #         in: path
+  #         description: NFT入出金ID
+  #         required: true
+  #         schema:
+  #           type: string
+  #     responses:
+  #       '200':
+  #         description: successful operation
+  #         content:
+  #           application/json:
+  #             schema:
+  #               $ref: '#/components/schemas/UserMarketNFTTransactionItem'
+  #       '400':
+  #         description: failed
+  /users/tokens:
+    get:
+      tags:
+        - User Token
+      summary: ユーザー保有トークン一覧取得
+      description: ユーザー保有トークン一覧取得
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: successful operation
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Token'
+                example: [
+                  {
+                      "id": 1,
+                      "token_code": "GXE",
+                      "amount": 0.0,
+                      "withdrawable_amount": 0.0
+                  },
+                  {
+                      "id": 2,
+                      "token_code": "UXE",
+                      "amount": 901.98,
+                      "withdrawable_amount": 901.98
+                  },
+                  {
+                      "id": 4,
+                      "token_code": "EPOp",
+                      "amount": 4890.6,
+                      "withdrawable_amount": 4887.3
+                  }
+                ]
+        '400':
+          description: failed
+  /users/tokens/withdraw:
+    post:
+      tags:
+        - User Token
+      summary: トークン出金
+      description: トークン出金
+      security:
+        - bearerAuth: []
+      requestBody:
+        $ref: '#/components/requestBodies/TokenWithdraw'
+      responses:
+        '202':
+          description: Successful operation
+        '400':
+          description: failed
+    delete:
+      tags:
+        - User Token
+      summary: トークン出金キャンセル
+      description: トークン出金キャンセル
+      security:
+        - bearerAuth: []
+      responses:
+        '202':
+          description: Successful operation
+        '400':
+          description: failed
+  /users/tokens/transactions:
+    get:
+      tags:
+        - User Token
+      summary: トークン入出金履歴
+      description: トークン入出金履歴
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: division
+          in: query
+          description: "['DEPOSIT', 'WITHDRAW']"
+          example: DEPOSIT
+          schema:
+            type: string
+        - $ref: "#/components/parameters/From"
+        - $ref: "#/components/parameters/To"
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/PageSize"
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/Paginate'
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/UserTokenTransactionItem'
+        '400':
+          description: failed
+  /nfts/{nft_id}:
+    get:
+      tags:
+        - NFT
+      summary: NFT詳細情報取得
+      description: NFT詳細情報取得
+      parameters:
+        - name: nft_id
+          in: path
+          description: NFT ID
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NFTDetail'
+        '404':
+          description: not found
+  /nfts/{nft_id}/buy:
+    post:
+      tags:
+        - NFT
+      summary: NFT購入
+      description: NFT購入
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: nft_id
+          in: path
+          description: NFT ID
+          required: true
+          schema:
+            type: string
+      requestBody:
+        $ref: '#/components/requestBodies/NFTBuy'      
+      responses:
+        '201':
+          description: Successful operation
+        '400':
+          description: error
+  /nfts/nft_types:
+    get:
+      tags:
+        - NFT
+      summary: NFTタイプマスターデータ取得
+      description: NFTタイプマスターデータ取得
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                properties:
+                  data:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        nft_type_id:
+                          type: integer
+                          example: 1
+                        nft_type_code:
+                          type: string
+                example:
+                  {
+                    data: [
+                      {
+                        nft_type_id: 1,
+                        nft_type_code: "CHARACTER",
+                      },
+                      {
+                        nft_type_id: 2,
+                        nft_type_code: "WEAPON",
+                      },
+                      {
+                        nft_type_id: 3,
+                        nft_type_code: "CHARM",
+                      },
+                      {
+                        nft_type_id: 4,
+                        nft_type_code: "SKIN",
+                      },
+                      {
+                        nft_type_id: 5,
+                        nft_type_code: "NFT-ART",
+                      },
+                      {
+                        nft_type_id: 6,
+                        nft_type_code: "NFT-BOX",
+                      },
+                    ]
+                  }
+        '400':
+          description: error
+  /markets/nfts:
+    get:
+      tags:
+        - Market
+      summary: 出品中NFT一覧取得
+      description: 出品中NFT一覧取得
+      parameters:
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/PageSize"
+        - name: nft_type_id
+          in: query
+          description: NFT Type ID
+          required: false
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/Paginate'
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/MarketNFTItem'
+        '400':
+          description: error
+  /markets/nfts/{id}:
+    get:
+      tags:
+        - Market
+      summary: 出品中のNFT詳細情報取得
+      description: 出品中のNFT詳細情報を取得します。
+      parameters:
+        - name: id
+          in: path
+          description: NFT ID
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NFTDetail'
+        '400':
+          description: error
+  /markets/nfts/{nft_id}/sell:
+    post:
+      tags:
+        - Market
+      summary: NFT出品
+      description: NFT出品
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: nft_id
+          in: path
+          description: NFT ID
+          required: true
+          schema:
+            type: string
+      requestBody:
+        $ref: '#/components/requestBodies/MarketNFTSell' 
+      responses:
+        '201':
+          description: Successful operation
+        '400':
+          description: error
+    put:
+      tags:
+        - Market
+      summary: NFT出品情報変更
+      description: NFT出品情変更
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: nft_id
+          in: path
+          description: NFT ID
+          required: true
+          schema:
+            type: string
+      requestBody:
+        $ref: '#/components/requestBodies/MarketNFTSell' 
+      responses:
+        '204':
+          description: Successful operation
+        '400':
+          description: error
+    delete:
+      tags:
+        - Market
+      summary: NFT出品取消
+      description: 出品取消
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: nft_id
+          in: path
+          description: NFT ID
+          required: true
+          schema:
+            type: string
+        - name: user_id
+          in: query
+          description: ユーザーID
+          required: true
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Successful operation
+        '400':
+          description: error
+  /markets/nft/{nft_id}/buy:
+    post:
+      tags:
+        - Market
+      summary: NFT購入
+      description: NFT購入
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: nft_id
+          in: path
+          description: NFT ID
+          required: true
+          schema:
+            type: string
+      requestBody:
+        $ref: '#/components/requestBodies/MarketNFTBuy'
+      responses:
+        '201':
+          description: Successful operation
+        '400':
+          description: error
+  /payments/payment:
+    post:
+      tags:
+        - Payment
+      summary: 決済登録
+      description: 決済登録
+      security:
+        - bearerAuth: []
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                point:
+                  type: number
+                  example: 5000
+                token_id:
+                  type: integer
+                  example: 3
+                  description: 1:GXE 2:UXE 3:BUSD
+                amount:
+                  type: number
+                  example: 5000
+                  description: ユーザーに表示した金額
+              required:
+                - point
+                - token_id
+                - amount
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: string
+                    example: o_b0DvI6QrQ6KplELg20XMZA
+                  access_id:
+                    type: string
+                    example: a_DR25nmQsTUCh8nYaTUl2tQ
+                  point:
+                    type: number
+                    example: 5000
+                  token_id:
+                    type: integer
+                    example: 3
+                    description: 1:GXE 2:UXE 3:BUSD
+                  amount:
+                    type: number
+                    example: 5000
+                    description: ユーザーに表示した金額
+        '400':
+          description: error
+    put:
+      tags:
+        - Payment
+      summary: 決済実行
+      description: 決済実行
+      security:
+        - bearerAuth: []
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                id:
+                  type: string
+                  example: o_921SwD-UREyda3s7oYXAMw
+                access_id:
+                  type: string
+                  example: a_DR25nmQsTUCh8nYaTUl2tQ
+                card_id:
+                  type: string
+                  description: 登録済みカードID ※card_tokenがない場合は必須
+                  example: "[登録済みカードID ※card_tokenがない場合は必須]"
+                card_token:
+                  type: string
+                  description: card_idがない場合は必須
+                  example: "[card_idがない場合は必須]"
+                succeeded_uri:
+                  type: string
+                  example: "https://market.project-xeno.com/[Payment Succeeded PATH]"
+                  description: 決済成功時に表するWEB画面URI
+                failed_uri:
+                  type: string
+                  example: "https://market.project-xeno.com/[Payment Failed PATH]"
+                  description: 決済失敗時に表するWEB画面URI
+              required:
+                - id
+                - access_id                
+                - succeeded_uri
+                - failed_uri
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  redirect_uri:
+                    type: string
+                    example: https://~~~~~~~/
+                    description: 3DSによる認証が必要な場合は、3DSのURL。3DSが必要ない場合は、`succeeded_uri`または、`failed_uri`が設定されます。
+        '400':
+          description: error
+  /payments/cards:
+    post:
+      tags:
+        - Payment
+      summary: カード登録
+      description: カード登録
+      security:
+        - bearerAuth: []
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                card_token:
+                  type: string
+                  example: "63333331623162616662366366376134643732613234666432666464343236323633383838346166633337323532386635653435343332653564626532366465"
+                default:
+                  type: boolean
+                  example: true
+                  description: デフォルトのカードにする場合はtrue
+              required:
+                - card_token
+                - default
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                example: {
+                    "card_id": "cs_6pZ2hIzuS62BbalGxog9hg",
+                    "default": true,
+                    "card_no": "************5000",
+                    "expire": "2411",
+                    "holder_name": "test",
+                    "type": "0",
+                    "created": "2023/03/20 09:02:41.381",
+                    "updated": "2023/03/20 09:02:41.381"
+                }
+        '400':
+          description: error
+    get:
+      tags:
+        - Payment
+      summary: カード一覧取得
+      description: カード一覧取得
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                example: [
+                  {
+                      "card_id": "cs_2gmNacgZT4unbaM_6KBBiQ",
+                      "default": true,
+                      "card_no": "************5000",
+                      "expire": "2411",
+                      "holder_name": "test",
+                      "type": "0",
+                      "created": "2023/03/20 08:44:57.733",
+                      "updated": "2023/03/20 08:45:24.981"
+                  }
+                ]
+        '400':
+          description: error
+  /payments/cards/{card_id}:
+    delete:
+      tags:
+        - Payment
+      summary: カード削除
+      description: カード削除
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: card_id
+          in: path
+          description: カードID
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                type: object
+                example: {
+                  "card_id": "cs_xAmcF5X_SyWwV1Mar_Vxzw"
+                }
+        '400':
+          description: error
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Paginate:
+      type: object
+      properties:
+        total:
+          type: number
+          example: 123
+          description: 全ての件数
+        page:
+          type: number
+          example: 3
+          description: 現在のページ番号
+        total_pages:
+          type: number
+          example: 10
+        page_size:
+          type: number
+          example: 100
+    UserBase:
+      type: object
+      properties:
+        wallet_address:
+          type: string
+          example: "0xab77357342Cd39Dc135d68c5d8C826B5935Ddb16"
+        name:
+          type: string
+          example: username
+        email:
+          type: string
+          example: xeno@localhost
+        login_enabled:
+          type: boolean
+          example: true
+          description: ログイン可否
+        withdraw_enabled:
+          example: true
+          description: 出金可否
+        user_status:
+          type: string
+          description: ステータス
+          example: active
+    User:
+      type: object
+      allOf:
+        - $ref: '#/components/schemas/UserBase'
+      properties:
+        id:
+          type: string
+          example: "2732e5ff218e4bdf919f1bcd53afdadf"
+        gxe_partner:
+          type: boolean
+          example: false
+        official_user:
+          type: boolean
+          example: false
+    UserMe:
+      type: object
+      properties:
+        wallet_address:
+          type: string
+          example: "0xab77357342Cd39Dc135d68c5d8C826B5935Ddb16"
+        name:
+          type: string
+          example: "name"
+        email:
+          type: string
+          example: xeno@localhost
+        password:
+          type: string
+          example: xxxxxxxxxxxxxx
+    UserMarketNFTTransactionItem:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 10
+        division:
+          type: string
+          description: "['BUY', 'SELL']"
+          example: BUY
+        nft_listing_id:
+          type: integer
+          example: 1234567890
+        nft_id:
+          type: string
+          example: "0x0123456789abcdef123456789abcdef123456789abcdef"
+        nft_type_id:
+          type: integer
+          example: 1
+        reference_id:
+          type: integer
+          example: 123
+        serial_id:
+          type: string
+        description:
+          type: string
+        seller_user_id:
+          type: integer
+          example: 1234
+        buyer_user_id:
+          type: integer
+          example: 1234
+        price:
+          type: number
+          example: 1.1234
+        royalties:
+          type: number
+          example: 0.01
+        trade_fee:
+          type: number
+          example: 0.01
+        is_nft:
+          type: boolean
+          example: true        
+        created_at:
+          type: string
+          example: "2023-01-18T19:59:31.273Z"
+    UserTokenTransactionItem:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 10
+        division:
+          type: string
+          description: "['DEPOSIT', 'WITHDRAW']"
+          example: WITHDRAW
+        token_id:
+          type: integer
+          example: 1
+        acount:
+          type: number
+          example: 1.1234
+        requested_at:
+          type: string
+          example: "2023-01-18T19:59:31.273Z"
+        withdraw_fee:
+          type: number
+          example: 0.1234
+        withdraw_division:
+          type: string
+          example: WITHDRAW
+        status:
+          type: string
+          example: SUCCEEDED
+        created_at:
+          type: string
+          example: "2023-01-18T19:59:31.273Z"
+    Nft:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 10
+        serial:
+          type: string
+          example: "3/100"
+        nft_type_id:
+          type: integer
+          example: 1
+        owner_user_id:
+          type: string
+          example: "c6f0611ba1d84aefbab48a54854ad734"
+        ipfs_image_path:
+          type: string
+          example: http://arweave.xxxxxxxxxx
+        local_image_path:
+          type: string
+          example: http://s3.xxxxxxxxxx
+        status:
+          type: string
+          example: OPEN
+        
+    NFTDetail:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 10
+        serial_id:
+          type: string
+          example: "########"
+        nft_type_id:
+          type: integer
+          example: 1
+        owner_user_id:
+          type: string
+          example: "c6f0611ba1d84aefbab48a54854ad734"
+        ipfs_image_path:
+          type: string
+          example: http://arweave.xxxxxxxxxx
+        local_image_path:
+          type: string
+          example: http://s3.xxxxxxxxxx
+        selling_price:
+          type: number
+          example: 10.0
+        status:
+          type: string
+          example: LISTING
+        is_nft:
+          type: boolean
+          example: true
+        details:
+          type: object
+          example: {
+            charcter: { "...": "..." },
+            wepon: null,
+            charm: null,
+            art: null
+          }
+    NftListItem:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 10
+        name:
+          type: string
+          example: "Name"
+        nft_type_id:
+          type: integer
+          example: 1
+        reference_id:
+          type: integer
+          example: 1234
+        owner_user_id:
+          type: string
+          example: "c6f0611ba1d84aefbab48a54854ad734"
+        ipfs_image_path:
+          type: string
+          example: http://arweave.xxxxxxxxxx/
+        local_image_url1:
+          type: string
+          example: http://xxx.cloudfront.net/xxx
+        local_image_url2:
+          type: string
+          example: http://xxx.cloudfront.net/xxx
+        nft_token_id:
+          type: integer
+          example: 123456
+        status:
+          type: string
+          example: OPEN
+        is_nft:
+          type: boolean
+          description: "ミントするNFTかどうか。nftsテーブルにある場合は true"
+          example: true
+    NFTTransactionItem:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 10
+        division:
+          type: string
+          description: "['DEPOSIT', 'WITHDRAW']"
+          example: DEPOSIT
+        nft_id:
+          type: string
+          example: "0x0123456789abcdef123456789abcdef123456789abcdef"
+        name:
+          type: string
+        description:
+          type: string
+        tx_hash:
+          type: string
+          example: "0x0123456789abcdef123456789abcdef123456789abcdef"
+        status:
+           type: integer
+           example: 1
+        created_at:
+          type: string
+          example: "2023-01-18T19:59:31.273Z"
+    NFTTransaction:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 10
+        division:
+          type: string
+          description: "['DEPOSIT', 'WITHDRAW']"
+          example: DEPOSIT
+        nft_id:
+          type: string
+          example: "0x0123456789abcdef123456789abcdef123456789abcdef"
+        name:
+          type: string
+        description:
+          type: string
+        tx_hash:
+          type: string
+          example: "0x0123456789abcdef123456789abcdef123456789abcdef"
+        status:
+          type: integer
+        created_at:
+          type: string
+          example: "2023-01-18T19:59:31.273Z"
+    NFTQuantity:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              nft_type_id:
+                type: number
+              nft_type_code:
+                type: string
+              quantity:
+                type: number
+    Token:
+      type: object
+      properties:
+        id:
+          type: number
+          example: 1
+        token_code:
+          type: string
+          example: USDT
+        amount:
+          type: number
+          example: 1.2345
+        withdrawable_amount:
+          type: number
+          description: 出金可能額
+          example: 1.1234
+    NFTBuyBody:
+      type: object
+      properties:
+        token_id:
+          type: string
+          example: USDT
+        amount:
+          type: number
+          example: 1.23456
+      required:
+        - token_id
+        - amount
+    MarketNFTItem:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 123456
+        nft_id:
+          type: integer
+          example: 123456789
+        token_id:
+          type: integer
+          example: 1
+        selling_price:
+          type: number
+          example: 1.1234
+        owner_user_id:
+          type: integer
+          example: 123
+        status:
+          type: string
+          example: OPEN
+        created_at:
+          type: string
+          description: 出品日時
+          example: "2023-01-01T09:00:00.000Z"
+        updated_at:
+          type: string
+          description: 情報変更日時
+          example: "2023-01-01T10:00:00.000Z"
+    MarketNFTSellBody:
+      type: object
+      properties:
+        selling_price:
+          type: number
+          example: 1.23456
+      required:
+        - selling_price
+    MarketNFTBuyBody:
+      type: object
+      properties:
+        token_id:
+          type: string
+          example: USDT
+        price:
+          type: number
+          example: 1.23456
+      required:
+        - token_id
+        - price
+    TokenWithdrawBody:
+      type: object
+      properties:
+        network:
+          description: "['bsc', 'eth']"
+          type: string 
+        token_code:
+          type: string
+          example: USDT
+        amount:
+          type: number
+          example: 1.23456
+      required:
+        - network
+        - token_code
+        - amount
+  parameters:
+    From:
+      name: from_date
+      in: query
+      description: FROM日付
+      example: 2023-01-01
+      schema:
+        type: string
+    To:
+      name: to_date
+      in: query
+      description: TO日付
+      example: 2023-01-31
+      schema:
+        type: string
+    Page:
+      name: page
+      schema:
+        type: number
+      in: query
+      description: ページは1から始まります。
+      example: 1
+    PageSize:
+      name: page_size
+      schema:
+        type: number
+      in: query
+      description: 1ページあたりのサイズ
+      example: 100
+
+    # /users/nfts/{nft_type} common
+    PriceMin:
+      name: price_min
+      schema:
+        type: number
+      in: query
+      example: 0
+    PriceMax:
+      name: price_max
+      schema:
+        type: number
+      in: query
+      example: 10.1234
+    Class:
+      name: class
+      schema:
+        type: string
+      in: query
+      description: "{1: 'BRAKER', 2: 'GUARDIAN', 3: 'SAMURAI', 4: 'PHYCHIC', 5: 'NINJA', 6:'GRAPPLER'}"
+      example: 1    
+    LevelMin:
+      name: level_min
+      schema:
+        type: number
+      in: query
+      example: 10
+    Rarity:
+      name: rarity
+      description: Rarity ID
+      schema:
+        type: number
+      in: query
+      example: 1
+    RankMin:
+      name: rank_min
+      schema:
+        type: number
+      in: query
+      example: 1
+    RankMax:
+      name: rank_max
+      schema:
+        type: number
+      in: query
+      example: 10
+    Series:
+      name: series
+      description: Series ID
+      schema:
+        type: number
+      in: query
+      example: 1
+    SkillCards:
+      name: series
+      description: Skill Card ID ※仕様書未確定パラメータ
+      schema:
+        type: number
+      in: query
+      example: 1
+    Parts:
+      name: parts
+      description: Parts ID
+      schema:
+        type: number
+      in: query
+      example: 1
+      
+    # charcter
+    PassiveSkills:
+      name: passive_skills
+      description: Passive Skill IDs
+      schema:
+        type: string
+      in: query
+      example: 1,2,3
+    SpecialSkills:
+      name: special_skills
+      description: Special Skill IDs
+      schema:
+        type: string
+      in: query
+      example: 1,2,3
+    HpMin:
+      name: hp_min
+      schema:
+        type: number
+      in: query
+      example: 1
+    HpMax:
+      name: hp_max
+      schema:
+        type: number
+      in: query
+      example: 100000
+    AtackMin:
+      name: atack_min
+      schema:
+        type: number
+      in: query
+      example: 1
+    AtackMax:
+      name: atack_max
+      schema:
+        type: number
+      in: query
+      example: 100000
+    SpeedMin:
+      name: speed_min
+      schema:
+        type: number
+      in: query
+      example: 1
+    SpeedMax:
+      name: speed_max
+      schema:
+        type: number
+      in: query
+      example: 100000
+    EarnMin:
+      name: earn_min
+      schema:
+        type: number
+      in: query
+      example: 1
+    EarnMax:
+      name: earn_max
+      schema:
+        type: number
+      in: query
+      example: 100000
+    RemainEarnMin:
+      name: remain_earn_min
+      description: EARN最小残量
+      schema:
+        type: integer
+      in: query
+      example: 100
+    ColorHead:
+      name: color_head
+      description: Color ID
+      schema:
+        type: integer
+      in: query
+      example: 1
+    ColorFace:
+      name: color_face
+      description: Color ID
+      schema:
+        type: integer
+      in: query
+      example: 1
+    ColorEye:
+      name: color_eye
+      description: Color ID
+      schema:
+        type: integer
+      in: query
+      example: 1
+    
+  requestBodies:
+    User:
+      content:
+        application/x-www-form-urlencoded:
+          schema:
+            $ref: '#/components/schemas/UserBase'
+        application/json:
+          schema:
+            $ref: '#/components/schemas/UserBase'
+    UserMe:
+      content:
+        application/x-www-form-urlencoded:
+          schema:
+            $ref: '#/components/schemas/UserMe'
+        application/json:
+          schema:
+            $ref: '#/components/schemas/UserMe'
+    NFTBuy:
+      content:
+        application/x-www-form-urlencoded:
+          schema:
+            $ref: '#/components/schemas/NFTBuyBody'
+        application/json:
+          schema:
+            $ref: '#/components/schemas/NFTBuyBody'
+    MarketNFTSell:
+      content:
+        application/x-www-form-urlencoded:
+          schema:
+            $ref: '#/components/schemas/MarketNFTSellBody'
+        application/json:
+          schema:
+            $ref: '#/components/schemas/MarketNFTSellBody'
+    MarketNFTBuy:
+      content:
+        application/x-www-form-urlencoded:
+          schema:
+            $ref: '#/components/schemas/MarketNFTBuyBody'
+        application/json:
+          schema:
+            $ref: '#/components/schemas/MarketNFTBuyBody'
+    TokenWithdraw:
+      content:
+        application/x-www-form-urlencoded:
+          schema:
+            $ref: '#/components/schemas/TokenWithdrawBody'
+        application/json:
+          schema:
+            $ref: '#/components/schemas/TokenWithdrawBody'

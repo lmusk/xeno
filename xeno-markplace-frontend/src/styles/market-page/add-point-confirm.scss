@@ -1,0 +1,342 @@
+.add-point-confirm {
+  .dialog.m {
+    width: 100%;
+    max-width: 600px;
+    min-width:  360px;
+    @media screen and (max-width: 500px) {
+      max-width: 90vw !important;
+      min-width:  fit-content;
+    }
+  }
+
+  .modal-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 330px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .modal-center {
+      height: 140svh;
+      align-items: flex-start;
+      .contact.mt40 {
+        margin-top: 0;
+      }
+    }
+    &.sm_modal .modal-center {
+      height: 100%;
+    }
+  }
+
+  .dialog-text {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 5px auto 5px auto;
+    white-space: nowrap;
+  }
+
+  .addP-cnt {
+    width: 100%;
+    justify-content: flex-start;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-direction: column;
+  }
+
+  .add-picon {
+    width: 14px !important;
+    height: 14px !important;
+  }
+
+  .addP-cnt-center {
+    width: 100%;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .addP-flex-center {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .addP-flex {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .addP-flex.center {
+    justify-content: center;
+  }
+  .addP-flex-text-en {
+    white-space: nowrap;
+  }
+  .addP-text-center {
+    text-align: center;
+    &.f13{
+      font-size: 13px;
+    }
+  }
+
+  .addP-acodion .input-selecter {
+    width: 100%;
+    min-width: 100px;
+  }
+
+  .selecter_header {
+    justify-content: space-around;
+    padding: 0 4px;
+  }
+
+  .addp-card-box {
+    width: 50%;
+  }
+
+  .buy-card-box {
+    width: 50%;
+  }
+
+  .buy-card-img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .addp-buy-text.point_txt {
+    font-size: 24px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .addp-card-box {
+      width: 50%;
+    }
+
+    .addp-buy-text.point_txt {
+      font-size: 22px;
+    }
+  }
+
+  .addp-card-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .addP-first {
+    width: 21%;
+  }
+  .addP-first.m{
+    width: 14%;
+    margin-left: 55px;
+    @media screen and (max-width: 600px) {
+      margin-left: 40px;
+     }
+  }
+  .addP-first.m.en{
+    width: 22%;
+    min-width: fit-content;
+  }
+
+  .addP-secon {
+    width: 5%;
+    margin-right: 20px;
+    text-align: center;
+  }
+
+  .add-p-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .addP-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .plate-info {
+    gap: 25px;
+  }
+
+  .plate-info-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .plate-info-left img {
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .dialog.m.en_modal {
+    width: 470px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .plate-info-left {
+      width: 100%;
+    }
+
+    .plate-info-left img {
+      min-width: 100px;
+    }
+  }
+
+  .addP-acodion {
+    width: 47%;
+  }
+
+  .addP-width {
+    width: 100%;
+  }
+
+  .selecter {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .alert {
+    text-align: center;
+  }
+
+  .dialog-row.center {
+    width: 100%;
+  }
+
+  .dialog-footer .btn {
+    height: 35px;
+    width: fit-content;
+    padding: 0 30px;
+  }
+
+  .dialog-section {
+    gap: 18px;
+  }
+
+  .adp-cener {
+    text-align: center;
+  }
+
+  .adp-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .adp-m-0 {
+    margin: 0% !important;
+  }
+
+  .adp-width {
+    width: 85%;
+  }
+
+  .apc-top {
+    top: -25px !important;
+  }
+
+  .adp-plate {
+    border: 0px solid #141417;
+    border-radius: 8px;
+    display: flex;
+    flex-flow: column;
+    width: 260px;
+    height: auto;
+    max-width: 277px;
+    align-items: center;
+    position: relative;
+    aspect-ratio: 1/1.44;
+    justify-content: space-between;
+    padding: 4px 0px 0;
+    gap: 8px;
+  }
+
+  .sp {
+    display: none;
+  }
+
+  .btm-mm-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+  }
+
+  .btm-mm-icon-en {
+    width: 24px;
+    height: 24px;
+    margin-left: 8px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .dialog.m.en_modal {
+      width: 95%;
+    }
+
+    .addp-buy-text.line_wrap {
+      width: 100%;
+      word-break: break-all;
+      white-space: break-spaces;
+    }
+
+    .dialog-title {
+      font-size: 24px;
+    }
+
+    .addP-cnt {
+      gap: 16px;
+      flex-direction: column;
+    }
+
+    .modal {
+      margin-top: 40px;
+      &.mt40 {
+        margin-top: 40px;
+      }
+    } 
+
+    .addP-width-min {
+      width: 90%;
+    }
+
+    .alert {
+      text-align: center;
+    }
+
+    .addP-acodion {
+      width: 45%;
+      margin-left: 0px;
+    }
+
+    .dialog-row.center {
+      width: 100%;
+      gap: 20px;
+    }
+
+    .dialog.m {
+      width: 100%;
+      max-width: 365px; 
+      margin-top: 0;
+    } 
+    .dialog-footer {
+      margin-bottom: 20px;
+    }
+
+    .sp {
+      display: block;
+    }
+  }
+}

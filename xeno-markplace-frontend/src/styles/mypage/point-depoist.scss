@@ -1,0 +1,81 @@
+.point-depoist{
+  .PDdialog{
+    gap: 65px;
+    width: 530px;
+    background-color: rgb(44, 44, 44);
+    border-radius: 15px;
+    box-shadow: 0px 0px 3px 3px rgb(34 33 33 / 88%);
+  }
+  .PDheader{
+    height: auto;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  .PDheader-title{
+    width: auto !important;
+    line-height: initial !important;
+  }
+  .PDpoint-content{
+    width: 70%;
+  }
+  .PDsection{
+    width: 85%;
+  }
+  .PDrow{
+    width: 85%;
+    gap: 20px;
+  }
+  .PDcol{
+    width: 100%;
+  }
+  .PDinput{
+    width: 100%;
+    border-radius: 3px;
+  }
+  .PDdropdownCnt{
+    width: 30%;
+  }
+  .PDdropdown{
+    height: 100%;
+    padding: 8px;
+    background: linear-gradient(#507CC1, #244367);
+    border: 1px solid #46628D;
+    border-radius: 3px;
+    box-shadow: 0 2px 6px #00000065;
+  }
+  .PDdropdown option{
+    background-color: #507CC1;
+    color: white;
+  }
+  .PDcellbox{
+    justify-content: flex-start;
+    align-items: center !important;
+    margin-top: 10px;
+  }
+  .PDcelltext{
+    width: 145px;
+  }
+  .PDbutton{
+    width: 40%;
+  }
+  .PDblue{
+    width: 20%;
+    background: linear-gradient(#507CC1, #244367);
+    border: 1px solid #46628D;
+    border-radius: 3px;
+  }
+  .PDfooter{
+    margin: 40px 0 60px;
+  }
+  .PDfooterrow{
+    gap: 20px;
+  }
+  .PDtext{
+    white-space: nowrap;
+  }
+  @media screen and (max-width: 500px){
+    .PDdialog{
+      width: 90vw;
+    }
+  }
+}

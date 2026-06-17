@@ -1,0 +1,340 @@
+.lost-point {
+  /* 共用 */
+  .lostp-overflow{
+    width: 60rem;
+    overflow-x: auto;
+  }
+  .lostp-flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .lostp-flex-column{
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .lostp-line{
+    width: 100%;
+    height: 1px;
+    background-color: #FFFFFF;
+  }
+  .lostp-font12{
+    font-size: 12px !important;
+  }
+  /* タイトルcss */
+  .lostp-main-dialog{
+    width: auto;
+    border-radius: 37px;
+    padding: 40px;
+    background-color: #1E1E1E;
+    border: 1px solid #00D3FF;
+  }
+  .lostp-dialog{
+    background-color: #050D1D;
+    border: solid 1px #17316C;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px;
+  }
+  .lostp-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 3px;
+    border: 1px solid rgb(241, 23, 23);
+    background-color: rgb(241, 23, 23);
+    padding: 1px;
+    margin-bottom: 40px;
+    height: 36px;
+  }
+  .lostp-title-img-cnt{
+    width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(241, 23, 23);
+    margin-left: 5px;
+  }
+  .lostp-title-img-cnt img{
+    width: 96%;
+    height: 96%;
+    object-fit: contain;
+  }
+  .lostp-title-text{
+    height: 98%;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 0 3px 3px 0px;
+    color: rgb(124, 121, 121) !important;
+    padding: 3px;
+    font-size: 16px !important;
+    margin-left: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  /* タイトルcssここまで */
+  /* コンテンツcss */
+  .lostp-coin-cnt-img{
+    width: 50px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  .lostp-coin-cnt-img img{
+    height: 100%;
+    object-fit: contain;
+  }
+  .lostp-cnt-ymd-box{
+    gap: 50px;
+    justify-content: flex-start;
+  }
+  .lostp-cnt{
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    width: 285px;
+  }
+  .lostp-cnt div p{
+    white-space: nowrap;
+  }
+  .lostp-cnt-last{
+    margin-left: 10px;
+  }
+  .lostp-cnt-midle{
+    margin-left: 10px;
+  }
+  .lostp-cnt-first{
+    margin-left: 10px;
+  }
+  .coin-name-sp{
+    display: none;
+  }
+  .lostp-cnt-button{
+    display: none;
+  }
+  /* コンテンツ失効期限～css */
+  .lostp-cnt-title{
+    gap: 4px;
+    margin-bottom: 30px;
+  }
+  /* リスト部分css */
+  .lostp-cnt-list-box{
+    width: 80%;
+    gap: 13px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .lostp-cnt-list-title{
+    width: 100%;
+    justify-content: center;
+  }
+  .lostp-cnt-list-title p{
+    width: 45%;
+    margin-bottom: 10px;
+  }
+  .padingLeft{
+    padding-left: 35px;
+  }
+  /* リストアイテム */
+  .lostp-cnt-listitem{
+    width: 100%;
+    justify-content: center;
+  }
+  .lostp-cnt-listitem div{
+    width: 45%;
+    justify-content: flex-start;
+    display: flex;
+    align-items: center;
+  }
+  .lostp-cnt-point{
+    width: 100% !important;
+  }
+
+  .lostp-footer{
+    width: 160px;
+    margin-top: 40px;
+  }
+  .lostp-footer div{
+    width: 100%;
+  }
+  .lostp-footer div button{
+    width: 100%;
+  }
+  @media screen and (max-width: 1200px){
+    .lostp-overflow{
+      width: 40rem;
+      overflow-x: auto;
+    }
+  }
+  @media screen and (max-width: 850px){
+    .lostp-modal{
+      position: absolute;
+      top: 18%;
+    }
+    .lostp-cnt-ymd-box{
+      gap: 20px;
+      justify-content: flex-start;
+      flex-direction: column;
+    }
+    .lostp-overflow{
+      width: 18rem;
+      height: 440px;
+      overflow-x: auto;
+      /*IE(Internet Explorer)・Microsoft Edgeへの対応*/
+      -ms-overflow-style: none;
+      /*Firefoxへの対応*/
+      scrollbar-width: none;
+    }
+
+    /*Google Chrome、Safariへの対応*/
+    .lostp-overflow::-webkit-scrollbar{
+      display: none;
+    }
+    .lostp-main-dialog {
+      width: auto;
+      border-radius: 15px;
+      padding: 15px;
+      background-color: #1E1E1E;
+      border: 1px solid #00D3FF;
+      height: auto;
+      margin-bottom: 40px;
+    }
+    .lostp-dialog {
+      background-color: #050d1d00;
+      border: solid 1px #17316c00;
+      border-radius: 10px;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 0px;
+    }
+    .lostp-cnt-listitem{
+      width: 85%;
+      justify-content: center;
+    }
+    .lostp-cnt-list-title p{
+      width: 45%;
+      margin-bottom: 0px;
+    }
+    .lostp-cnt-list-title{
+      width: 85%;
+      justify-content: center;
+    }
+    .lostp-title {
+      position: absolute;
+      top: -55px;
+    }
+    .lostp-line{
+      width: 90%;
+      height: 1px;
+      background-color: #FFFFFF;
+    }
+    .padingLeft{
+      padding-left: 20px;
+    }
+    .lostp-flex-column {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      flex-direction: column;
+      overflow: hidden;
+      height: 50px;
+      transition: 0.3s;
+    }
+    .lostp-flex-column.active{
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      flex-direction: column;
+      overflow: visible;
+      height: 410px;
+      transition: 0.3s;
+    }
+    .lostp-cnt {
+      width: 100%;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      width: 285px;
+      height: 60px;
+      border-bottom: solid 1px white;
+      padding-bottom: 5px;
+      background-color: #1E1E1E;
+    }
+    .lostp-cnt-first{
+      margin-left: 0%;
+    }
+    .lostp-cnt-midle{
+      margin-left: 0%;
+      width: 35%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+    .lostp-cnt-midlesp{
+      margin-left: 0%;
+      width: 35%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+    .lostp-cnt-last{
+      margin-left: 10px;
+      display: none;
+    }
+    .coin-name-sp{
+      display: block;
+    }
+
+    .lostp-cnt-button{
+      display: block;
+      width: 30px;
+      height: 30px;
+      background-image:url(/img/arow-down.png);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 20px;
+      display: flex;
+      background-color: #707070;
+    }
+    .lostp-cnt-button.active{
+      display: block;
+      width: 30px;
+      height: 30px;
+      background-image:url(/img/arow-up.png);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 20px;
+      display: flex;
+      background-color: #707070;
+    }
+    .lostp-footer {
+      width: 120px;
+      margin-top: 15px;
+    }
+    .dialog-footer .btn {
+      font-size: 16px !important;
+      height: 30px;
+    }
+  }
+}

@@ -1,0 +1,139 @@
+#account-mail-confirm {
+  height: 100%;
+}
+
+#account-mail-confirm .container-center-horizontal {
+  height: 100vh;
+}
+
+#account-mail-confirm .bg {
+  height: 100vh;
+  background-position: initial;
+}
+
+#account-mail-confirm .modal {
+  padding: 0;
+}
+
+#account-mail-confirm .dialog {
+  width: 460px;
+  padding: 20px 20px;
+  border-radius: 10px;
+  gap: 0;
+}
+
+#account-mail-confirm .dialog-header-s .logo {
+  width: 120px;
+  height: 40px;
+}
+
+#account-mail-confirm .dialog-header-s h2 {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+#account-mail-confirm .dialog-input {
+  margin-top: 15px;
+  height: 35px;
+  border-radius: 5px;
+}
+
+#account-mail-confirm .dialog-input-2 {
+  margin-top: 15px;
+  height: 50px;
+}
+
+#account-mail-confirm .dialog-btn {
+  width: 80%;
+}
+
+#account-mail-confirm .center {
+  margin-top: 15px;
+}
+
+#account-mail-confirm .dialog-content {
+  gap: 10px;
+  margin-top: 40px;
+}
+
+#account-mail-confirm .dialog-section {
+  align-items: center;
+  gap: 0;
+}
+
+#account-mail-confirm .dialog-section p {
+  width: 80%;
+  line-height: 20.2px;
+  font-size: 14px;
+}
+
+#account-mail-confirm .dialog-section h3 {
+  width: 70%;
+  text-align: left;
+}
+
+#account-mail-confirm .dialog-section .dialog-input {
+  width: 70%;
+}
+
+#account-mail-confirm .center {
+  width: 70%;
+  justify-content: space-between;
+}
+
+#account-mail-confirm .btn {
+  width: 48%;
+  margin: 0%;
+  padding: 0%;
+}
+
+@media screen and (max-width: 699px) {
+  #account-mail-confirm .center {
+    width: 85%;
+    justify-content: space-between;
+  }
+  #account-mail-confirm .dialog {
+    width: 400px;
+    padding: 30px 50px 70px;
+  }
+  #account-mail-confirm .dialog-section h3 {
+    width: 85%;
+  }
+  #account-mail-confirm .dialog-section .dialog-input {
+    width: 85%;
+  }
+}
+
+@media screen and (max-width: 499px) {
+  .dialog.m.sp_90 {
+    width: 90vw;
+  }
+  .dialog-item {
+    max-width: 100%;
+  }
+  .dialog-footer button {
+    width: 50%;
+  }
+  .dialog-footer .dialog-row {
+    width: 100%;
+  }
+  #account-mail-confirm .dialog-section h3 {
+    width: 100%;
+  }
+  #account-mail-confirm .dialog-section .dialog-input {
+    width: 100%;
+  }
+  #account-mail-confirm .center {
+    width: 100%;
+    justify-content: space-between;
+  }
+  #account-mail-confirm .dialog {
+    width: 340px;
+    padding: 30px 50px 30px;
+  }
+  #account-mail-confirm .dialog-section p {
+    width: 100%;
+    line-height: 20.2px;
+    font-size: 14px;
+  }
+}

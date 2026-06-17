@@ -1,0 +1,11 @@
+{
+  "title": "Buy Market Money",
+  "selectAmount": "Quantity",
+  "amount": "Amount",
+  "amountJPY": "Japanese Yen Equivalent",
+  "note1": "After 180 days of purchase",
+  "note2": "Market Money will be lost.",
+  "buy": "Buy",
+  "close": "Cancel",
+  "fee": "Sales fee"
+}

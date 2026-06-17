@@ -1,0 +1,19 @@
+{
+    "title": "Buy NFT-BOX",
+    "buynftbox_title":  "Amount",
+    "buynftbox_midtext": ":",
+    "buynftbox_button": "Buy",
+    "buynftbox_text_distribution": "Distribution schedule",
+    "buynftbox_text_tomorrow": "The next business day",
+    "buynftbox_text_term": "Opening date",
+    "buynftbox_text_days": "7 days",
+    "buynftbox_text_classification": "BOX Type",
+    "buynftbox_text_xeno": "XENO",
+    "buynftbox_text_charm": "CHARM",
+    "buynftbox_text_weapon": "WEAPON",
+    "buynftbox_canselbutton": "Cancel",
+    "buynftbox_success_notice": "NFT-BOX has been acquired. The distribution will be made sequentially from the next business day onward.",
+    "buynftbox_success_not_be_exhibited": "Cannot be exhibited for 2 weeks after opening the box.",
+    "buynftbox_gcoins_for_opening": "GCoins are required separately to open the NFT-box.",
+    "buynftbox_banner_title": "Click here to buy"
+}

@@ -1,0 +1,981 @@
+.marketplace {
+  /* screen - xeno-marketplace-list-pc */
+  #marketplace .xeno-1 {
+    display: block;
+    font-size: 36px;
+    text-align: left;
+  }
+
+  @media screen and (max-width: 980px) {
+    #marketplace .xeno-1 {
+      font-size: 32px;
+    }
+
+    #marketplace .bar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 16px;
+      height: 60px;
+    }
+
+    #marketplace .selecter {
+      z-index: 5;
+      position: relative;
+      height: 30px;
+      min-width: 160px;
+      margin-left: 0;
+      box-shadow: 0 2px 4px #00000065;
+      padding: 0;
+    }
+  }
+
+  #marketplace .xeno-title {
+    display: none;
+  }
+
+  @media screen and (max-width: 980px) {
+    #marketplace .xeno-title {
+      display: flex;
+      gap: 8px;
+      width: 100%;
+      margin: 0;
+    }
+  }
+
+  .xeno_plate-container .xeno-plate-market,
+  .xeno_plate-container .xeno-plate {
+    width: 260px;
+    aspect-ratio: 1/1.44;
+    height: 380px;
+  }
+
+  @media screen and (max-width: 600px) {
+
+    .xeno_plate-container .xeno-plate-market,
+    .xeno_plate-container .xeno-plate {
+      width: 170px;
+      height: 240px;
+    }
+  }
+
+
+  .img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .xeno-marketplace-list-pc {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    padding: 0 16px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .xeno-marketplace-list-pc {
+      padding: 0;
+    }
+  }
+
+  .xeno-marketplace-list-pc .side-bar {
+    position: fixed;
+    top: 115px;
+    bottom: 200px;
+    left: 0;
+    z-index: 8;
+    display: flex;
+    width: 306px;
+    max-height: 980px;
+  }
+
+  .xeno-marketplace-list-pc .view-3 {
+    display: flex;
+    flex: 1;
+    align-items: flex-start;
+    width: 100%;
+    height: 100%;
+  }
+
+  .xeno-marketplace-list-pc .overlap-group-2 {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  .xeno-marketplace-list-pc .x27 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 294px;
+    height: 100%;
+    background-color: var(--eerie-black-2);
+    box-shadow: 0 0 10px #0000004d;
+  }
+
+  .xeno-marketplace-list-pc .x6676 {
+    position: absolute;
+    bottom: 40px;
+    left: 27px;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    align-items: flex-start;
+    width: 240px;
+    min-height: 154px;
+  }
+
+  .xeno-marketplace-list-pc .view-4 {
+    display: flex;
+    align-items: center;
+    min-width: 240px;
+    height: 40px;
+    padding: 0 47px;
+    background: linear-gradient(180deg, #507cc1 0%, #233660 100%);
+    border: 1px solid;
+    border-color: var(--indigo);
+    border-radius: 4px;
+    box-shadow: 0 2px 6px #00000065;
+  }
+
+  .xeno-marketplace-list-pc .user-dashboard {
+    min-width: 146px;
+    min-height: 18px;
+    line-height: 16px;
+    text-align: center;
+    letter-spacing: 0.8px;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .view-5 {
+    display: flex;
+    align-items: flex-end;
+    min-width: 240px;
+    height: 40px;
+    padding: 8px 59px;
+    background: linear-gradient(180deg,
+      #9d9d72 0%,
+      #507cc1 0%,
+      #233660 100%,
+      #453f28 100%);
+    border: 1px solid;
+    border-color: var(--indigo);
+    border-radius: 4px;
+    box-shadow: 0 2px 6px #00000065;
+  }
+
+  .xeno-marketplace-list-pc .package-sale-1 {
+    min-width: 122px;
+    min-height: 20px;
+    line-height: 16px;
+    text-align: center;
+    letter-spacing: 0.8px;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .view-6 {
+    display: flex;
+    align-items: flex-end;
+    min-width: 240px;
+    height: 40px;
+    padding: 8px 56px;
+    background: linear-gradient(180deg, #888e96 0%, #464c55 100%);
+    border: 1px solid;
+    border-color: var(--oslo-gray);
+    border-radius: 4px;
+    box-shadow: 0 2px 6px #00000065;
+  }
+
+  .xeno-marketplace-list-pc .how-to-buy {
+    min-width: 128px;
+    min-height: 20px;
+    line-height: 16px;
+    text-align: center;
+    letter-spacing: 0.8px;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .category-list {
+    position: absolute;
+    top: 22px;
+    left: 17px;
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    line-height: 14px;
+    color: var(--oslo-gray);
+    letter-spacing: 2.8px;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .tab_btn {
+    position: absolute;
+    top: 53px;
+    left: 17px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    width: 260px;
+    height: 40px;
+    background-color: #292e36;
+    border-radius: 4px;
+  }
+
+  .xeno-marketplace-list-pc .icon {
+    width: 24px;
+    height: 24px;
+    margin-left: 12px;
+    background-color: var(--white);
+    border-radius: 4px;
+  }
+
+  .xeno-marketplace-list-pc .xeno {
+    width: 48px;
+    height: 18px;
+    line-height: 16px;
+    letter-spacing: 0.32px;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .tab_btn-1 {
+    top: 103px;
+    align-items: center;
+  }
+
+  .xeno-marketplace-list-pc .wepon {
+    width: 64px;
+    height: 18px;
+    line-height: 16px;
+    letter-spacing: 0.32px;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .tab_btn-2 {
+    top: 153px;
+    align-items: center;
+  }
+
+  .xeno-marketplace-list-pc .charm {
+    width: 62px;
+    height: 18px;
+    line-height: 16px;
+    letter-spacing: 0.32px;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .x6635 {
+    position: absolute;
+    top: 18px;
+    left: 282px;
+    display: flex;
+    width: 24px;
+    height: 24px;
+    background-color: var(--oslo-gray);
+    border-radius: 12px;
+  }
+
+  .xeno-marketplace-list-pc .icon-awesome-arrow-left {
+    flex: 1;
+    width: 12.68px;
+    margin: 5.5px 5.8px 6.1px 5.5px;
+    object-fit: cover;
+  }
+
+  .xeno-marketplace-list-pc .tab_btn-3 {
+    top: 203px;
+    align-items: center;
+  }
+
+  .xeno-marketplace-list-pc .nft-art {
+    width: 74px;
+    height: 18px;
+    line-height: 16px;
+    letter-spacing: 0.32px;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .x18 {
+    z-index: 3;
+    display: flex;
+    gap: 9px;
+    align-items: flex-start;
+    align-self: center;
+    height: 73px;
+    padding: 1px 0;
+  }
+
+  @media screen and (max-width: 980px) {
+    .xeno-marketplace-list-pc .x18 {
+      display: none;
+    }
+  }
+
+  .xeno-marketplace-list-pc .flex-col {
+    flex-direction: column;
+    gap: 8px;
+    width: 285px;
+    min-height: 68px;
+  }
+
+  .xeno-marketplace-list-pc .x01 {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+    height: 30px;
+  }
+
+  .xeno-marketplace-list-pc .overlap-group {
+    display: flex;
+    gap: 75px;
+    align-items: center;
+    min-width: 168px;
+    height: 32px;
+    padding: 5.5px 8px;
+    margin-top: -1px;
+    background-color: var(--eerie-black-2);
+    border: 1px solid;
+    border-color: var(--mako);
+    border-radius: 4px;
+  }
+
+  .xeno-marketplace-list-pc .txt {
+    align-self: flex-end;
+    min-width: 60px;
+    min-height: 17px;
+    line-height: 14px;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .icon-1 {
+    width: 14px;
+    height: 14px;
+    margin-bottom: 2px;
+    object-fit: cover;
+  }
+
+  .xeno-marketplace-list-pc .overlap-group1 {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    min-width: 111px;
+    height: 32px;
+    padding: 5.5px 8px;
+    margin-top: -1px;
+    background-color: var(--eerie-black-2);
+    border: 1px solid;
+    border-color: var(--mako);
+    border-radius: 4px;
+  }
+
+  .xeno-marketplace-list-pc .x42 {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    justify-content: center;
+    min-width: 285px;
+    height: 30px;
+  }
+
+  .xeno-marketplace-list-pc .content {
+    /* height: 1086px; */
+  }
+
+  .xeno-marketplace-list-pc .bar {
+    display: flex;
+    width: 100%;
+    position: fixed;
+    right: 48px;
+    z-index: 6;
+    height: 40px;
+  }
+
+  .xeno-marketplace-list-pc .filter {
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 110px;
+    height: 40px;
+    margin-left: 19px;
+    cursor: pointer;
+    background-color: #508ed6;
+    border: 1px solid;
+    border-color: #80baff;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px #00000065;
+    padding: 0;
+  }
+
+  @media screen and (max-width: 980px) {
+    .xeno-marketplace-list-pc .filter {
+      justify-content: center;
+      gap: 4px;
+      width: 70px;
+      min-width: 70px;
+      height: 30px;
+      padding: 0;
+      margin-left: 8px;
+    }
+  }
+
+  #fm-check:checked~.filter {
+    display: none;
+  }
+
+  .xeno-marketplace-list-pc .icon-metro-filter {
+    width: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 12px;
+    object-fit: cover;
+  }
+
+  @media screen and (max-width: 980px) {
+    .xeno-marketplace-list-pc .icon-metro-filter {
+      width: 12px;
+      margin: 0;
+    }
+  }
+
+  .xeno-marketplace-list-pc .filters {
+    width: 62px;
+    height: 16px;
+    margin-right: 10px;
+    margin-bottom: -7.3px;
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    line-height: 14px;
+    color: var(--white);
+    text-align: center;
+    letter-spacing: 0.28px;
+    white-space: nowrap;
+  }
+
+  @media screen and (max-width: 980px) {
+    .xeno-marketplace-list-pc .filters {
+      width: fit-content;
+      height: fit-content;
+      margin: 0;
+      font-size: 10px;
+    }
+  }
+
+  .xeno-marketplace-list-pc .selecter {
+    cursor: pointer;
+    z-index: 5;
+    position: relative;
+    width: 190px;
+    height: 40px;
+    min-width: 175px;
+    margin: 0 0 0 auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px #00000065;
+    padding: 0;
+  }
+
+  .xeno-marketplace-list-pc .selecter_option {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 100%;
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.3s;
+  }
+
+  .xeno-marketplace-list-pc .selecter_option.active {
+    height: fit-content;
+    opacity: 1;
+  }
+
+  .xeno-marketplace-list-pc .selecter_option a,
+  .xeno-marketplace-list-pc .selecter_option div {
+    cursor: pointer;
+    width: 100%;
+    height: 28px;
+    background-color: #5d88b9;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #bbbbbb;
+    transition: all 0.3s;
+    font-size: 12px;
+  }
+
+  .xeno-marketplace-list-pc .selecter_option a:hover,
+  .xeno-marketplace-list-pc .selecter_option div:hover {
+    background-color: #96c0f1;
+  }
+
+  .xeno-marketplace-list-pc .selecter_header {
+    width: fit-content;
+    height: fit-content;
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    line-height: 14px;
+    color: var(--white);
+    letter-spacing: 0.28px;
+    white-space: nowrap;
+    margin: 0 0 0 8px;
+  }
+
+  .xeno-marketplace-list-pc .icon-awesome-sort {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 11px;
+    object-fit: cover;
+  }
+
+  .xeno-marketplace-list-pc .x6651 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0 0 50px 0;
+    margin-top: 60px;
+  }
+
+  .xeno-marketplace-list-pc .marketplace-title {
+    position: relative;
+    width: 100%;
+    padding-left: 4px;
+    height: 31px;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 31px;
+    color: var(--white);
+    letter-spacing: 2.6px;
+    white-space: nowrap;
+    margin-bottom: 20px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .xeno-marketplace-list-pc .marketplace-title {
+      font-size: 32px
+    }
+  }
+
+
+  .marketplace-title .img {
+    display: block;
+    width: 36px;
+    height: 36px;
+    background-image: url("/img/icon_support_info.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+    border: 1px solid white;
+    border-radius: 25px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .marketplace-title .img {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  .marketplace-title.xeno .img {
+    left: 120px;
+    top: 0px;
+  }
+
+  .marketplace-title.weapon .img {
+    left: 187px;
+    top: 0px;
+  }
+
+  .marketplace-title.charm .img {
+    left: 160px;
+    top: 0px;
+  }
+
+  .marketplace-title.nftart .img {
+    left: 180px;
+    top: 0px;
+  }
+
+  .mp-pointer {
+    cursor: pointer;
+  }
+
+  .xeno-marketplace-list-pc .x12 {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  @media screen and (max-width: 600px) {
+    .xeno-marketplace-list-pc .x12 {
+      justify-content: flex-start;
+    }
+  }
+
+  .xeno-marketplace-list-pc .xeno_plate-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  @media screen and (max-width: 980px) {
+    .xeno-marketplace-list-pc .xeno_plate-container {
+      gap: 20px;
+    }
+  }
+
+  @media screen and (max-width: 600px) {
+    .xeno-marketplace-list-pc .xeno_plate-container {
+      gap: 8px;
+    }
+  }
+
+  .xeno-marketplace-list-pc .xeno_plate {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    width: 212px;
+    height: 343px;
+  }
+
+  .xeno-marketplace-list-pc .overlap-group1-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 232px;
+    min-height: 345px;
+    padding: 2px 0;
+    margin-top: -2px;
+    background: linear-gradient(334.06deg, #0e0e19 25.55%, #184865 135.76%);
+    border: 2px solid;
+    border-color: var(--bunker);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #0000009a;
+  }
+
+  .xeno-marketplace-list-pc .overlap-group2 {
+    position: relative;
+    width: 219px;
+    height: 245px;
+    margin-right: 7px;
+  }
+
+  .xeno-marketplace-list-pc .genesis-ver2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 211px;
+    height: 230px;
+    object-fit: cover;
+  }
+
+  .xeno-marketplace-list-pc .class {
+    position: absolute;
+    top: 221px;
+    left: 7px;
+    display: flex;
+    gap: 24px;
+    width: 104px;
+    height: 24px;
+    border: 1px solid;
+    border-color: var(--eerie-black);
+    border-radius: 3px;
+    box-shadow: 0 1px 2px #00000080;
+  }
+
+  .xeno-marketplace-list-pc .x2501 {
+    width: 16px;
+    height: 16px;
+    margin-top: 4px;
+    margin-left: 5px;
+    background-color: var(--white);
+    border-radius: 20px;
+  }
+
+  .xeno-marketplace-list-pc .guardian {
+    width: 55px;
+    height: 12px;
+    margin-top: 8px;
+    line-height: 10px;
+    text-align: right;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .view {
+    position: absolute;
+    top: 221px;
+    left: 115px;
+    display: flex;
+    gap: 34px;
+    width: 104px;
+    height: 24px;
+    border: 1px solid;
+    border-color: var(--eerie-black);
+    border-radius: 3px;
+    box-shadow: 0 1px 2px #00000080;
+  }
+
+  .xeno-marketplace-list-pc .second {
+    width: 45px;
+    height: 12px;
+    margin-top: 8px;
+    line-height: 10px;
+    text-align: right;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .flex-row {
+    gap: 4px;
+    min-width: 212px;
+    margin-top: 4px;
+  }
+
+  .xeno-marketplace-list-pc .lv {
+    display: flex;
+    gap: 36px;
+    width: 84px;
+    height: 24px;
+    border: 1px solid;
+    border-color: var(--eerie-black);
+    border-radius: 3px;
+    box-shadow: 0 1px 2px #00000080;
+  }
+
+  .xeno-marketplace-list-pc .lv-1 {
+    width: 13px;
+    height: 12px;
+    margin-top: 8px;
+    margin-left: 5px;
+    line-height: 10px;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .text {
+    width: 27px;
+    height: 12px;
+    margin-top: 8px;
+    line-height: 10px;
+    text-align: right;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .rank {
+    display: flex;
+    gap: 38px;
+    width: 124px;
+    height: 24px;
+    border: 1px solid;
+    border-color: var(--eerie-black);
+    border-radius: 3px;
+    box-shadow: 0 1px 2px #00000080;
+  }
+
+  .xeno-marketplace-list-pc .earn-lv {
+    width: 43px;
+    height: 12px;
+    margin-top: 8px;
+    margin-left: 5px;
+    line-height: 10px;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .text-1 {
+    width: 36px;
+    height: 12px;
+    margin-top: 8px;
+    line-height: 10px;
+    text-align: right;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .lv-2 {
+    display: flex;
+    gap: 23px;
+    align-items: flex-end;
+    min-width: 213px;
+    height: 16px;
+    margin-top: 2px;
+    margin-right: 1px;
+  }
+
+  .xeno-marketplace-list-pc .overlap-group-1 {
+    position: relative;
+    width: 153px;
+    height: 18px;
+    margin-bottom: -1px;
+    margin-left: -1px;
+  }
+
+  .xeno-marketplace-list-pc .x2494 {
+    position: absolute;
+    top: 4px;
+    left: 9px;
+    width: 144px;
+    height: 10px;
+    background-color: var(--cod-gray);
+    border-radius: 2px;
+    box-shadow: 0 1px 2px #00000080;
+  }
+
+  .xeno-marketplace-list-pc .x2513 {
+    position: absolute;
+    top: 4px;
+    left: 9px;
+    width: 86px;
+    height: 10px;
+    background: linear-gradient(180deg,
+      #fa74ff 0%,
+      #ef6df4 49.26%,
+      #c051c5 55.66%,
+      #913495 100%);
+    border-radius: 2px;
+  }
+
+  .xeno-marketplace-list-pc .x19 {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 14px;
+    height: 14px;
+    background-color: var(--cod-gray);
+    border-radius: 7px;
+  }
+
+  .xeno-marketplace-list-pc .text-2 {
+    min-width: 38px;
+    min-height: 12px;
+    line-height: 10px;
+    text-align: right;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .x6646 {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    justify-content: flex-end;
+    min-width: 228px;
+    height: 44px;
+    padding: 7px 8px;
+    margin-top: 4px;
+    margin-right: 4px;
+    background-color: var(--bunker);
+    box-shadow: 0 0 4px #00000080;
+  }
+
+  .xeno-marketplace-list-pc .view-1 {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    width: 135px;
+    margin-top: 0;
+  }
+
+  .xeno-marketplace-list-pc .x6638 {
+    display: flex;
+    gap: 37px;
+    align-items: flex-end;
+    min-width: 137px;
+  }
+
+  .xeno-marketplace-list-pc .x4687 {
+    width: 18px;
+    height: 18px;
+    object-fit: cover;
+  }
+
+  .xeno-marketplace-list-pc .x000000-busd {
+    min-width: 82px;
+    min-height: 14px;
+    margin-bottom: -2px;
+    line-height: 12px;
+    text-align: right;
+    letter-spacing: 0;
+    white-space: nowrap;
+    opacity: 0.9;
+  }
+
+  .xeno-marketplace-list-pc .x16-2 {
+    display: flex;
+    align-items: flex-end;
+    align-self: flex-end;
+    min-width: 70px;
+    height: 30px;
+    padding: 6px 22px;
+    background: linear-gradient(180deg, #3262ad 0%, #17316c 100%);
+    border: 1px solid;
+    border-color: var(--azure);
+    border-radius: 15px;
+    box-shadow: 0 1px 4px #0000009a;
+  }
+
+  .xeno-marketplace-list-pc .buy {
+    min-width: 26px;
+    min-height: 14px;
+    line-height: 12px;
+    text-align: center;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .flex {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .xeno-marketplace-list-pc .tab_btn-4 {
+    position: absolute;
+    left: 17px;
+    display: flex;
+    gap: 10px;
+    width: 260px;
+    height: 40px;
+    background-color: var(--bunker);
+    border-radius: 4px;
+  }
+
+  .xeno-marketplace-list-pc .txt-16 {
+    align-self: flex-end;
+    min-width: 60px;
+    min-height: 17px;
+    line-height: 14px;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .xeno-marketplace-list-pc .x18-43 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 18px;
+    height: 18px;
+    background-color: var(--blush-pink);
+    border: 1px solid;
+    border-color: var(--cod-gray);
+    border-radius: 8px;
+  }
+}

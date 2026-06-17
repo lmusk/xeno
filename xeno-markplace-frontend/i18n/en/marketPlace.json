@@ -1,0 +1,15 @@
+{
+  "order_created_at" : "Most recently added",
+  "order_selling_price_desc" : "Low price order",
+  "order_selling_price_asc" : "Highest price",
+  "filters": "FILTERS",
+  "rarity": "Rarity",
+  "series": "Series",
+  "parts": "Parts",
+  "note": "Notes",
+  "note1": "*The design may be adjusted without notice until the game is launched.",
+  "note2": "*The design of XENO's eyes is determined by a special skill that is decided upon during distribution.\nThe special skill cannot be specified in advance and is randomized.\n(The design of the eyes of collaboration characters will be implemented as specified)",
+  "note3": "*There is a possibility that the design or specifications may be changed before launch.",
+  "close": "Close"
+}
+

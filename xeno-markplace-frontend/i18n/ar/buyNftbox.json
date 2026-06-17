@@ -1,0 +1,19 @@
+{
+    "title": "NFT شراء صندوق ",
+    "buynftbox_title":  "كمية",
+    "buynftbox_midtext": ":",
+    "buynftbox_button": "شراء",
+    "buynftbox_text_distribution": "جدول التوزيع",
+    "buynftbox_text_tomorrow": "يوم العمل التالي",
+    "buynftbox_text_term": "موعد الافتتاح",
+    "buynftbox_text_days": "7 أيام",
+    "buynftbox_text_classification": "نوع الصندوق",
+    "buynftbox_text_xeno": "زينو",
+    "buynftbox_text_charm": "سحر",
+    "buynftbox_text_weapon": "سلاح",
+    "buynftbox_canselbutton": "إلغاء",
+    "buynftbox_success_notice": ".سيتم التوزيع بالتتابع من يوم العمل التالي فصاعدً .NFT تم الحصول على صندوق",
+    "buynftbox_success_not_be_exhibited": ".لا يمكن عرضه لمدة أسبوعين بعد فتح الصندوق",
+    "buynftbox_gcoins_for_opening": " .NFT عملات G مطلوبة بشكل منفصل لفتح صندوق",
+    "buynftbox_banner_title": "انقر هنا للشراء"
+}

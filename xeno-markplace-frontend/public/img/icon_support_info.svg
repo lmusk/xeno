@@ -1,0 +1,17 @@
+<svg id="スキル説明" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #646a7b;
+      }
+
+      .cls-2 {
+        fill: #ffffff;
+      }
+    </style>
+  </defs>
+  <g id="グループ_6637" data-name="グループ 6637" transform="translate(-0.033 -0.18)">
+    <circle id="楕円形_13" data-name="楕円形 13" class="cls-1" cx="12" cy="12" r="12" transform="translate(0.033 0.18)"/>
+    <path id="info-solid" class="cls-2" d="M1.329,33.208A1.273,1.273,0,0,1,2.658,32a1.214,1.214,0,1,1,0,2.417A1.273,1.273,0,0,1,1.329,33.208ZM0,36.833a.848.848,0,0,1,.886-.806H2.658a.848.848,0,0,1,.886.806v5.639H4.43a.809.809,0,1,1,0,1.611H.886a.809.809,0,1,1,0-1.611h.886V37.639H.886A.848.848,0,0,1,0,36.833Z" transform="translate(9.375 -25.861)"/>
+  </g>
+</svg>

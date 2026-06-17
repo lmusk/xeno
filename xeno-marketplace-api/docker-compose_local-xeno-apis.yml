@@ -1,0 +1,95 @@
+version: "3.8"
+
+services:
+  xeno_apis:
+    container_name: xeno_apis
+    build:
+      context: ./xeno_apis
+      args:
+        WEB_IMAGE_URI: nginx:stable-alpine
+        APP_IMAGE_URI: python:3-alpine
+      dockerfile: Dockerfile.api
+    volumes:
+      - ./xeno_apis/app:/app
+      - ~/.ssh:/root/.ssh
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+      - redis
+    tty: true
+    environment:
+      SETTINGS: apps.settings_local
+      SECRET_KEY: 8td#*iic_!4n4626-^*d^x!z9njkagst+7b#6xtch6(&v&s^^j
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_NAME: gamefi
+      DB_USER: gamefi
+      DB_PASSWORD: gamefi
+      DB_XENO_MATER_HOST: 127.0.0.1
+      DB_XENO_MATER_PORT: 13306
+      DB_XENO_MATER_NAME: dev_develop_xeno_master
+      DB_XENO_MATER_USER: xenoGameRO_01
+      DB_XENO_MATER_PASSWORD: lzj_tsOx2Tq0
+      DB_XENO_NFT_HOST: 127.0.0.1
+      DB_XENO_NFT_PORT: 13306
+      DB_XENO_NFT_NAME: dev_develop_xeno_nft
+      DB_XENO_NFT_USER: xenoGameRO_01
+      DB_XENO_NFT_PASSWORD: lzj_tsOx2Tq0
+      DB_XENO_SHARD_HOST: 127.0.0.1
+      DB_XENO_SHARD_PORT: 13306
+      DB_XENO_SHARD_USER: xenoGameRO_01
+      DB_XENO_SHARD_PASSWORD: lzj_tsOx2Tq0
+      DB_XENO_SHARD_01_NAME: dev_develop_xeno_shard_01
+      DB_XENO_SHARD_02_NAME: dev_develop_xeno_shard_02
+      DB_XENO_SHARD_03_NAME: dev_develop_xeno_shard_03
+      DB_XENO_SHARD_04_NAME: dev_develop_xeno_shard_04
+      DB_XENO_SHARD_05_NAME: dev_develop_xeno_shard_05
+      DB_XENO_SHARD_06_NAME: dev_develop_xeno_shard_06
+      DB_XENO_SHARD_07_NAME: dev_develop_xeno_shard_07
+      DB_XENO_SHARD_08_NAME: dev_develop_xeno_shard_08
+      DB_XENO_INITIAL_SALE_HOST: 127.0.0.1
+      DB_XENO_INITIAL_SALE_PORT: 23306
+      DB_XENO_INITIAL_SALE_NAME: xeno_initial_sale
+      DB_XENO_INITIAL_SALE_USER: dev
+      DB_XENO_INITIAL_SALE_PASSWORD: develop123
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      PROJECT_NAME: apps.game_api
+      WEB3_URL: http://35.85.9.249:3000
+      WEB3_API_KEY: 314199DC-D666-465F-A8F9-781842380900
+      EMAIL_HOST: email-smtp.us-west-2.amazonaws.com
+      EMAIL_HOST_USER: AKIA5IYXI5NE243UII5B
+      EMAIL_HOST_PASSWORD: BPqJFGUhK+Cs9yR7UMRqnWCwyjDVrmEzxD2+BmJbpaeW
+      EMAIL_PORT: 587
+      EMAIL_USE_TLS: True
+      EMAIL_FROM: system@dev.project-xeno.com
+      APP_ENV: dev
+      RUNSERVER: false
+      FINCODE_API_URI_PREFIX: https://api.test.fincode.jp
+      FINCODE_SECRET_KEY: m_test_YmYwMTA1MGQtNGM3ZC00Mjg1LWFkMDMtNjczOGNhM2I4ZTQ0YjQ1MWJlOGUtMmM0ZS00NWYzLTkyMTAtMDA0ODkwOTE5YjU5c18yMzAzMTAwNTM0Mg
+      GAME_API_URI_PREFIX: http://127.0.0.1:3000
+      NFT_IMAGE_CDN_URI_PREFIX: https://market-static.dev.project-xeno.com
+      NFT_IMAGE_RAW_URI_PREFIX: https://xeno-dev-game-nft-images.s3.us-west-2.amazonaws.com
+      FORTER_API_URI_PREFIX: https://b8b21ed3810a.api.forter-secure.com
+      FORTER_SITE_ID: b8b21ed3810a
+      FORTER_AUTH_KEY: MzM5YWMwNGMzNmI3ZGQ2ZDljNzhlN2QyYWYyNzI1NmMzMGYxMDEzYTo=
+  db:
+    image: mariadb:latest
+    container_name: db
+    environment:
+      MARIADB_ROOT_PASSWORD: gamefi
+      MARIADB_DATABASE: gamefi
+      MARIADB_USER: gamefi
+      MARIADB_PASSWORD: gamefi
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./db/mysql:/var/lib/mysql
+  redis:
+    image: "redis:latest"
+    container_name: redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - "./redis:/data"

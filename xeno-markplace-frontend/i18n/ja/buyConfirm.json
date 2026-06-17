@@ -1,0 +1,12 @@
+{
+  "title": "キャラ/アイテム購入",
+  "buy_text": "販売価格",
+  "epoch_point": "Market Money",
+  "alert": "この操作は取消すことができません。\n返金/返品は受け付けておりません。",
+  "questions": "こちらの商品を購入します。 よろしいですか?",
+  "nft_lock_alert": "商品をご購入後は、\n出品や取出しは14日間できません。",
+  "nft_reroll_alert": "出品後15分間はパッシブスキルとリロール数が\n最新ではない可能性があります。",
+  "btn_buy": "購入",
+  "btn_close": "キャンセル",
+  "success": "success"
+}

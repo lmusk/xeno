@@ -1,0 +1,15 @@
+{
+    "buttonBuy":"شراء",
+    "buttonSell":"بيع",
+    "buttonWithdraw": "إخراج",
+    "buttonCancel": "إلغاء العرض",
+    "buttonChangePrice": "تغيير مبلغ العرض",
+    "status": "حالة",
+    "rare": "ندرة",
+    "part": "القطع",
+    "lv": "المستوى",
+    "serial":"سلسلة",
+    "effects": "تأثير",
+    "setEffects": "تأثير المجموعة",
+    "no_exhibited": "غير معروض"
+}

@@ -1,0 +1,281 @@
+.point-withdraw {
+  .modal-origin .dialog-title {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+  }
+  @media screen and (max-width: 500px) {
+    .modal-origin .dialog-title {
+      font-size: 20px;
+    }
+  }
+
+  .modal-origin .dialog {
+    gap: 0;
+    padding: 32px 32px;
+    width: fit-content;
+  }
+
+  .modal-origin .dialog .dialog-row {
+    margin-bottom: 12px;
+  }
+
+  .modal-origin .PWCpoint-content-min p,
+  .modal-origin .PWCpoint-content-right p {
+    font-size: 14px;
+  }
+
+  .modal-origin .dialog .notice,
+  .dialog p.notice {
+    text-align: center;
+    font-size: 16px;
+  }
+
+  .modal-origin .PWCfooter {
+    margin-top: 10px;
+    margin-bottom: 0;
+  }
+
+  .modal-origin .dialog .PWCfooter .dialog-row {
+    margin-bottom: 0;
+  }
+
+  .modal-origin .PWCfooter {
+    margin-top: 10px;
+    margin-bottom: 0;
+  }
+
+  .modal-origin .dialog .PWCfooter .dialog-row {
+    margin-bottom: 0;
+  }
+
+  .modal-origin .PWpoint-content-min p,
+  .modal-origin .PWpoint-content-right p {
+    font-size: 14px;
+    font-weight: 400;
+  }
+  .Pleft{
+    text-align: left;
+  }
+
+  .modal-origin .PWfooter {
+    margin-top: 16px;
+  }
+
+  .modal-origin .dialog .PWfooter .dialog-row {
+    margin-bottom: 0;
+  }
+
+  .modal-origin .PWpoint-content-right {
+    max-width: 232px;
+  }
+
+  .PWdialog {
+    width: 390px;
+  }
+
+  .PWheader {
+    width: auto;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .PWheader-line {
+    width: 100%;
+    height: 2px;
+    background-color: #FFFFFF;
+  }
+
+  .PWheader-title {
+    width: auto;
+    line-height: initial;
+    color: white;
+  }
+
+  .PWpoint-content {
+    display: flex;
+    width: 60%;
+    max-width: 200px;
+    position: relative;
+  }
+
+  .PWpoint-content .max-btn {
+    font-weight: 400;
+    font-size: 12px;
+    width: 60px;
+  }
+
+  .PWpoint-content-min {
+    display: flex;
+    min-width: 100px;
+    gap: 13px;
+    width: 52%;
+    justify-content: space-between;
+  }
+
+  .PWpoint-content-right {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 60%;
+    max-width: 200px;
+  }
+  .input-icon {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 5px;
+    left: 55px;
+  }
+  .input-icon.short-input {
+    left: 48px;
+  }
+
+  .PW-first-text {
+    width: 126px;
+  }
+
+  .PW-first-text-en {
+    width: 90px;
+  }
+
+  .PWsection {
+    width: 85%;
+  }
+
+  .PWrow {
+    width: 100%;
+    gap: 20px;
+    justify-content: flex-start;
+  }
+
+  .PWcol {
+    width: 100%;
+  }
+
+  .PWinput {
+    width: 100%;
+    border-radius: 3px;
+    text-align: right;
+  }
+
+  .PWasset {
+    display: inline-block;
+    position: absolute;
+    color: white;
+    width: 53px;
+    height: 40px;
+    top: 40px;
+    right: -17px;
+  }
+  @media screen and (max-width: 500px) {
+    .PWasset {
+      font-size: 14px;
+    }
+  }
+
+  .PWdropdownCnt {
+    width: 150px;
+    display: flex;
+    position: relative;
+  }
+
+  .PWdropdownCnt-long {
+    max-width: 140px;
+  }
+
+  .PWselecterback {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .PWselecter-header {
+    justify-content: space-between;
+    margin: 0 8px;
+  }
+
+  .PWselecter-header p {
+    white-space: nowrap;
+  }
+
+  .PWcellbox {
+    justify-content: flex-start;
+    align-items: center !important;
+    margin-top: 10px;
+  }
+
+  .PWCrow {
+    font-size: 13px;
+    font-weight: 400;
+  }
+
+  .PWcelltext {
+    width: 145px;
+  }
+
+  .PWblue {
+    width: 20%;
+    border-radius: 3px;
+  }
+
+  .PWfooter {
+    margin-top: 32px;
+  }
+
+  .PWfooterrow {
+    gap: 20px;
+  }
+
+  @media screen and (max-width: 536px) {
+    .modal-origin .dialog {
+      width: 90vw;
+    }
+  }
+
+  @media screen and (max-width: 500px) {
+    .PWdialog,
+    .modal-origin .dialog {
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+    .modal-origin .PWpoint-content-min p,
+    .modal-origin .PWpoint-content-right p,
+    .modal-origin .dialog .notice,
+    .dialog p.notice {
+      font-size: 14px;
+      &.f13{
+        @media screen and (max-width: 500px) {
+          font-size: 13px;
+        }
+      }
+    }
+    .modal-origin .dialog-footer .btn {
+      width: 50%;
+      max-width: 158px;
+    }
+    .PWCpoint-content-min {
+      display: flex;
+      width: 43%;
+    }
+    .modal-origin .PWpoint-content {
+      width: 50%;
+    }
+    .modal-origin .dialog .dialog-row {
+      justify-content: center;
+    }
+    .PWrow {
+      width: 100%;
+      gap: 20px;
+    }
+    .PWpoint-content-right {
+      width: 50%;
+    }
+    .PWdropdownCnt {
+      width: 40%;
+      display: flex;
+      position: relative;
+    }
+  }
+}

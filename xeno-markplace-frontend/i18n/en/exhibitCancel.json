@@ -1,0 +1,11 @@
+{
+    "success": "Cancellation of the exhibit has been completed.",
+    "fail": "Cancellation of the exhibit has been failed",
+    "title": "Listing Cancel",
+    "text1": "Listing Amount：",
+    "text2": "Fee：",
+    "text3": "Amount Won：",
+    "text4": "If you cancel your listing, \nother users will no longer be able to purchase it.",
+    "cancel": "Cancel",
+    "ok": "Confirm"
+}

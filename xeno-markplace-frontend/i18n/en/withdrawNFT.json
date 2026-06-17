@@ -1,0 +1,14 @@
+{
+    "gxePoint": "GCoin",
+    "uxePoint": "UCoin",
+    "success": "Your NFT export instructions have been completed. You can check it from My Page after receiving the payment. \n The remittance time varies depending on network conditions, so it may take a few minutes to several tens of minutes to confirm receipt of payment.",
+    "fail": "Withdraw failed",
+    "fee": "Export Fee：",
+    "text1": "Do you want to take this NFT out to",
+    "text2": "your registered wallet? You will no longer",
+    "text3": "be able to use it in the game. If you wish",
+    "text4": "to use it again, please retrieve it from My",
+    "text5": "Page",
+    "cancel": "Cancel",
+    "takeout": "Export"
+}

@@ -1,0 +1,32 @@
+import { useAppSelector } from "@hook/index";
+import { selectLanguage } from "@redux/slices/authSlice";
+import { useTranslation } from "next-export-i18n";
+
+const SaleFooter = () => {
+    const { t } = useTranslation();
+    const lang = useAppSelector(selectLanguage);
+
+    return (
+        <div className="footer custom">
+            <div className="row">
+                <img className="logo" src="/img/bravefrontier-sale/logo/logo_xeno_gumi.png" />
+            </div>
+            {/* <div className="row">
+                <a href="https://project-xeno.com/feature/specified-commercial-transactions-act" target="_blank" rel="noreferrer" className="link">特定商取引法に基づく表示</a>
+            </div> */}
+            <div className="row">
+                <a href="https://project-xeno.com/file/terms_of_use/PROJECT_XENO_MARKETPLACE_%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf" className="link">Terms of Use</a>
+                <a href="https://project-xeno.com/file/disclaimer/PROJECT_XENO_MARKETPLACE_%E5%85%8D%E8%B2%AC%E4%BA%8B%E9%A0%85.pdf" className="link">Disclaimer</a>
+                <a href="https://project-xeno.com/file/privacy_policy/PROJECT_XENO_MARKETPLACE_%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC.pdf" className="link">Privacy Policy</a>
+            </div>
+            <div className="row">
+                <div className="copy">
+                    <li>©2022 PROJECT XENO. ALL Rights Reserved.</li>
+                    <li>© 2023 Alim Co., Ltd. All Rights Reserved. </li>
+                    <li>Developed and Published by gumi Inc.</li>
+                </div>
+            </div>
+        </div>
+    );
+};
+export default SaleFooter;

@@ -1,0 +1,33 @@
+version: "3.8"
+
+services:
+  portal_api:
+    image: vunt/batch-python
+    depends_on:
+      - db
+    tty: true
+    environment:
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_NAME: gamefi
+      DB_USER: gamefi
+      DB_PASSWORD: gamefi
+      APP-KINESIS-GROUP: xeno-marketplace-batch
+      AWS-ACCESS-KEY: AKIA5IYXI5NEWVA3A564
+      AWS-SECRET-KEY: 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
+      AWS-REGION: us-west-2
+      DJANGO-LOCATION-MANAGE: /app/manage.py
+  db:
+    image: mariadb:latest
+    container_name: db
+    environment:
+      MARIADB_ROOT_PASSWORD: gamefi
+      MARIADB_DATABASE: gamefi
+      MARIADB_USER: gamefi
+      MARIADB_PASSWORD: gamefi
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./db/mysql:/var/lib/mysql
+
+    #COPY ./init.sql /docker-entrypoint-initdb.d/

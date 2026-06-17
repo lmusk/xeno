@@ -1,0 +1,6 @@
+{
+    "game_api": "xeno-dev-portal-gameapi",
+    "portal_api": "xeno-dev-portal-portalapi",
+    "core": ["xeno-dev-portal-gameapi", "xeno-dev-portal-portalapi"],
+    "worker": "xeno-dev-portal-worker"
+}

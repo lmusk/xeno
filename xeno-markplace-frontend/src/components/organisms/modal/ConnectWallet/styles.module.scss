@@ -1,0 +1,21 @@
+.modalContent {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  width: 100vw;
+  height: calc(100vh + 50px);
+  background-color: #000011d1;
+}
+
+.statusOpen {
+  display: flex;
+  top: -50px;
+  justify-self: center;
+  align-items: center;
+  /* animation アニメーション */
+  animation-name: fadeUpAnime;
+  animation-duration: 0.6s;
+  animation-fill-mode: forwards;
+  visibility: visible;
+  opacity: 0;
+}

@@ -1,0 +1,258 @@
+.mypage-account {
+  /* screen - account */
+  .accountID-bg {
+    min-height: 550px;
+    width: 100%;
+  }
+
+  .account {
+    display: flex;
+    max-width: 1000px;
+    justify-content: center;
+  }
+
+  .account .dialog {
+    position: relative;
+    gap: 0;
+    width: 100%;
+    background: linear-gradient(-190deg, #6f53b4 18%, #106d9b 76%, #197e8d 100%);
+  }
+
+  .white-acount-title{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 80px;
+    @media screen and (max-width: 600px) {
+      margin-bottom: 30px;
+    }
+  }
+
+  .account .dialog-content{
+    width: 100%;
+    height: 75%;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .account .ico-gxe {
+    width: 188px;
+    height: 160px;
+  }
+
+  .account .ico-nft {
+    width: 40px;
+    height: 40px;
+  }
+
+  .container-center-horizontal{
+    height: auto;
+  }
+
+  .modal{
+    padding: 0;
+  }
+  .dialog{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    justify-content: space-between;
+  }
+  .dialog-header-s .logo{
+    width: 120px;
+    height: 40px;
+  }
+  .dialog-header-s h2{
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .dialog-input{
+    margin-top: 15px;
+    height: 35px;
+  }
+  .center{
+    margin-top: 15px;
+  }
+  .dialog-label-blue{
+    color: #3262AD;
+  }
+  .dialog-label{
+    margin-top: 15px;
+  }
+  .description{
+    margin-top: 30px;
+  }
+  .dialog-footer{
+    gap: 0;
+    height: 10%;
+    margin-top: 20px;
+  }
+  .dialog-input{
+    border-radius: 5px;
+  }
+  .account{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+  .name-profile{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height:25%;
+  }
+  .name-profile--text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    height:auto;
+  }
+  .ico-gxe{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+  }
+  .dialog-section{
+    background-color: rgb(36, 35, 35);
+    padding: 30px;
+    border-radius: 10px;
+    flex-flow: unset;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .dialog-row-action{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .dialog-label{
+    margin: 0%;
+  }
+  .ac-note-text{
+    letter-spacing: 1.2px;
+    margin: 15px 0 ;
+    text-align: center;
+  }
+
+  .ac-mb{
+    margin-bottom: 40px;
+  }
+
+  /* クレジットカードコンテンツ部分のスタイル */
+  .ac-credit-box{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-direction: column;
+    padding-left: 10%;
+    gap: 5px;
+  }
+  .ac-credit-cnt{
+    width: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+  }
+  .ac-credit-text{
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    @media screen and (max-width: 575px) {
+      font-size: 11px !important;
+    }
+  }
+  .ac-credit-T-first{
+    width: 20%;
+  }
+  .ac-credit-T-first-en{
+    width: 45%;
+  }
+  .ac-btn{
+    min-width: 100px;
+  }
+  .ac-flex-direction{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    height: 100%;
+    gap: 25px;
+  }
+  @media screen and (max-width: 575px) {
+    .dialog{
+      width: 420px;
+      padding: 30px 20px 20px;
+      gap: 35px;
+    }
+    .accontent{
+      min-height: auto;
+    }
+    .name-profile{
+      height: auto;
+    }
+    .dialog-content{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .dialog-header{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .accountID-bg{
+      padding: 5px;
+    }
+    .name-profile--text{
+      flex-direction: column;
+      gap: 10px;
+    }
+    .dialog-section {
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+      padding: 0%;
+      padding: 20px;
+    }
+    .dialog-row-action{
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      justify-content: center;
+      width: 100%;
+    }
+    .ac-credit-T-first{
+      width: 100px;
+    }
+    .ac-credit-T-first-en{
+      width: 100px;
+    }
+    .ac-credit-T-secon{
+      margin: 0px 5px;
+      width: 2%;
+    }
+    .ac-credit-T-last{
+      width: 100%;
+      margin-left: auto;
+    }
+    .ac-credit-box{
+      width: 100%;
+      padding: 0%;
+      gap: 5px;
+    }
+    .ac-credit-cnt{
+      width: 80%;
+      gap: 0;
+    }
+    .ac-center{
+      justify-content: center !important;
+      text-align: left;
+    }
+  }
+}

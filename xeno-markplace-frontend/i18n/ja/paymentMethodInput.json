@@ -1,0 +1,9 @@
+{
+  "title": "決済方法",
+  "creditCard": "クレジットカード",
+  "cryptoBNB": "仮想通貨 USDT (BEP-20)",
+  "cryptoETH": "仮想通貨 USDT (ERC-20)",
+  "BNB": "仮想通貨 GXE・UXE(BEP-20)",
+  "ETH": "仮想通貨 GXE(ERC-20)",
+  "close": "OK"
+}

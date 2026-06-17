@@ -1,0 +1,237 @@
+.history-transaction {
+  a {
+    text-decoration: none;
+  }
+
+  #history-transaction {
+    height: 100%;
+  }
+
+  #history-transaction .container-center-horizontal {
+    height: 100vh;
+    overflow-x: scroll;
+  }
+
+  #history-transaction .bg {
+    height: 100vh;
+    background-position: initial;
+  }
+
+  #history-transaction .header-title {
+    margin-bottom: 24px;
+  }
+
+  .ly_history {
+    width: 100%;
+    height: 80svh;
+    max-width: 1300px;
+    padding: 18px 28px;
+    margin: auto;
+    border-radius: 10px;
+    justify-content: flex-start;
+    gap: 0;
+    position: relative;
+    border: 1px solid #36383B;
+    background-color: rgba(30, 30, 30, 0.75);
+  }
+
+  .fit_height {
+    height: fit-content;
+  }
+
+  @media screen and (max-width: 699px) {
+    .ly_history {
+      width: 100%;
+      padding: 30px 10px 70px;
+    }
+  }
+
+  .ly_history_inner {
+    display: block;
+    padding: 26px 30px 30px 30px;
+    border-radius: 8px;
+    width: 100%;
+    /* マイページへ戻るボタン分の高さを引く */
+    height: calc(94% - 80px);
+  }
+
+  @media screen and (max-width: 699px) {
+    .ly_history_inner {
+      padding: 26px 0 30px 0;
+      border-radius: 4px;
+    }
+  }
+
+  .bl_history_header {
+    margin: 0 auto 0 0;
+    width: fit-content;
+    text-align: left;
+    color: white;
+    font-weight: 700;
+    font-size: 24px;
+  }
+
+  .bl_history_dialog {
+    width: 100%;
+    height: 100%;
+    background-color: var(--bunker);
+    justify-content: flex-start;
+    border-radius: 0 10px 10px 10px;
+    border: 1px solid #707070;
+    overflow: scroll;
+    position: relative;
+    z-index: 1;
+  }
+
+  .scroll_y_wrap {
+    height: 100%;
+    // overflow-y: scroll;
+  }
+
+  .scroll_y_wrap::-webkit-scrollbar,
+  .bl_history_dialog::-webkit-scrollbar  {
+    width: 6px;
+    height: 6px;
+    background: #000;
+  }
+
+  .scroll_y_wrap::-webkit-scrollbar-track,
+  .bl_history_dialog::-webkit-scrollbar-track {
+    box-shadow: inset 0 0px 4px #17316c;
+    border-radius: 4px;
+  }
+
+  .scroll_y_wrap::-webkit-scrollbar-thumb,
+  .bl_history_dialog::-webkit-scrollbar-thumb {
+    background: rgb(116, 116, 116);
+    border-radius: 4px;
+  }
+
+  .scroll_y_wrap::-webkit-scrollbar-corner,
+  .bl_history_dialog::-webkit-scrollbar-corner {
+    background: black;
+  }
+
+  #history-transaction .dialog-grid {
+    width: fit-content;
+    border-radius: 10px;
+  }
+
+  .bl_history_dialog .cell {
+    margin-bottom: 16px;
+    padding: 0 16px;
+    white-space: nowrap;
+    color: #fff;
+    font-weight: 700;
+  }
+
+  .bl_history_dialog .cell-h2 {
+    margin-bottom: 24px;
+  }
+
+  .ly_history .cell::before {
+    display: none!important;
+  }
+
+  .grid-row .cell {
+    font-weight: 200;
+  }
+
+  .cell-border {
+    border-right: 1px solid #464C55;
+  }
+
+  .cell-border:last-child {
+    border-right: none;
+  }
+
+  #history-transaction .cell h2 {
+    font-size: 16px;
+  }
+
+  #history-transaction .cell p {
+    font-size: 14px;
+  }
+
+  #history-transaction .cell .cell-text-green {
+    color: #9FFF74;
+  }
+
+  #history-transaction .dialog-grid.x7 {
+    padding: 20px 8px;
+  }
+
+  #history-transaction .cell:not(:first-of-type)::before {
+    height: 60%;
+  }
+
+
+  /* タブのスタイルーーーーーーーーーーー */
+
+  .dialog-tab-area {
+    display: flex;
+    align-items: center;
+    margin: 0 auto 0 0;
+    position: relative;
+    z-index: 2;
+  }
+
+  .dialog-tab {
+    height: 34px;
+    width: 160px;
+    background-color: #292929;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #707070;
+    border-bottom: none;
+    border-radius: 6px 6px 0 0;
+    cursor: pointer;
+    transition: 0.1s;
+    font-weight: 700;
+  }
+
+  .dialog-tab p {
+    color: #b3b3b3;
+  }
+
+  @media screen and (max-width: 699px) {
+    .dialog-tab {
+      height: 28px;
+      width: 100px;
+    }
+  }
+
+  .dialog-tab.active {
+    transform: translateY(1px);
+    background-color: #141417;
+  }
+
+  .dialog-tab.active p {
+    color: #fff;
+  }
+
+  .dialog-tab.inactive {
+    color: #464C55;
+    cursor: not-allowed;
+  }
+
+  #dialog-grid01 {
+    grid-template-columns: repeat(12, auto);
+  }
+
+  #dialog-grid01,
+  #dialog-grid02,
+  #dialog-grid03 {
+    opacity: 0;
+    display: none;
+    transition: all 0.5s;
+  }
+
+  #dialog-grid01.active,
+  #dialog-grid02.active,
+  #dialog-grid03.active {
+    opacity: 1;
+    display: grid;
+  }
+}

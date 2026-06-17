@@ -1,0 +1,19 @@
+<svg id="スキル説明" xmlns="http://www.w3.org/2000/svg" width="22.827" height="22.827" viewBox="0 0 22.827 22.827">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #646a7b;
+      }
+
+      .cls-2 {
+        font-size: 19px;
+        font-family: Corporate-Logo-Bold-ver2, Corporate Logo ver2;
+        letter-spacing: 0.1em;
+      }
+    </style>
+  </defs>
+  <g id="グループ_6637" data-name="グループ 6637">
+    <circle id="楕円形_13" data-name="楕円形 13" class="cls-1" cx="11.413" cy="11.413" r="11.413"/>
+    <text id="_" data-name="?" class="cls-2" transform="translate(6 18.494)"><tspan x="0" y="0">?</tspan></text>
+  </g>
+</svg>

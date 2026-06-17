@@ -1,0 +1,16 @@
+{
+  "title": "Deposit Token",
+  "depositTitle": "Input GXE/UXE",
+  "balance": "Amount that can be deposited:",
+  "tokenType": "Token type：",
+  "depositAmount": "Deposit Amount",
+  "network": "Blockchain:",
+  "sourceAddress": "Deposit source address:",
+  "maxAmount": "Allowed maximum is ",
+  "validNumber": "Please enter a valid number",
+  "send": "Send",
+  "close": "OK",
+  "sendSuccess": "Your crypto currency remittance instruction has been completed.\nThe remittance time varies depending on network conditions, so it may take a few minutes to several tens of minutes to confirm receipt of payment.",
+  "notEnoughMoney": "Account not enough money",
+  "minAmount": "Minimum amount must be greater than 0"
+}

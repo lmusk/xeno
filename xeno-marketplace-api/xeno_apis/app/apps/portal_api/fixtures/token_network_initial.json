@@ -1,0 +1,1 @@
+[{"model": "portal_api.tokennetwork", "pk": 1, "fields": {"code": "ETH", "created_at": "2023-01-01T00:00:00Z", "updated_at": "2023-01-01T00:00:00Z"}}, {"model": "portal_api.tokennetwork", "pk": 2, "fields": {"code": "BSC", "created_at": "2023-01-01T00:00:00Z", "updated_at": "2023-01-01T00:00:00Z"}}]

@@ -1,0 +1,183 @@
+/* ポイント流用 */
+.mypage-creadit-card-info {
+  /* ポイント流用 */
+
+  .Pbuy-dialog {
+    gap: 65px;
+    width: 390px;
+    background-color: #1e1e1e;
+    border: 1px solid #00d3ff;
+    border-radius: 15px;
+    box-shadow: 0px 0px 3px 3px rgb(34 33 33 / 88%);
+    padding: 30px 30px 50px 30px;
+    gap: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .Pbuy-header {
+    width: auto;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 16px auto;
+  }
+
+  .Pbuy-header-line {
+    width: 100%;
+    height: 2px;
+    background-color: #ffffff;
+  }
+
+  .Pbuy-header-title {
+    width: auto;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+  }
+  @media screen and (max-width: 600px) {
+    .Pbuy-header-title {
+      font-size: 20px;
+    }
+  }
+
+
+  .Pbuy-dialog-cnt {
+    border: none;
+    background-color: #19191c00;
+    box-shadow: none;
+    padding: 0px;
+    gap: 20px;
+  }
+
+  /* ここから独自パーツ */
+  .bl_credit_row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    position: relative;
+  }
+
+  .bl_credit_col {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    position: relative;
+  }
+
+  .bl_credit_col.center {
+    align-items: center;
+  }
+
+  .bl_credit_col.widthauto {
+    width: auto;
+  }
+
+  /* 小タイトル */
+  .bl_credit .ttl {
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .bl_credit .ttl.mb {
+    margin-bottom: 8px;
+  }
+
+  .bl_credit .ttl.amount {
+    font-size: 16px;
+    white-space: nowrap;
+  }
+
+  @media screen and (max-width: 600px) {
+    .bl_credit .ttl.amount {
+      font-size: 15px;
+    }
+  }
+
+  /* 小テキスト */
+  .bl_credit .txt {
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .bl_credit .txt.amount {
+    font-size: 16px;
+    white-space: nowrap;
+  }
+
+  @media screen and (max-width: 600px) {
+    .bl_credit .txt.amount {
+      font-size: 15px;
+    }
+  }
+
+  /* セレクタ */
+  .bl_credit .selecter_wrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .bl_credit .selecter_wrapper .selecter {
+    min-width: 0 !important;
+  }
+
+  .bl_credit .selecter_wrapper .slash {
+    font-size: 16px;
+    color: #fff;
+  }
+
+  .bl_credit .selecter {
+    min-width: 0;
+  }
+
+  .bl_credit .icon-awesome-sort {
+    position: absolute;
+    right: 2px;
+  }
+
+  /* クレカアイコン */
+  .bl_credit_icon_wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 2px;
+    height: 50px;
+  }
+
+  .bl_credit_icon_wrapper img {
+    width: calc((100% - (2px * 4)) / 5);
+    object-fit: contain;
+    object-position: center;
+    -o-object-fit: contain;
+    -o-object-position: center;
+  }
+
+  @media screen and (max-width: 600px) {
+    .Pbuy-dialog {
+      padding: 16px 3%;
+      width: 90vw;
+      position: relative;
+      margin: 40px auto 0px auto;
+    }
+    .Pbuy-dialog.scroll {
+      margin: 40px auto 80px auto;
+    }
+  }
+
+  .text-card {
+    color: white;
+    line-height: 20px;
+  }
+
+  .text-card a {
+    color: white;
+  }
+}

@@ -1,0 +1,20 @@
+ARG WRAPPER_IMAGE_URI
+
+FROM ${WRAPPER_IMAGE_URI}
+#FROM 912192498505.dkr.ecr.ap-northeast-1.amazonaws.com/xeno-dev-portal-java-batch-wrapper-python
+
+ENV PYTHONUNBUFFERED 1
+
+COPY requirements.txt /tmp/
+
+RUN apk update && \
+    apk add git && \
+    apk add openssh-client && \
+    apk add mysql-client && \
+    apk add mariadb-connector-c-dev && \
+    apk add gettext && \
+    apk add --no-cache --virtual .builddeps gcc musl-dev graphviz-dev && \
+    pip install -r /tmp/requirements.txt && rm /tmp/requirements.txt && \
+    apk del .builddeps
+
+COPY ./app /app
